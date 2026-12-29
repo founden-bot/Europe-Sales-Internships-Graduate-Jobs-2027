@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Berlin (2027)"
-description: "12 open sales internships and graduate sales jobs in and around Berlin, at Andercore, Moss, 1KOMMA5\u00b0 and others. Updated every day."
+description: "11 open sales internships and graduate sales jobs in and around Berlin, at Andercore, Moss, 1KOMMA5\u00b0 and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Berlin (2027)
 
-**12 open at 10 companies, newest first. Updated Dec 29, 2026.**
+**11 open at 9 companies, newest first. Updated Dec 29, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -22,6 +22,5 @@ Every job here was still on its company's own careers page at our last reading, 
 | Moss | [Graduate Sales Associate (f/m/d)](https://salesjobs.now/jobs/graduate-sales-associate-f-m-d-bd3457ea855a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Berlin, Germany | €60,000/yr OTE | Oct 2 |
 | Amazon | [Account Representative Intern 6 months](https://salesjobs.now/jobs/account-representative-intern-6-months-602acde21ef3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Sep 23 |
 | Andercore | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-faae85ca47c0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €2.40K/mo | Sep 15 |
-| Lyceum | [Visiting GTM Fellow (Intern)](https://salesjobs.now/?job=3a6efda3-ded5-4afd-af14-532f738d3a1f&utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Jul 22 |
 | VREY | [Pre-Sales Intern (m/w/d)](https://salesjobs.now/jobs/pre-sales-intern-m-w-d-5d59604563a5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €2.40K-€2.50K/mo | Jun 10 |
 | 1KOMMA5° | [Graduate Program - Sales & Business Operations - 1KOMMA5° Berlin](https://salesjobs.now/jobs/graduate-program-sales-business-operations-1komma5-berlin-028f795c44c1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Berlin, Germany |  | Sep 22, 2025 |

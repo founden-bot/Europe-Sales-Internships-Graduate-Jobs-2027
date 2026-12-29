@@ -1,11 +1,11 @@
 ---
 title: "Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)"
-description: "100 open sales development (SDR and BDR) internships and graduate jobs in Europe, at SAP, Hewlett Packard Enterprise, DNA Payments and others. Updated every day."
+description: "99 open sales development (SDR and BDR) internships and graduate jobs in Europe, at SAP, Hewlett Packard Enterprise, DNA Payments and others. Updated every day."
 ---
 
 # Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)
 
-**100 open at 55 companies, newest first. Updated Dec 29, 2026.**
+**99 open at 54 companies, newest first. Updated Dec 29, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -97,7 +97,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Joblogic | [Graduate Sales Development Representative](https://salesjobs.now/jobs/graduate-sales-development-representative-643bb8d2dfbb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Birmingham, United Kingdom |  | Sep 9 |
 | ReliaQuest | [Graduate Sales - Business Development Representative](https://salesjobs.now/jobs/graduate-sales-business-development-representative-5360abf0a66c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Aug 19 |
 | Devoteam | [BDR Intern, SMB & Startups](https://salesjobs.now/jobs/bdr-intern-smb-startups-ca8f673d9131?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Stockholm, Sweden |  | Aug 12 |
-| Lyceum | [Visiting GTM Fellow (Intern)](https://salesjobs.now/?job=3a6efda3-ded5-4afd-af14-532f738d3a1f&utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Jul 22 |
 | Snowflake | [SDR Intern - Munich](https://salesjobs.now/jobs/sdr-intern-munich-cc7f41ec96bf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Fins Only-DE-Munich-MSO, Germany |  | Jul 9 |
 | Salesforce | [Internship- Sales or Solution Engineering Paths-Copenhagen](https://salesjobs.now/jobs/internship-sales-or-solution-engineering-paths-copenhagen-9eb032a474ef?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen, Denmark |  | Jul 9 |
 | OVRSEA | [Internship (stage de fin d'études) - Business Developer (BDR) - France (Paris)](https://salesjobs.now/jobs/internship-stage-de-fin-d-etudes-business-developer-bdr-france-paris-5c76d3a25bc5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | May 12 |

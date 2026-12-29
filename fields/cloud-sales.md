@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Microsoft | [Customer Success Account Mgmt INTERN](https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Germany | €2,409/mo | Dec 29 |
 | Cisco | [Technical Sales Intern - Summer Internship - UK](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-uk-0fb50ec3c6ad?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Feltham, United Kingdom |  | Dec 22 |
 | Cisco | [Technical Sales Intern - Summer Internship - Sweden](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-sweden-b0f8902bf093?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Stockholm, Sweden |  | Dec 22 |
 | Cisco | [Technical Sales Intern - Summer Internship - Netherlands](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-netherlands-142863a793bc?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Dec 22 |
@@ -60,7 +61,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | HP Inc | [Placement Year - Services & Solutions Sales Intern](https://salesjobs.now/jobs/placement-year-services-solutions-sales-intern-61353b7d4ec2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Oct 6 |
 | HP Inc | [Graduate Inside Account Executive](https://salesjobs.now/jobs/graduate-inside-account-executive-6fa45b73dc80?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Glasgow, United Kingdom |  | Sep 18 |
 | Cisco | [Splunk Solutions Engineer Intern](https://salesjobs.now/jobs/splunk-solutions-engineer-intern-c655417a6130?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 18 |
-| Microsoft | [Copilot & AI Solution Engineer Intern](https://salesjobs.now/jobs/copilot-ai-solution-engineer-intern-6b0564254854?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Brussels, Belgium |  | Sep 15 |
 | Huawei Sweden | [Graduate Product Solutions Sales- Sweden](https://salesjobs.now/jobs/graduate-product-solutions-sales-sweden-1404b9add755?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Solna, Sweden |  | Sep 9 |
 | Hewlett Packard Enterprise | [Program Absolwencki w Dziale Sprzedaży / Sales Graduate Programme](https://salesjobs.now/jobs/program-absolwencki-w-dziale-sprzedazy-sales-graduate-programme-799ed8185d90?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Warszawa, Poland | PLN 72,000–PLN 117,600/yr | Mar 3, 2026 |
 | Canonical | [Graduate Sales Development Representative (UK)](https://salesjobs.now/jobs/graduate-sales-development-representative-uk-69a2c1ba9e97?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Feb 27, 2026 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Europe (2027)"
-description: "245 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
+description: "244 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
 ---
 
 # Sales internships in Europe (2027)
 
-**245 open at 111 companies, newest first. Updated Dec 29, 2026.**
+**244 open at 110 companies, newest first. Updated Dec 29, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Microsoft | [Customer Success Account Mgmt INTERN](https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Germany | €2,409/mo | Dec 29 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
 | Hilton | [Hilton Worldwide Sales Internship - Madrid](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-madrid-9cb468b032c1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain | €500/mo | Dec 23 |
@@ -221,7 +222,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Amazon | [Account Representative Intern 6 months - German Speaker](https://salesjobs.now/jobs/account-representative-intern-6-months-german-speaker-09600d0f748c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bratislava, Slovakia | €1,600/mo | Sep 17 |
 | Amazon | [Account Representative Intern 6 months - French Speaker](https://salesjobs.now/jobs/account-representative-intern-6-months-french-speaker-d12e7dda79c2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bratislava, Slovakia | €1,600/mo | Sep 17 |
 | Vocca | [Business Development Representative (BDR) — End-of-Studies Internship](https://salesjobs.now/jobs/business-development-representative-bdr-end-of-studies-internship-d7253c3e0dc4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Sep 15 |
-| Microsoft | [Copilot & AI Solution Engineer Intern](https://salesjobs.now/jobs/copilot-ai-solution-engineer-intern-6b0564254854?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Brussels, Belgium |  | Sep 15 |
 | Andercore | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-faae85ca47c0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €2.40K/mo | Sep 15 |
 | PIMCO | [2027 MBA Summer Intern - Account Manager, Munich (German Speaking)](https://salesjobs.now/jobs/2027-mba-summer-intern-account-manager-munich-german-speaking-79501d681437?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Sep 14 |
 | Lightspeed | [Sales Stage/Internship - (Dutch Speaking)](https://salesjobs.now/jobs/sales-stage-internship-dutch-speaking-767a346592ba?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Sep 9 |
@@ -232,7 +232,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Aircall | [Partnership Intern - UKI & Nordics](https://salesjobs.now/jobs/partnership-intern-uki-nordics-c4cbb647251f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Aug 7 |
 | Tulip | [Ecosystem Engineer Intern](https://salesjobs.now/jobs/ecosystem-engineer-intern-972855d465a6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Aug 6 |
 | Delivery Hero | [Intern Key Accounts Italy](https://salesjobs.now/jobs/intern-key-accounts-italy-def9adec61f0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Jul 31 |
-| Lyceum | [Visiting GTM Fellow (Intern)](https://salesjobs.now/?job=3a6efda3-ded5-4afd-af14-532f738d3a1f&utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Jul 22 |
 | Jimmy Choo | [Luxury Retail Sales Intern (6 Months) August 2026 – January 2027](https://salesjobs.now/jobs/luxury-retail-sales-intern-6-months-august-2026-january-2027-7873c7943f38?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Serris, France |  | Jul 20 |
 | Aircall | [Sales Partnerships Intern](https://salesjobs.now/jobs/sales-partnerships-intern-8ea0f0718eea?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Jul 15 |
 | Aircall | [Sales Intern, French Market (6 months)](https://salesjobs.now/jobs/sales-intern-french-market-6-months-450739a30772?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Jul 15 |

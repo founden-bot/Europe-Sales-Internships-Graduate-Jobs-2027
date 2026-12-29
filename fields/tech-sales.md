@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships and graduate jobs in Europe (2027)"
-description: "150 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
+description: "149 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
 ---
 
 # Tech sales internships and graduate jobs in Europe (2027)
 
-**150 open at 65 companies, newest first. Updated Dec 29, 2026.**
+**149 open at 64 companies, newest first. Updated Dec 29, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Microsoft | [Customer Success Account Mgmt INTERN](https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Germany | €2,409/mo | Dec 29 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
 | DNA Payments | [Trainee Sales Representative - Southampton](https://salesjobs.now/jobs/trainee-sales-representative-southampton-1838f0289670?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Southampton, United Kingdom |  | Dec 23 |
@@ -139,7 +140,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | HP Inc | [Graduate Inside Account Executive](https://salesjobs.now/jobs/graduate-inside-account-executive-6fa45b73dc80?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Glasgow, United Kingdom |  | Sep 18 |
 | Cisco | [Splunk Solutions Engineer Intern](https://salesjobs.now/jobs/splunk-solutions-engineer-intern-c655417a6130?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 18 |
 | Vocca | [Business Development Representative (BDR) — End-of-Studies Internship](https://salesjobs.now/jobs/business-development-representative-bdr-end-of-studies-internship-d7253c3e0dc4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Sep 15 |
-| Microsoft | [Copilot & AI Solution Engineer Intern](https://salesjobs.now/jobs/copilot-ai-solution-engineer-intern-6b0564254854?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Brussels, Belgium |  | Sep 15 |
 | PIMCO | [2027 MBA Summer Intern - Account Manager, Munich (German Speaking)](https://salesjobs.now/jobs/2027-mba-summer-intern-account-manager-munich-german-speaking-79501d681437?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Sep 14 |
 | Lightspeed | [Sales Stage/Internship - (Dutch Speaking)](https://salesjobs.now/jobs/sales-stage-internship-dutch-speaking-767a346592ba?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Sep 9 |
 | Joblogic | [Graduate Sales Development Representative](https://salesjobs.now/jobs/graduate-sales-development-representative-643bb8d2dfbb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Birmingham, United Kingdom |  | Sep 9 |
@@ -150,7 +150,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | ReliaQuest | [Graduate Sales - Business Development Representative](https://salesjobs.now/jobs/graduate-sales-business-development-representative-5360abf0a66c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Aug 19 |
 | Aircall | [Partnership Intern - UKI & Nordics](https://salesjobs.now/jobs/partnership-intern-uki-nordics-c4cbb647251f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Aug 7 |
 | Tulip | [Ecosystem Engineer Intern](https://salesjobs.now/jobs/ecosystem-engineer-intern-972855d465a6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Aug 6 |
-| Lyceum | [Visiting GTM Fellow (Intern)](https://salesjobs.now/?job=3a6efda3-ded5-4afd-af14-532f738d3a1f&utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Jul 22 |
 | Aircall | [Sales Partnerships Intern](https://salesjobs.now/jobs/sales-partnerships-intern-8ea0f0718eea?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Jul 15 |
 | Aircall | [Sales Intern, French Market (6 months)](https://salesjobs.now/jobs/sales-intern-french-market-6-months-450739a30772?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Jul 15 |
 | Aircall | [GTM Enablement Intern](https://salesjobs.now/jobs/gtm-enablement-intern-698d946c67eb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Jul 15 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales engineering internships and graduate jobs in Europe (2027)"
-description: "43 open sales engineering internships and graduate jobs in Europe, at Cisco, Texas Instruments, Hewlett Packard Enterprise and others. Updated every day."
+description: "42 open sales engineering internships and graduate jobs in Europe, at Cisco, Texas Instruments, Hewlett Packard Enterprise and others. Updated every day."
 ---
 
 # Sales engineering internships and graduate jobs in Europe (2027)
 
-**43 open at 24 companies, newest first. Updated Dec 29, 2026.**
+**42 open at 23 companies, newest first. Updated Dec 29, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -52,7 +52,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Emerson | [Graduate Sales Engineer](https://salesjobs.now/jobs/graduate-sales-engineer-8427f48f7f5a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | München, Germany |  | Oct 9 |
 | Conduct | [Graduate Deployment Strategist](https://salesjobs.now/jobs/graduate-deployment-strategist-b316bde52e20?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 4 |
 | Cisco | [Splunk Solutions Engineer Intern](https://salesjobs.now/jobs/splunk-solutions-engineer-intern-c655417a6130?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 18 |
-| Microsoft | [Copilot & AI Solution Engineer Intern](https://salesjobs.now/jobs/copilot-ai-solution-engineer-intern-6b0564254854?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Brussels, Belgium |  | Sep 15 |
 | Tulip | [Ecosystem Engineer Intern](https://salesjobs.now/jobs/ecosystem-engineer-intern-972855d465a6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Aug 6 |
 | VREY | [Pre-Sales Intern (m/w/d)](https://salesjobs.now/jobs/pre-sales-intern-m-w-d-5d59604563a5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €2.40K-€2.50K/mo | Jun 10 |
 | Texas Instruments | [Sales Engineering Intern](https://salesjobs.now/jobs/sales-engineering-intern-dbf2ec84f84a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Nov 21, 2025 |

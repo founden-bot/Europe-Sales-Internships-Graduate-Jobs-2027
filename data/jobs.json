@@ -4,6 +4,27 @@
  "updated": "2026-12-29",
  "jobs": [
   {
+   "company": "Microsoft",
+   "title": "Customer Success Account Mgmt INTERN",
+   "places": [
+    "Germany"
+   ],
+   "countries": [
+    "Germany"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "cloud sales"
+   ],
+   "kind": "customer-success",
+   "pay": "€2,409/mo",
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
    "company": "Workday",
    "title": "Sales & Revenue Operations Intern",
    "places": [
@@ -6305,29 +6326,6 @@
    "url": "https://salesjobs.now/jobs/business-development-representative-bdr-end-of-studies-internship-d7253c3e0dc4?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
-   "company": "Microsoft",
-   "title": "Copilot & AI Solution Engineer Intern",
-   "places": [
-    "Brussels, Belgium"
-   ],
-   "countries": [
-    "Belgium"
-   ],
-   "level": "internship",
-   "cities": [
-    "Brussels"
-   ],
-   "fields": [
-    "tech sales",
-    "cloud sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/copilot-ai-solution-engineer-intern-6b0564254854?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
    "company": "Andercore",
    "title": "Business Development Intern",
    "places": [
@@ -6651,29 +6649,6 @@
    "season": null,
    "posted": "2026-07-31",
    "url": "https://salesjobs.now/jobs/intern-key-accounts-italy-def9adec61f0?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Lyceum",
-   "title": "Visiting GTM Fellow (Intern)",
-   "places": [
-    "Berlin, Germany"
-   ],
-   "countries": [
-    "Germany"
-   ],
-   "level": "internship",
-   "cities": [
-    "Berlin"
-   ],
-   "fields": [
-    "tech sales",
-    "AI sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-07-22",
-   "url": "https://salesjobs.now/?job=3a6efda3-ded5-4afd-af14-532f738d3a1f&utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "R+V Versicherung",

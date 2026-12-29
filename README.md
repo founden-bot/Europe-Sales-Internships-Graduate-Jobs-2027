@@ -2,9 +2,9 @@
 
 Open sales and business development internships, graduate programmes and trainee jobs at companies hiring in the UK, Germany, France, Spain, Italy, the Netherlands and the rest of Europe, for students and recent graduates in any subject.
 
-**354 open jobs at 158 companies in 21 countries. Updated Dec 29, 2026.**
+**353 open jobs at 157 companies in 21 countries. Updated Dec 29, 2026.**
 
-[SalesJobs.Now](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (54 of them do).
+[SalesJobs.Now](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (55 of them do).
 
 Read the job page for the language the work is done in and for what you need to work in that country: a posting written in English can still ask for German or French, and some internships are only for students whose university signs an agreement.
 
@@ -22,25 +22,25 @@ Only the jobs whose title names a season are counted here.
 
 ## Internships or graduate jobs
 
-[Sales internships](level/sales-internships.md) (245), [Graduate sales jobs and trainee programs](level/graduate-sales-jobs-and-trainee-programs.md) (109)
+[Sales internships](level/sales-internships.md) (244), [Graduate sales jobs and trainee programs](level/graduate-sales-jobs-and-trainee-programs.md) (109)
 
 ## By kind of work
 
-[Sales development (SDR and BDR)](work/sales-development-sdr-and-bdr.md) (100), [Sales engineering](work/sales-engineering.md) (43), [Revenue operations](work/revenue-operations.md) (38), [Account management](work/account-management.md) (30), [Retail sales](work/retail-sales.md) (29), [Partner sales](work/partner-sales.md) (12), [Customer success](work/customer-success.md) (6)
+[Sales development (SDR and BDR)](work/sales-development-sdr-and-bdr.md) (99), [Sales engineering](work/sales-engineering.md) (42), [Revenue operations](work/revenue-operations.md) (38), [Account management](work/account-management.md) (30), [Retail sales](work/retail-sales.md) (29), [Partner sales](work/partner-sales.md) (12), [Customer success](work/customer-success.md) (7)
 
 ## By field
 
-[Tech sales](fields/tech-sales.md) (150), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (57), [Cloud sales](fields/cloud-sales.md) (52), [SaaS sales](fields/saas-sales.md) (33), [CPG sales](fields/cpg-sales.md) (25), [Fintech sales](fields/fintech-sales.md) (22), [Cybersecurity sales](fields/cybersecurity-sales.md) (18), [Insurance sales](fields/insurance-sales.md) (17), [Media sales](fields/media-sales.md) (17), [Food and beverage sales](fields/food-and-beverage-sales.md) (14), [Medical sales](fields/medical-sales.md) (13), [Medical device sales](fields/medical-device-sales.md) (9), [AI sales](fields/ai-sales.md) (8), [Logistics sales](fields/logistics-sales.md) (7)
+[Tech sales](fields/tech-sales.md) (149), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (57), [Cloud sales](fields/cloud-sales.md) (52), [SaaS sales](fields/saas-sales.md) (33), [CPG sales](fields/cpg-sales.md) (25), [Fintech sales](fields/fintech-sales.md) (22), [Cybersecurity sales](fields/cybersecurity-sales.md) (18), [Insurance sales](fields/insurance-sales.md) (17), [Media sales](fields/media-sales.md) (17), [Food and beverage sales](fields/food-and-beverage-sales.md) (14), [Medical sales](fields/medical-sales.md) (13), [Medical device sales](fields/medical-device-sales.md) (9), [AI sales](fields/ai-sales.md) (7), [Logistics sales](fields/logistics-sales.md) (7)
 
 The field is what the company sells.
 
 ## By country
 
-[United Kingdom](countries/united-kingdom.md) (77), [Germany](countries/germany.md) (60), [Spain](countries/spain.md) (48), [Italy](countries/italy.md) (39), [Netherlands](countries/netherlands.md) (38), [France](countries/france.md) (29), [Belgium](countries/belgium.md) (11), [Ireland](countries/ireland.md) (8), [Poland](countries/poland.md) (6), [Sweden](countries/sweden.md) (6), [Czechia](countries/czechia.md) (5), [Denmark](countries/denmark.md) (5), [Hungary](countries/hungary.md) (4), [Romania](countries/romania.md) (4), [Luxembourg](countries/luxembourg.md) (3), [Portugal](countries/portugal.md) (3), [Slovakia](countries/slovakia.md) (3), [Austria](countries/austria.md) (2), [Finland](countries/finland.md) (2), [Bulgaria](countries/bulgaria.md) (1), [Malta](countries/malta.md) (1)
+[United Kingdom](countries/united-kingdom.md) (77), [Germany](countries/germany.md) (60), [Spain](countries/spain.md) (48), [Italy](countries/italy.md) (39), [Netherlands](countries/netherlands.md) (38), [France](countries/france.md) (29), [Belgium](countries/belgium.md) (10), [Ireland](countries/ireland.md) (8), [Poland](countries/poland.md) (6), [Sweden](countries/sweden.md) (6), [Czechia](countries/czechia.md) (5), [Denmark](countries/denmark.md) (5), [Hungary](countries/hungary.md) (4), [Romania](countries/romania.md) (4), [Luxembourg](countries/luxembourg.md) (3), [Portugal](countries/portugal.md) (3), [Slovakia](countries/slovakia.md) (3), [Austria](countries/austria.md) (2), [Finland](countries/finland.md) (2), [Bulgaria](countries/bulgaria.md) (1), [Malta](countries/malta.md) (1)
 
 ## By city
 
-[Barcelona](cities/barcelona.md) (27), [London](cities/london.md) (24), [Paris](cities/paris.md) (21), [Milan](cities/milan.md) (20), [Madrid](cities/madrid.md) (17), [Amsterdam](cities/amsterdam.md) (15), [Berlin](cities/berlin.md) (12), [Munich](cities/munich.md) (12), [Manchester](cities/manchester.md) (7), [Brussels](cities/brussels.md) (6), [Warsaw](cities/warsaw.md) (6), [Dublin](cities/dublin.md) (5), [Prague](cities/prague.md) (5), [Rome](cities/rome.md) (5)
+[Barcelona](cities/barcelona.md) (27), [London](cities/london.md) (24), [Paris](cities/paris.md) (21), [Milan](cities/milan.md) (20), [Madrid](cities/madrid.md) (17), [Amsterdam](cities/amsterdam.md) (15), [Munich](cities/munich.md) (12), [Berlin](cities/berlin.md) (11), [Manchester](cities/manchester.md) (7), [Warsaw](cities/warsaw.md) (6), [Brussels](cities/brussels.md) (5), [Dublin](cities/dublin.md) (5), [Prague](cities/prague.md) (5), [Rome](cities/rome.md) (5)
 
 ## By company
 
@@ -55,10 +55,11 @@ The field is what the company sells.
 
 ## The newest jobs
 
-292 jobs, at most 5 of each company. The other 62 are on the pages by country, city, field and company above.
+291 jobs, at most 5 of each company. The other 62 are on the pages by country, city, field and company above.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Microsoft | [Customer Success Account Mgmt INTERN](https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Germany | €2,409/mo | Dec 29 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
 | Hilton | [Hilton Worldwide Sales Internship - Madrid](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-madrid-9cb468b032c1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain | €500/mo | Dec 23 |
@@ -300,7 +301,6 @@ The field is what the company sells.
 | DNP Photo Imaging Europe | [Internship - Sales Junior m/f](https://salesjobs.now/jobs/internship-sales-junior-m-f-f59e0c81fa2c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Sep 17 |
 | R+V Versicherung | [Trainee Versicherungen Bankenvertrieb (m/w/d)](https://salesjobs.now/jobs/trainee-versicherungen-bankenvertrieb-m-w-d-f59acd6298e1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Leipzig, Germany |  | Sep 16 |
 | Vocca | [Business Development Representative (BDR) — End-of-Studies Internship](https://salesjobs.now/jobs/business-development-representative-bdr-end-of-studies-internship-d7253c3e0dc4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Sep 15 |
-| Microsoft | [Copilot & AI Solution Engineer Intern](https://salesjobs.now/jobs/copilot-ai-solution-engineer-intern-6b0564254854?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Brussels, Belgium |  | Sep 15 |
 | Andercore | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-faae85ca47c0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €2.40K/mo | Sep 15 |
 | PIMCO | [2027 MBA Summer Intern - Account Manager, Munich (German Speaking)](https://salesjobs.now/jobs/2027-mba-summer-intern-account-manager-munich-german-speaking-79501d681437?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Sep 14 |
 | Lightspeed | [Sales Stage/Internship - (Dutch Speaking)](https://salesjobs.now/jobs/sales-stage-internship-dutch-speaking-767a346592ba?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Sep 9 |
@@ -314,7 +314,6 @@ The field is what the company sells.
 | Devoteam | [BDR Intern, SMB & Startups](https://salesjobs.now/jobs/bdr-intern-smb-startups-ca8f673d9131?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Stockholm, Sweden |  | Aug 12 |
 | Aircall | [Partnership Intern - UKI & Nordics](https://salesjobs.now/jobs/partnership-intern-uki-nordics-c4cbb647251f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Aug 7 |
 | Tulip | [Ecosystem Engineer Intern](https://salesjobs.now/jobs/ecosystem-engineer-intern-972855d465a6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Aug 6 |
-| Lyceum | [Visiting GTM Fellow (Intern)](https://salesjobs.now/?job=3a6efda3-ded5-4afd-af14-532f738d3a1f&utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Jul 22 |
 | R+V Versicherung | [Trainee Versicherungen Agenturvertrieb (m/w/d)](https://salesjobs.now/jobs/trainee-versicherungen-agenturvertrieb-m-w-d-6cb99f4ea411?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Zschopau, Germany |  | Jul 21 |
 | Techtronic Industries (TTI) | [Sales Trainee Milwaukee (w/m/d) im Außendienst - Ostdeutschland](https://salesjobs.now/jobs/sales-trainee-milwaukee-w-m-d-im-au-endienst-ostdeutschland-e179820763d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Hilden, Germany |  | Jul 20 |
 | Techtronic Industries (TTI) | [Sales Trainee Milwaukee (w/m/d) im Außendienst - Mitteldeutschland](https://salesjobs.now/jobs/sales-trainee-milwaukee-w-m-d-im-au-endienst-mitteldeutschland-f7216f2ea0e3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Hilden, Germany |  | Jul 20 |

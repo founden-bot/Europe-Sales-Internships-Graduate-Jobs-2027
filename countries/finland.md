@@ -5,7 +5,7 @@ description: "2 open sales internships and graduate sales jobs in Finland, at SA
 
 # Sales internships and graduate jobs in Finland (2027)
 
-**2 open at 2 companies, newest first. Updated Dec 29, 2026.**
+**2 open at 2 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Finland](https://salesjobs.now/countries/finland?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 

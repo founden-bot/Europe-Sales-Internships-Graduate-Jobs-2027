@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships and graduate jobs in Europe (2027)"
-description: "149 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
+description: "148 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
 ---
 
 # Tech sales internships and graduate jobs in Europe (2027)
 
-**149 open at 64 companies, newest first. Updated Dec 29, 2026.**
+**148 open at 63 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -87,7 +87,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Lenovo | [Pre-Registration Now Open: Europe & META Academy for Graduates in Lenovo Sales](https://salesjobs.now/jobs/pre-registration-now-open-europe-meta-academy-for-graduates-in-lenovo-sales-d0a97087f2db?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Farnborough, United Kingdom |  | Nov 30 |
 | SAS | [System Engineer-Risk and Fraud Presales intern CareerStart@SAS 2027](https://salesjobs.now/jobs/system-engineer-risk-and-fraud-presales-intern-careerstart-sas-2027-16fd6b986798?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 27 |
 | Hewlett Packard Enterprise | [Digital Sales Graduate](https://salesjobs.now/jobs/digital-sales-graduate-a92d96bcaf00?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Manchester, United Kingdom |  | Nov 26 |
-| Deutsche Bank | [Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)](https://salesjobs.now/jobs/internship-trade-finance-international-lending-sales-corporate-bank-milan-f-m-x-e9170090241f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Nov 25 |
 | Unit4 | [Sales Ops & Revenue Strategy Internship](https://salesjobs.now/jobs/sales-ops-revenue-strategy-internship-55ce1d3c12f0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Lisbon, Portugal |  | Nov 23 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-5e59fedfae2d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Barracuda Networks | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-e951b0aa0b66?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |

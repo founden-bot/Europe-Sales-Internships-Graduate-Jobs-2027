@@ -5,7 +5,7 @@ description: "14 open sales internships and graduate sales jobs at The Social Hu
 
 # The Social Hub: sales internships and graduate sales jobs (2027)
 
-**14 open, newest first. Updated Dec 29, 2026.**
+**14 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [The Social Hub on SalesJobs.Now](https://salesjobs.now/platforms/the-social-hub?utm_source=github&utm_medium=europe-sales-internship-list) says how it hires and pays.
 

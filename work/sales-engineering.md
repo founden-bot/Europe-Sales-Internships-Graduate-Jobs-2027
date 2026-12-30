@@ -5,7 +5,7 @@ description: "42 open sales engineering internships and graduate jobs in Europe,
 
 # Sales engineering internships and graduate jobs in Europe (2027)
 
-**42 open at 23 companies, newest first. Updated Dec 29, 2026.**
+**42 open at 23 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Italy (2027)"
-description: "39 open sales internships and graduate sales jobs in Italy, at Marsh McLennan, The Social Hub, Ayvens and others. Updated every day."
+description: "38 open sales internships and graduate sales jobs in Italy, at Marsh McLennan, The Social Hub, Ayvens and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Italy (2027)
 
-**39 open at 25 companies, newest first. Updated Dec 29, 2026.**
+**38 open at 24 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Italy](https://salesjobs.now/countries/italy?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -29,7 +29,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | The Social Hub | [Summer Sales Intern (Stage Curricolare)](https://salesjobs.now/jobs/summer-sales-intern-stage-curricolare-389fa9b4b21a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Florence Lavagnini, Italy |  | Dec 3 |
 | The Social Hub | [Summer Sales Intern (Curricular)](https://salesjobs.now/jobs/summer-sales-intern-curricular-37e29749682a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rome, Italy |  | Dec 3 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-41ab7b50a817?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bologna, Italy |  | Dec 3 |
-| Deutsche Bank | [Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)](https://salesjobs.now/jobs/internship-trade-finance-international-lending-sales-corporate-bank-milan-f-m-x-e9170090241f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Nov 25 |
 | NTT DATA | [Junior Presales Specialist (Internship)](https://salesjobs.now/jobs/junior-presales-specialist-internship-e0b5d8cfe25b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Segrate, Italy |  | Nov 17 |
 | DNV | [Sales Internship](https://salesjobs.now/jobs/sales-internship-e28b90b5bf69?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Nov 17 |
 | Ericsson | [Technical Sales Support Intern](https://salesjobs.now/jobs/technical-sales-support-intern-823f7676bea5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Nov 13 |

@@ -1,11 +1,11 @@
 ---
 title: "Graduate sales jobs and trainee programs in Europe (2027)"
-description: "109 open graduate sales jobs and trainee programs in Europe, at Marsh McLennan, HP Inc, DNA Payments and others. Updated every day."
+description: "108 open graduate sales jobs and trainee programs in Europe, at Marsh McLennan, HP Inc, DNA Payments and others. Updated every day."
 ---
 
 # Graduate sales jobs and trainee programs in Europe (2027)
 
-**109 open at 60 companies, newest first. Updated Dec 29, 2026.**
+**108 open at 59 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -50,7 +50,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Johnson & Johnson | [Associate Clinical Consultant (d/m/w) im Außendienst Trainee Sales Consultancy – Johnson & Johnson Electrophysiology](https://salesjobs.now/jobs/associate-clinical-consultant-d-m-w-im-au-endienst-trainee-sales-consultancy-7b3ff3d6b89c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Norderstedt, Germany |  | Dec 8 |
 | LRG | [Trainee Sales Consultant](https://salesjobs.now/jobs/trainee-sales-consultant-0c2b28196971?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Wokingham, United Kingdom | £29,500/yr OTE | Dec 7 |
 | Radisson Hotel Group | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ab14d1a3925a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Brussels, Belgium |  | Dec 5 |
-| Medtronic | [Trainee Medizintechnik-Vertrieb (m/w/d) – CST Graduate Program Medtronic](https://salesjobs.now/jobs/trainee-medizintechnik-vertrieb-m-w-d-cst-graduate-program-medtronic-3239761db4cf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Mollsfeld, Germany | €51,600–€77,400/yr | Dec 4 |
 | Stryker | [Sales Trainee (m/w/d) Foot & Ankle Region Ost](https://salesjobs.now/jobs/sales-trainee-m-w-d-foot-ankle-region-ost-10cb56679091?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Erfurt, Germany | €51,800–€86,300/yr | Dec 3 |
 | IHG Hotels & Resorts | [Sales & Marketing Trainee - Kimpton Aysla Mallorca](https://salesjobs.now/jobs/sales-marketing-trainee-kimpton-aysla-mallorca-13bdbffc130d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Spain |  | Dec 3 |
 | Charles Hurst | [Trainee Sales Executive](https://salesjobs.now/jobs/trainee-sales-executive-208922d01879?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Belfast, United Kingdom | up to £50,000/yr OTE | Dec 2 |

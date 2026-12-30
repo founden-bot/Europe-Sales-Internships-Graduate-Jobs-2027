@@ -5,7 +5,7 @@ description: "5 open sales internships and graduate sales jobs in Denmark, at Do
 
 # Sales internships and graduate jobs in Denmark (2027)
 
-**5 open at 5 companies, newest first. Updated Dec 29, 2026.**
+**5 open at 5 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Denmark](https://salesjobs.now/countries/denmark?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 

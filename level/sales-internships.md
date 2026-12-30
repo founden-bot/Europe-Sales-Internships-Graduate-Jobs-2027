@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Europe (2027)"
-description: "244 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
+description: "243 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
 ---
 
 # Sales internships in Europe (2027)
 
-**244 open at 110 companies, newest first. Updated Dec 29, 2026.**
+**243 open at 109 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -118,7 +118,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Reckitt | [Sales Systems & Reporting Intern](https://salesjobs.now/jobs/sales-systems-reporting-intern-e9d1f77fb6e2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Warszawa, Poland |  | Nov 27 |
 | PepsiCo | [First Gen: Sales AFH Intern](https://salesjobs.now/jobs/first-gen-sales-afh-intern-8bcfc1ad0b11?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zaventem, Belgium | €1,077/mo | Nov 27 |
 | Honeywell | [Intern (Bach) Sales Ops (m/f/d)](https://salesjobs.now/jobs/intern-bach-sales-ops-m-f-d-d3cc7c7cae06?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bucuresti, Romania |  | Nov 25 |
-| Deutsche Bank | [Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)](https://salesjobs.now/jobs/internship-trade-finance-international-lending-sales-corporate-bank-milan-f-m-x-e9170090241f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Nov 25 |
 | PUMA | [Internship Sales](https://salesjobs.now/jobs/internship-sales-5629d86de39e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Nov 24 |
 | Unit4 | [Sales Ops & Revenue Strategy Internship](https://salesjobs.now/jobs/sales-ops-revenue-strategy-internship-55ce1d3c12f0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Lisbon, Portugal |  | Nov 23 |
 | Marriott International | [Events & Sales Intern (The Westin Dragonara Resort)](https://salesjobs.now/jobs/events-sales-intern-the-westin-dragonara-resort-d6d86f70aa18?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Malta |  | Nov 23 |
@@ -246,7 +245,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Protolabs | [Sales Intern](https://salesjobs.now/jobs/sales-intern-fe66707434b5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Apr 28 |
 | Bliro | [Internship - Sales Development Representative (m/f/d)](https://salesjobs.now/jobs/internship-sales-development-representative-m-f-d-91fb5b0b4753?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Apr 7 |
 | Kraft Heinz | [Sales Intern](https://salesjobs.now/jobs/sales-intern-fcb299807344?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Prague, Czechia |  | Mar 16 |
-| Kraft Heinz | [Sales intern](https://salesjobs.now/jobs/sales-intern-312466ea7b6e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Mar 4 |
+| Kraft Heinz | [Sales intern](https://salesjobs.now/jobs/sales-intern-312466ea7b6e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Mar 4, 2026 |
 | TeamViewer | [Intern, Customer Renewal](https://salesjobs.now/jobs/intern-customer-renewal-0052472e4aaf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Göppingen, Germany | €1,566/mo | Feb 6, 2026 |
 | Avanade | [Sales Support Intern - Belgium](https://salesjobs.now/jobs/sales-support-intern-belgium-f1c70da9fcdb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Ghent, Belgium |  | Jan 14, 2026 |
 | OTC Flow | [Sales Trader - Internship](https://salesjobs.now/jobs/sales-trader-internship-57319723a3f4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Jan 7, 2026 |

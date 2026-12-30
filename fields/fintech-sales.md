@@ -1,11 +1,11 @@
 ---
 title: "Fintech sales internships and graduate jobs in Europe (2027)"
-description: "22 open fintech sales internships and graduate jobs in Europe, at DNA Payments, Barclays, Moss and others. Updated every day."
+description: "21 open fintech sales internships and graduate jobs in Europe, at DNA Payments, Barclays, Moss and others. Updated every day."
 ---
 
 # Fintech sales internships and graduate jobs in Europe (2027)
 
-**22 open at 13 companies, newest first. Updated Dec 29, 2026.**
+**21 open at 12 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -22,7 +22,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Thunes | [Go-To-Market Operations & Enablement Intern](https://salesjobs.now/jobs/go-to-market-operations-enablement-intern-4f9b39c90876?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 16 |
 | Edenred | [INTERNATIONAL BUSINESS DEVELOPMENT INTERN](https://salesjobs.now/jobs/international-business-development-intern-924970513fe1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Issy les Moulineaux, France |  | Dec 7 |
 | ING | [INTERNSHIP - Transaction Services Sales / Payment and Cash Management](https://salesjobs.now/jobs/internship-transaction-services-sales-payment-and-cash-management-b908cc3c9779?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Siège Lux House, Luxembourg |  | Dec 2 |
-| Deutsche Bank | [Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)](https://salesjobs.now/jobs/internship-trade-finance-international-lending-sales-corporate-bank-milan-f-m-x-e9170090241f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Nov 25 |
 | PIMCO | [2027 MBA Summer Intern - Account Manager, London (Arabic, Dutch, Nordic, Hebrew Language Speaking)](https://salesjobs.now/jobs/2027-mba-summer-intern-account-manager-london-arabic-dutch-nordic-hebrew-e07cad020d0c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 7 |
 | MUFG | [6 month Internship - Fixed Income Credit Sales: Jan - June 2027](https://salesjobs.now/jobs/6-month-internship-fixed-income-credit-sales-jan-june-2027-a3a4618ff37b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 7 |
 | bunch | [Customer Success Internship (f/m/d)](https://salesjobs.now/jobs/customer-success-internship-f-m-d-e02c3f62a30b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hamburg, Germany |  | Nov 1 |

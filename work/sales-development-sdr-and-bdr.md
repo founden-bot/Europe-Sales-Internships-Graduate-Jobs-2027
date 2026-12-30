@@ -5,7 +5,7 @@ description: "99 open sales development (SDR and BDR) internships and graduate j
 
 # Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)
 
-**99 open at 54 companies, newest first. Updated Dec 29, 2026.**
+**99 open at 54 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -103,7 +103,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Protolabs | [Sales Intern](https://salesjobs.now/jobs/sales-intern-fe66707434b5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Apr 28 |
 | Bliro | [Internship - Sales Development Representative (m/f/d)](https://salesjobs.now/jobs/internship-sales-development-representative-m-f-d-91fb5b0b4753?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Apr 7 |
 | Kraft Heinz | [Sales Intern](https://salesjobs.now/jobs/sales-intern-fcb299807344?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Prague, Czechia |  | Mar 16 |
-| Kraft Heinz | [Sales intern](https://salesjobs.now/jobs/sales-intern-312466ea7b6e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Mar 4 |
+| Kraft Heinz | [Sales intern](https://salesjobs.now/jobs/sales-intern-312466ea7b6e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Mar 4, 2026 |
 | Hewlett Packard Enterprise | [Program Absolwencki w Dziale Sprzedaży / Sales Graduate Programme](https://salesjobs.now/jobs/program-absolwencki-w-dziale-sprzedazy-sales-graduate-programme-799ed8185d90?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Warszawa, Poland | PLN 72,000–PLN 117,600/yr | Mar 3, 2026 |
 | Canonical | [Graduate Sales Development Representative (UK)](https://salesjobs.now/jobs/graduate-sales-development-representative-uk-69a2c1ba9e97?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Feb 27, 2026 |
 | Kraft Heinz | [Business Development Intern (BE)](https://salesjobs.now/jobs/business-development-intern-be-a63a04e086c8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Antwerpen, Belgium |  | Dec 18, 2025 |

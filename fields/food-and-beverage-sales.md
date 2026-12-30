@@ -5,7 +5,7 @@ description: "14 open food and beverage sales internships and graduate jobs in E
 
 # Food and beverage sales internships and graduate jobs in Europe (2027)
 
-**14 open at 6 companies, newest first. Updated Dec 29, 2026.**
+**14 open at 6 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -24,6 +24,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Mondelēz International | [Taste The Future Early Career (Sales & Marketing)- Breda - Netherlands - Winter 2026](https://salesjobs.now/jobs/taste-the-future-early-career-sales-marketing-breda-netherlands-winter-2026-e22e38df8099?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Breda, Netherlands |  | Oct 9 |
 | Mondelēz International | [Taste The Future Commercial Trainee (M/F/X) – Sales - Mechelen (near Brussels), Belgium - 2027](https://salesjobs.now/jobs/taste-the-future-commercial-trainee-m-f-x-sales-mechelen-near-brussels-belgium-714f4ef20682?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Mechelen, Belgium |  | Sep 17 |
 | Kraft Heinz | [Sales Intern](https://salesjobs.now/jobs/sales-intern-fcb299807344?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Prague, Czechia |  | Mar 16 |
-| Kraft Heinz | [Sales intern](https://salesjobs.now/jobs/sales-intern-312466ea7b6e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Mar 4 |
+| Kraft Heinz | [Sales intern](https://salesjobs.now/jobs/sales-intern-312466ea7b6e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Mar 4, 2026 |
 | Kraft Heinz | [Business Development Intern (BE)](https://salesjobs.now/jobs/business-development-intern-be-a63a04e086c8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Antwerpen, Belgium |  | Dec 18, 2025 |
 | Kraft Heinz | [Away From Home - Sales/Marketing Intern](https://salesjobs.now/jobs/away-from-home-sales-marketing-intern-d28c8f22de29?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 17, 2025 |

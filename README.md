@@ -2,9 +2,9 @@
 
 Open sales and business development internships, graduate programmes and trainee jobs at companies hiring in the UK, Germany, France, Spain, Italy, the Netherlands and the rest of Europe, for students and recent graduates in any subject.
 
-**353 open jobs at 157 companies in 21 countries. Updated Dec 29, 2026.**
+**351 open jobs at 155 companies in 21 countries. Updated Dec 30, 2026.**
 
-[SalesJobs.Now](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (55 of them do).
+[SalesJobs.Now](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (54 of them do).
 
 Read the job page for the language the work is done in and for what you need to work in that country: a posting written in English can still ask for German or French, and some internships are only for students whose university signs an agreement.
 
@@ -22,7 +22,7 @@ Only the jobs whose title names a season are counted here.
 
 ## Internships or graduate jobs
 
-[Sales internships](level/sales-internships.md) (244), [Graduate sales jobs and trainee programs](level/graduate-sales-jobs-and-trainee-programs.md) (109)
+[Sales internships](level/sales-internships.md) (243), [Graduate sales jobs and trainee programs](level/graduate-sales-jobs-and-trainee-programs.md) (108)
 
 ## By kind of work
 
@@ -30,17 +30,17 @@ Only the jobs whose title names a season are counted here.
 
 ## By field
 
-[Tech sales](fields/tech-sales.md) (149), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (57), [Cloud sales](fields/cloud-sales.md) (52), [SaaS sales](fields/saas-sales.md) (33), [CPG sales](fields/cpg-sales.md) (25), [Fintech sales](fields/fintech-sales.md) (22), [Cybersecurity sales](fields/cybersecurity-sales.md) (18), [Insurance sales](fields/insurance-sales.md) (17), [Media sales](fields/media-sales.md) (17), [Food and beverage sales](fields/food-and-beverage-sales.md) (14), [Medical sales](fields/medical-sales.md) (13), [Medical device sales](fields/medical-device-sales.md) (9), [AI sales](fields/ai-sales.md) (7), [Logistics sales](fields/logistics-sales.md) (7)
+[Tech sales](fields/tech-sales.md) (148), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (57), [Cloud sales](fields/cloud-sales.md) (52), [SaaS sales](fields/saas-sales.md) (33), [CPG sales](fields/cpg-sales.md) (25), [Fintech sales](fields/fintech-sales.md) (21), [Cybersecurity sales](fields/cybersecurity-sales.md) (18), [Insurance sales](fields/insurance-sales.md) (17), [Media sales](fields/media-sales.md) (17), [Food and beverage sales](fields/food-and-beverage-sales.md) (14), [Medical sales](fields/medical-sales.md) (12), [Medical device sales](fields/medical-device-sales.md) (8), [AI sales](fields/ai-sales.md) (7), [Logistics sales](fields/logistics-sales.md) (7)
 
 The field is what the company sells.
 
 ## By country
 
-[United Kingdom](countries/united-kingdom.md) (77), [Germany](countries/germany.md) (60), [Spain](countries/spain.md) (48), [Italy](countries/italy.md) (39), [Netherlands](countries/netherlands.md) (38), [France](countries/france.md) (29), [Belgium](countries/belgium.md) (10), [Ireland](countries/ireland.md) (8), [Poland](countries/poland.md) (6), [Sweden](countries/sweden.md) (6), [Czechia](countries/czechia.md) (5), [Denmark](countries/denmark.md) (5), [Hungary](countries/hungary.md) (4), [Romania](countries/romania.md) (4), [Luxembourg](countries/luxembourg.md) (3), [Portugal](countries/portugal.md) (3), [Slovakia](countries/slovakia.md) (3), [Austria](countries/austria.md) (2), [Finland](countries/finland.md) (2), [Bulgaria](countries/bulgaria.md) (1), [Malta](countries/malta.md) (1)
+[United Kingdom](countries/united-kingdom.md) (77), [Germany](countries/germany.md) (59), [Spain](countries/spain.md) (48), [Italy](countries/italy.md) (38), [Netherlands](countries/netherlands.md) (38), [France](countries/france.md) (29), [Belgium](countries/belgium.md) (10), [Ireland](countries/ireland.md) (8), [Poland](countries/poland.md) (6), [Sweden](countries/sweden.md) (6), [Czechia](countries/czechia.md) (5), [Denmark](countries/denmark.md) (5), [Hungary](countries/hungary.md) (4), [Romania](countries/romania.md) (4), [Luxembourg](countries/luxembourg.md) (3), [Portugal](countries/portugal.md) (3), [Slovakia](countries/slovakia.md) (3), [Austria](countries/austria.md) (2), [Finland](countries/finland.md) (2), [Bulgaria](countries/bulgaria.md) (1), [Malta](countries/malta.md) (1)
 
 ## By city
 
-[Barcelona](cities/barcelona.md) (27), [London](cities/london.md) (24), [Paris](cities/paris.md) (21), [Milan](cities/milan.md) (20), [Madrid](cities/madrid.md) (17), [Amsterdam](cities/amsterdam.md) (15), [Munich](cities/munich.md) (12), [Berlin](cities/berlin.md) (11), [Manchester](cities/manchester.md) (7), [Warsaw](cities/warsaw.md) (6), [Brussels](cities/brussels.md) (5), [Dublin](cities/dublin.md) (5), [Prague](cities/prague.md) (5), [Rome](cities/rome.md) (5)
+[Barcelona](cities/barcelona.md) (27), [London](cities/london.md) (24), [Paris](cities/paris.md) (21), [Milan](cities/milan.md) (19), [Madrid](cities/madrid.md) (17), [Amsterdam](cities/amsterdam.md) (15), [Munich](cities/munich.md) (12), [Berlin](cities/berlin.md) (11), [Manchester](cities/manchester.md) (7), [Warsaw](cities/warsaw.md) (6), [Brussels](cities/brussels.md) (5), [Dublin](cities/dublin.md) (5), [Prague](cities/prague.md) (5), [Rome](cities/rome.md) (5)
 
 ## By company
 
@@ -55,7 +55,7 @@ The field is what the company sells.
 
 ## The newest jobs
 
-291 jobs, at most 5 of each company. The other 62 are on the pages by country, city, field and company above.
+289 jobs, at most 5 of each company. The other 62 are on the pages by country, city, field and company above.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -153,7 +153,6 @@ The field is what the company sells.
 | Edenred | [INTERNATIONAL BUSINESS DEVELOPMENT INTERN](https://salesjobs.now/jobs/international-business-development-intern-924970513fe1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Issy les Moulineaux, France |  | Dec 7 |
 | Radisson Hotel Group | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ab14d1a3925a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Brussels, Belgium |  | Dec 5 |
 | Philips | [Internship: Sales - TikTok Shop Western Europe](https://salesjobs.now/jobs/internship-sales-tiktok-shop-western-europe-9f5fe9b599e7?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Dec 4 |
-| Medtronic | [Trainee Medizintechnik-Vertrieb (m/w/d) – CST Graduate Program Medtronic](https://salesjobs.now/jobs/trainee-medizintechnik-vertrieb-m-w-d-cst-graduate-program-medtronic-3239761db4cf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Mollsfeld, Germany | €51,600–€77,400/yr | Dec 4 |
 | L'Oréal | [Sales Internship - Luxe Division - Start November 2026](https://salesjobs.now/jobs/sales-internship-luxe-division-start-november-2026-7e07ac19f8ae?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Prague, Czechia |  | Dec 4 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-6726eeabbc6d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany | €44,000/yr | Dec 4 |
 | Stryker | [Sales Trainee (m/w/d) Foot & Ankle Region Ost](https://salesjobs.now/jobs/sales-trainee-m-w-d-foot-ankle-region-ost-10cb56679091?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Erfurt, Germany | €51,800–€86,300/yr | Dec 3 |
@@ -184,7 +183,6 @@ The field is what the company sells.
 | Hewlett Packard Enterprise | [Digital Sales Graduate](https://salesjobs.now/jobs/digital-sales-graduate-a92d96bcaf00?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Manchester, United Kingdom |  | Nov 26 |
 | Almirall | [Strategic Alliances Trainee](https://salesjobs.now/jobs/strategic-alliances-trainee-78aa3c58d8ac?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Barcelona, Spain |  | Nov 26 |
 | Honeywell | [Intern (Bach) Sales Ops (m/f/d)](https://salesjobs.now/jobs/intern-bach-sales-ops-m-f-d-d3cc7c7cae06?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bucuresti, Romania |  | Nov 25 |
-| Deutsche Bank | [Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)](https://salesjobs.now/jobs/internship-trade-finance-international-lending-sales-corporate-bank-milan-f-m-x-e9170090241f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Nov 25 |
 | PUMA | [Internship Sales](https://salesjobs.now/jobs/internship-sales-5629d86de39e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Nov 24 |
 | Unit4 | [Sales Ops & Revenue Strategy Internship](https://salesjobs.now/jobs/sales-ops-revenue-strategy-internship-55ce1d3c12f0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Lisbon, Portugal |  | Nov 23 |
 | Marriott International | [Events & Sales Intern (The Westin Dragonara Resort)](https://salesjobs.now/jobs/events-sales-intern-the-westin-dragonara-resort-d6d86f70aa18?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Malta |  | Nov 23 |
@@ -334,7 +332,7 @@ The field is what the company sells.
 | Bliro | [Internship - Sales Development Representative (m/f/d)](https://salesjobs.now/jobs/internship-sales-development-representative-m-f-d-91fb5b0b4753?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Apr 7 |
 | Air Charter Service | [Cargo Aircraft Charter Sales - Trainee Broker](https://salesjobs.now/jobs/cargo-aircraft-charter-sales-trainee-broker-0a6e1e3ab8a8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Madrid, Spain |  | Mar 24 |
 | Kraft Heinz | [Sales Intern](https://salesjobs.now/jobs/sales-intern-fcb299807344?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Prague, Czechia |  | Mar 16 |
-| Kraft Heinz | [Sales intern](https://salesjobs.now/jobs/sales-intern-312466ea7b6e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Mar 4 |
+| Kraft Heinz | [Sales intern](https://salesjobs.now/jobs/sales-intern-312466ea7b6e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Mar 4, 2026 |
 | Canonical | [Graduate Sales Development Representative (UK)](https://salesjobs.now/jobs/graduate-sales-development-representative-uk-69a2c1ba9e97?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Feb 27, 2026 |
 | TeamViewer | [Intern, Customer Renewal](https://salesjobs.now/jobs/intern-customer-renewal-0052472e4aaf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Göppingen, Germany | €1,566/mo | Feb 6, 2026 |
 | Avanade | [Sales Support Intern - Belgium](https://salesjobs.now/jobs/sales-support-intern-belgium-f1c70da9fcdb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Ghent, Belgium |  | Jan 14, 2026 |

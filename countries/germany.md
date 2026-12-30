@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Germany (2027)"
-description: "60 open sales internships and graduate sales jobs in Germany, at Marsh McLennan, Bosch, Techtronic Industries (TTI) and others. Updated every day."
+description: "59 open sales internships and graduate sales jobs in Germany, at Marsh McLennan, Bosch, Techtronic Industries (TTI) and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Germany (2027)
 
-**60 open at 41 companies, newest first. Updated Dec 29, 2026.**
+**59 open at 40 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Germany](https://salesjobs.now/countries/germany?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -26,7 +26,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Coty | [Intern Sales, Douglas Team (m/w/d)](https://salesjobs.now/jobs/intern-sales-douglas-team-m-w-d-02ea1756d5cf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Darmstadt, Germany |  | Dec 9 |
 | Texas Instruments | [FAST Development Program Technical Sales Engineering / Technical Account Management for Car OEMs (m/f/d) - Stuttgart](https://salesjobs.now/jobs/fast-development-program-technical-sales-engineering-technical-account-f7edbd06c49c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Stuttgart, Germany |  | Dec 8 |
 | Johnson & Johnson | [Associate Clinical Consultant (d/m/w) im Außendienst Trainee Sales Consultancy – Johnson & Johnson Electrophysiology](https://salesjobs.now/jobs/associate-clinical-consultant-d-m-w-im-au-endienst-trainee-sales-consultancy-7b3ff3d6b89c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Norderstedt, Germany |  | Dec 8 |
-| Medtronic | [Trainee Medizintechnik-Vertrieb (m/w/d) – CST Graduate Program Medtronic](https://salesjobs.now/jobs/trainee-medizintechnik-vertrieb-m-w-d-cst-graduate-program-medtronic-3239761db4cf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Mollsfeld, Germany | €51,600–€77,400/yr | Dec 4 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-6726eeabbc6d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany | €44,000/yr | Dec 4 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-eea3b06252d9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Dec 3 |
 | Stryker | [Sales Trainee (m/w/d) Foot & Ankle Region Ost](https://salesjobs.now/jobs/sales-trainee-m-w-d-foot-ankle-region-ost-10cb56679091?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Erfurt, Germany | €51,800–€86,300/yr | Dec 3 |

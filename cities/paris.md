@@ -5,7 +5,7 @@ description: "21 open sales internships and graduate sales jobs in and around Pa
 
 # Sales internships and graduate jobs in Paris (2027)
 
-**21 open at 17 companies, newest first. Updated Dec 29, 2026.**
+**21 open at 17 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

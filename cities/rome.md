@@ -5,7 +5,7 @@ description: "5 open sales internships and graduate sales jobs in and around Rom
 
 # Sales internships and graduate jobs in Rome (2027)
 
-**5 open at 3 companies, newest first. Updated Dec 29, 2026.**
+**5 open at 3 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

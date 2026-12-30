@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Milan (2027)"
-description: "20 open sales internships and graduate sales jobs in and around Milan, at Enpal, Marsh McLennan, Airbnb and others. Updated every day."
+description: "19 open sales internships and graduate sales jobs in and around Milan, at Enpal, Marsh McLennan, Airbnb and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Milan (2027)
 
-**20 open at 17 companies, newest first. Updated Dec 29, 2026.**
+**19 open at 16 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -18,7 +18,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Enpal | [Sales Team Lead Assistant Intern I Lavoro full-time in sede a Milano (f/m/x)](https://salesjobs.now/jobs/sales-team-lead-assistant-intern-i-lavoro-full-time-in-sede-a-milano-f-m-x-162888b86c1a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Dec 15 |
 | Doctolib | [Sales Enablement Intern (x/f/m) - Milan](https://salesjobs.now/jobs/sales-enablement-intern-x-f-m-milan-635d521e6787?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Dec 15 |
 | Marsh McLennan | [Junior Sales - Graduate Programme](https://salesjobs.now/jobs/junior-sales-graduate-programme-82b9969fdab3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Milan, Italy | €29,000/yr | Dec 10 |
-| Deutsche Bank | [Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)](https://salesjobs.now/jobs/internship-trade-finance-international-lending-sales-corporate-bank-milan-f-m-x-e9170090241f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Nov 25 |
 | Ericsson | [Technical Sales Support Intern](https://salesjobs.now/jobs/technical-sales-support-intern-823f7676bea5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Nov 13 |
 | Enpal | [Partnership Development Intern](https://salesjobs.now/jobs/partnership-development-intern-173aa4a627ab?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy | ALL 770K • Offers Bonus • 1k all bonus gross/yr, increase salary avaibable in base of seniority | Nov 11 |
 | Airbnb | [Sales Development Intern, Services, Italy](https://salesjobs.now/jobs/sales-development-intern-services-italy-d9a362c62a16?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy | €20,000/yr | Nov 11 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in France (2027)"
-description: "29 open sales internships and graduate sales jobs in France, at Aircall, Airbnb, Amazon and others. Updated every day."
+description: "30 open sales internships and graduate sales jobs in France, at Aircall, Airbnb, Amazon and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in France (2027)
 
-**29 open at 23 companies, newest first. Updated Dec 30, 2026.**
+**30 open at 24 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in France](https://salesjobs.now/countries/france?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -13,10 +13,11 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Unit4 | [BDR UK & International Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
-| Jimmy Choo | [Retail Sales Intern](https://salesjobs.now/jobs/retail-sales-intern-0ce0671b23af?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Serris, France | €24,000–€32,000/yr | Dec 22 |
 | Cisco | [Technical Sales Intern - Summer Internship - France](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-france-be2c85bea7a5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 22 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, Edge & Networking](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-edge-5d6302119201?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
 | Hilton | [Hilton Worldwide Sales Internship - Paris](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-paris-43764f891306?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |

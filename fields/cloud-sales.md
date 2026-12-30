@@ -1,11 +1,11 @@
 ---
 title: "Cloud sales internships and graduate jobs in Europe (2027)"
-description: "52 open cloud sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, HP Inc and others. Updated every day."
+description: "54 open cloud sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, HP Inc and others. Updated every day."
 ---
 
 # Cloud sales internships and graduate jobs in Europe (2027)
 
-**52 open at 11 companies, newest first. Updated Dec 30, 2026.**
+**54 open at 13 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| SolarWinds | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-67088408c879?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Cork, Ireland |  | Dec 30 |
+| Infobip | [Solution Engineering Intern](https://salesjobs.now/jobs/solution-engineering-intern-76ed4542835b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zagreb, Croatia |  | Dec 30 |
 | Microsoft | [Customer Success Account Mgmt INTERN](https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Germany | €2,409/mo | Dec 29 |
 | Cisco | [Technical Sales Intern - Summer Internship - UK](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-uk-0fb50ec3c6ad?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Feltham, United Kingdom |  | Dec 22 |
 | Cisco | [Technical Sales Intern - Summer Internship - Sweden](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-sweden-b0f8902bf093?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Stockholm, Sweden |  | Dec 22 |
@@ -28,8 +30,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, Edge & Networking](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-edge-5d6302119201?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Representative](https://salesjobs.now/jobs/graduate-partner-sales-representative-41911e52123e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Repesentative](https://salesjobs.now/jobs/graduate-partner-sales-repesentative-d57176a415e0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
-| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
+| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | HP Inc | [EMEA GSS Digital Enablement Graduate](https://salesjobs.now/jobs/emea-gss-digital-enablement-graduate-444b19ab85d3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €33,150–€36,150/yr | Dec 17 |
 | Hewlett Packard Enterprise | [Sales & Business Development Intern - Spanish Speaker](https://salesjobs.now/jobs/sales-business-development-intern-spanish-speaker-a253362e6a42?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Manchester, United Kingdom |  | Dec 15 |
 | Hewlett Packard Enterprise | [Pre-Sales Intern](https://salesjobs.now/jobs/pre-sales-intern-c4d6aec77c34?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Manchester, United Kingdom |  | Dec 15 |

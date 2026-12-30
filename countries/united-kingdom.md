@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in the UK (2027)"
-description: "77 open sales internships and graduate sales jobs in the UK, at Hewlett Packard Enterprise, DNA Payments, HP Inc and others. Updated every day."
+description: "76 open sales internships and graduate sales jobs in the UK, at Hewlett Packard Enterprise, DNA Payments, HP Inc and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in the UK (2027)
 
-**77 open at 41 companies, newest first. Updated Dec 30, 2026.**
+**76 open at 40 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in the UK](https://salesjobs.now/countries/united-kingdom?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -81,7 +81,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-9415d82fe5b8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 23 |
 | HP Inc | [Graduate Inside Account Executive](https://salesjobs.now/jobs/graduate-inside-account-executive-6fa45b73dc80?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Glasgow, United Kingdom |  | Sep 18 |
 | Cisco | [Splunk Solutions Engineer Intern](https://salesjobs.now/jobs/splunk-solutions-engineer-intern-c655417a6130?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 18 |
-| RCK Partners | [Graduate Business Development Representative](https://salesjobs.now/jobs/graduate-business-development-representative-25f9e3a89938?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Sep 17 |
 | Joblogic | [Graduate Sales Development Representative](https://salesjobs.now/jobs/graduate-sales-development-representative-643bb8d2dfbb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Birmingham, United Kingdom |  | Sep 9 |
 | Barclays | [Sales, Trading and Structuring Off Cycle Internship Programme 2027 London](https://salesjobs.now/jobs/sales-trading-and-structuring-off-cycle-internship-programme-2027-london-b05a3839947f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Canary Wharf, United Kingdom |  | Sep 9 |
 | ReliaQuest | [Graduate Sales - Business Development Representative](https://salesjobs.now/jobs/graduate-sales-business-development-representative-5360abf0a66c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Aug 19 |

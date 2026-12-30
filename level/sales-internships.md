@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Europe (2027)"
-description: "243 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
+description: "244 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
 ---
 
 # Sales internships in Europe (2027)
 
-**243 open at 109 companies, newest first. Updated Dec 30, 2026.**
+**244 open at 110 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,13 +13,17 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Unit4 | [BDR UK & International Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| SolarWinds | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-67088408c879?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Cork, Ireland |  | Dec 30 |
+| Infobip | [Solution Engineering Intern](https://salesjobs.now/jobs/solution-engineering-intern-76ed4542835b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zagreb, Croatia |  | Dec 30 |
 | Microsoft | [Customer Success Account Mgmt INTERN](https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Germany | €2,409/mo | Dec 29 |
+| Bosch | [Support & Sales Operations Internship](https://salesjobs.now/jobs/support-sales-operations-internship-82296d07b5d9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Beograd, Serbia |  | Dec 29 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
 | Hilton | [Hilton Worldwide Sales Internship - Madrid](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-madrid-9cb468b032c1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain | €500/mo | Dec 23 |
 | Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
-| Jimmy Choo | [Retail Sales Intern](https://salesjobs.now/jobs/retail-sales-intern-0ce0671b23af?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Serris, France | €24,000–€32,000/yr | Dec 22 |
 | Delivery Hero | [Intern Sales Executive Romania](https://salesjobs.now/jobs/intern-sales-executive-romania-0c19f43536ac?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bucharest, Romania |  | Dec 22 |
 | Delivery Hero | [Intern Account Manager Regions Spain](https://salesjobs.now/jobs/intern-account-manager-regions-spain-395b7df97e6d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 22 |
 | CrowdStrike | [Technical Account Management Intern (Barcelona, ESP)](https://salesjobs.now/jobs/technical-account-management-intern-barcelona-esp-03bb5dd3455c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 22 |
@@ -43,8 +47,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | INNIO | [Tele Sales Intern - German Speaking](https://salesjobs.now/jobs/tele-sales-intern-german-speaking-d9b1f05e91b4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Dec 21 |
 | Hilton | [Hilton Worldwide Sales Internship - Paris](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-paris-43764f891306?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
 | ABOUT YOU | [Intern Account Management (all genders)](https://salesjobs.now/jobs/intern-account-management-all-genders-6062f0471cbe?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hamburg, Germany |  | Dec 21 |
-| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
+| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | SAP | [SAP iXp Sales Intern - Sales and Communications Assistant](https://salesjobs.now/jobs/sap-ixp-sales-intern-sales-and-communications-assistant-39a49133608a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen, Denmark |  | Dec 17 |
 | Bosch | [Sales & Project Management Internship](https://salesjobs.now/jobs/sales-project-management-internship-8b77534f5f3a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Torino, Italy |  | Dec 17 |
 | beqom | [Business Development Analyst (Intern)](https://salesjobs.now/jobs/business-development-analyst-intern-453697668f09?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 16 |
@@ -52,8 +56,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Speexx | [Business Development Representative Intern - Rome (m/f/d)](https://salesjobs.now/jobs/business-development-representative-intern-rome-m-f-d-eba2f093c13f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rome, Italy |  | Dec 16 |
 | Bosch | [Extracurricular Internship: Sales Operations Support (f/m/div.)](https://salesjobs.now/jobs/extracurricular-internship-sales-operations-support-f-m-div-c1966d6f81ec?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Lisboa, Portugal |  | Dec 16 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-770db70d51a2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 15 |
-| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | The Hague, Netherlands |  | Dec 15 |
+| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-ddd072c388a9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Delft, Netherlands |  | Dec 15 |
 | Marriott International | [Intern, Reservations Sales (6 Months FTC) - W Barcelona](https://salesjobs.now/jobs/intern-reservations-sales-6-months-ftc-w-barcelona-c644f9885d80?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 15 |
 | Hewlett Packard Enterprise | [Sales & Business Development Intern - Spanish Speaker](https://salesjobs.now/jobs/sales-business-development-intern-spanish-speaker-a253362e6a42?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Manchester, United Kingdom |  | Dec 15 |
@@ -94,7 +98,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | KnowBe4 | [Sales Development Representative Intern (Located in London)](https://salesjobs.now/jobs/sales-development-representative-intern-located-in-london-e598a233b8fb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 3 |
 | Honeywell | [Sales Operations Intern (m/f/d)](https://salesjobs.now/jobs/sales-operations-intern-m-f-d-4a779ea5d29f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bracknell, United Kingdom and 1 more place |  | Dec 3 |
 | Delivery Hero | [Intern Sales Top Accounts North Portugal](https://salesjobs.now/jobs/intern-sales-top-accounts-north-portugal-9f1154d63ad5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Porto, Portugal |  | Dec 3 |
-| Procter & Gamble | [Sales Summer Internship 2027](https://salesjobs.now/jobs/sales-summer-internship-2027-168533ab88a3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen General, Denmark | DKK 31,000/mo | Dec 2 |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in German) (Located in the Netherlands)](https://salesjobs.now/jobs/sales-development-representative-intern-fluent-in-german-located-in-the-3d44281aec81?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Dec 2 |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in French) (Located in the Netherlands)](https://salesjobs.now/jobs/sales-development-representative-intern-fluent-in-french-located-in-the-5d9cb978561d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Dec 2 |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in Dutch) (Located in the Netherlands)](https://salesjobs.now/jobs/sales-development-representative-intern-fluent-in-dutch-located-in-the-733d9fc5ce28?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Dec 2 |
@@ -129,7 +132,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Vizzia | [Business Development Representative (BDR) Intern (Jan-Jun 2027)](https://salesjobs.now/jobs/business-development-representative-bdr-intern-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
 | Hewlett Packard Enterprise | [Cybersecurity Sales & Business - Part time Intern](https://salesjobs.now/jobs/cybersecurity-sales-business-part-time-intern-8c18744363d0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Las Rozas, Spain |  | Nov 20 |
 | Dyson | [E-Commerce Key Account Intern (January Start date)](https://salesjobs.now/jobs/e-commerce-key-account-intern-january-start-date-ac19bd020705?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
-| Coty | [Intern Sales Team Prestige Benelux](https://salesjobs.now/jobs/intern-sales-team-prestige-benelux-ed15a5a4da49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
 | Airbnb | [Partnerships Enablement Intern](https://salesjobs.now/jobs/partnerships-enablement-intern-29f84cb1a820?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 20 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-2f2bbb05371b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €34,000/yr | Nov 19 |
 | Thermo Fisher Scientific | [Digital Sales Intern - 12 months](https://salesjobs.now/jobs/digital-sales-intern-12-months-682d14916e81?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Loughborough, United Kingdom |  | Nov 18 |
@@ -164,7 +166,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Aon | [Internship - Sales Consultant Human Capital](https://salesjobs.now/jobs/internship-sales-consultant-human-capital-d20bb1b4840d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Nov 5 |
 | Luminovo | [GTM Engineering Intern / Revenue Operations (d/f/m)](https://salesjobs.now/jobs/gtm-engineering-intern-revenue-operations-d-f-m-439d1050be25?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany | €2,650–€3,150/mo | Nov 4 |
 | Lio (formerly askLio) | [Growth Associate Intern (all genders)](https://salesjobs.now/jobs/growth-associate-intern-all-genders-74cb9717f87e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Nov 4 |
-| Procter & Gamble | [Strategic Sales Internship](https://salesjobs.now/jobs/strategic-sales-internship-8c79e3d62952?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands | €1,200/mo | Nov 3 |
 | Hewlett Packard Enterprise | [Presales Solution Architect Intern (Стаж) (Evergreen)](https://salesjobs.now/jobs/presales-solution-architect-intern-evergreen-2edda54ef0f3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sofia, Bulgaria |  | Nov 3 |
 | CrowdStrike | [Sales Technical Intern - Summer 2027 (Remote, GBR)](https://salesjobs.now/jobs/sales-technical-intern-summer-2027-remote-gbr-a6ed074f2e82?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | United Kingdom |  | Nov 2 |
 | Chanel | [Internship – Sales & Operations Support – December 2026 – Amsterdam – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-december-2026-amsterdam-m-f-d-a2eb806ae246?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 2 |

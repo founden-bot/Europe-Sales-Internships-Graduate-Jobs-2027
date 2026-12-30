@@ -1,11 +1,11 @@
 ---
 title: "Bosch: sales internships and graduate sales jobs (2027)"
-description: "10 open sales internships and graduate sales jobs at Bosch. Updated every day."
+description: "11 open sales internships and graduate sales jobs at Bosch. Updated every day."
 ---
 
 # Bosch: sales internships and graduate sales jobs (2027)
 
-**10 open, newest first. Updated Dec 30, 2026.**
+**11 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Bosch on SalesJobs.Now](https://salesjobs.now/platforms/bosch?utm_source=github&utm_medium=europe-sales-internship-list) says how it hires and pays.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bosch | [Support & Sales Operations Internship](https://salesjobs.now/jobs/support-sales-operations-internship-82296d07b5d9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Beograd, Serbia |  | Dec 29 |
 | Bosch | [Sales & Project Support Internship](https://salesjobs.now/jobs/sales-project-support-internship-fc7d058a5817?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Torino, Italy |  | Dec 22 |
 | Bosch | [Sales & Project Management Internship](https://salesjobs.now/jobs/sales-project-management-internship-8b77534f5f3a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Torino, Italy |  | Dec 17 |
 | Bosch | [Extracurricular Internship: Sales Operations Support (f/m/div.)](https://salesjobs.now/jobs/extracurricular-internship-sales-operations-support-f-m-div-c1966d6f81ec?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Lisboa, Portugal |  | Dec 16 |

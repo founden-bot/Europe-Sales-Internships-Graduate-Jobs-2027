@@ -1,11 +1,11 @@
 ---
 title: "Graduate sales jobs and trainee programs in Europe (2027)"
-description: "108 open graduate sales jobs and trainee programs in Europe, at Marsh McLennan, HP Inc, DNA Payments and others. Updated every day."
+description: "107 open graduate sales jobs and trainee programs in Europe, at Marsh McLennan, HP Inc, DNA Payments and others. Updated every day."
 ---
 
 # Graduate sales jobs and trainee programs in Europe (2027)
 
-**108 open at 59 companies, newest first. Updated Dec 30, 2026.**
+**107 open at 58 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -76,8 +76,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Denk Pharma | [Trainee (m/w/d) International Sales Management - französischsprachige Region](https://salesjobs.now/jobs/trainee-m-w-d-international-sales-management-franzosischsprachige-region-cccd8d8e92da?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | München, Germany |  | Nov 2 |
 | Johnson & Johnson | [Key Account Specialist Immunology / Early Career](https://salesjobs.now/jobs/key-account-specialist-immunology-early-career-61eeeefcc066?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Prague, Czechia | CZK 496,000–CZK 770,500/yr | Oct 31 |
 | HP Inc | [Graduate Commercial Inside Account Executive with French](https://salesjobs.now/jobs/graduate-commercial-inside-account-executive-with-french-860333699f75?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €35,400–€48,150/yr OTE | Oct 31 |
-| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 31 |
 | Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Barcelona, Spain |  | Oct 31 |
+| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 31 |
 | Salesforce | [Commercial Graduate Rotation Program - Solution Engineer Path - German Speaking Markets](https://salesjobs.now/jobs/commercial-graduate-rotation-program-solution-engineer-path-german-speaking-40e4b7831cdb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Dublin, Ireland |  | Oct 30 |
 | Marsh McLennan | [Graduate Program – Sales Talent Program (m/w/d)](https://salesjobs.now/jobs/graduate-program-sales-talent-program-m-w-d-3880f0587fce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Stuttgart, Germany | €52,000/yr | Oct 30 |
 | Hewlett Packard Enterprise | [Pre-Sales Graduate](https://salesjobs.now/jobs/pre-sales-graduate-a81a64333441?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Winnersh, United Kingdom |  | Oct 29 |
@@ -97,7 +97,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kearys Motor Group | [Sales Graduate Programme](https://salesjobs.now/jobs/sales-graduate-programme-9c395260d05f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Dublin, Ireland |  | Oct 1 |
 | Lexroom | [Graduate Program Sales / Italian Market (Milan)](https://salesjobs.now/jobs/graduate-program-sales-italian-market-milan-84f48db2f00d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Milan, Italy |  | Sep 28 |
 | HP Inc | [Graduate Inside Account Executive](https://salesjobs.now/jobs/graduate-inside-account-executive-6fa45b73dc80?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Glasgow, United Kingdom |  | Sep 18 |
-| RCK Partners | [Graduate Business Development Representative](https://salesjobs.now/jobs/graduate-business-development-representative-25f9e3a89938?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Sep 17 |
 | Mondelēz International | [Taste The Future Commercial Trainee (M/F/X) – Sales - Mechelen (near Brussels), Belgium - 2027](https://salesjobs.now/jobs/taste-the-future-commercial-trainee-m-f-x-sales-mechelen-near-brussels-belgium-714f4ef20682?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Mechelen, Belgium |  | Sep 17 |
 | R+V Versicherung | [Trainee Versicherungen Bankenvertrieb (m/w/d)](https://salesjobs.now/jobs/trainee-versicherungen-bankenvertrieb-m-w-d-f59acd6298e1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Leipzig, Germany |  | Sep 16 |
 | Joblogic | [Graduate Sales Development Representative](https://salesjobs.now/jobs/graduate-sales-development-representative-643bb8d2dfbb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Birmingham, United Kingdom |  | Sep 9 |

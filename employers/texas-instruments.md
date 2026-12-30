@@ -13,8 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
+| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | Texas Instruments | [FAST Development Program Technical Sales Engineering / Technical Account Management for Car OEMs (m/f/d) - Stuttgart](https://salesjobs.now/jobs/fast-development-program-technical-sales-engineering-technical-account-f7edbd06c49c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Stuttgart, Germany |  | Dec 8 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-469c96ffd38f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Timisoara, Romania |  | Nov 9 |
 | Texas Instruments | [Technical Sales Engineering Intern m/f/d](https://salesjobs.now/jobs/technical-sales-engineering-intern-m-f-d-8c3365f037d5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Garching b. Muenchen, Germany |  | Oct 22 |

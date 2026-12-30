@@ -1,11 +1,11 @@
 ---
 title: "CPG sales internships and graduate jobs in Europe (2027)"
-description: "25 open CPG sales internships and graduate jobs in Europe, at Kraft Heinz, L'Or\u00e9al, PepsiCo and others. Updated every day."
+description: "22 open CPG sales internships and graduate jobs in Europe, at Kraft Heinz, L'Or\u00e9al, PepsiCo and others. Updated every day."
 ---
 
 # CPG sales internships and graduate jobs in Europe (2027)
 
-**25 open at 13 companies, newest first. Updated Dec 30, 2026.**
+**22 open at 12 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -18,14 +18,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | L'Oréal | [Business Development Graduate - Consumer Products Division](https://salesjobs.now/jobs/business-development-graduate-consumer-products-division-e34b7a065c4d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Copenhagen, Denmark |  | Dec 11 |
 | Coty | [Intern Sales, Douglas Team (m/w/d)](https://salesjobs.now/jobs/intern-sales-douglas-team-m-w-d-02ea1756d5cf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Darmstadt, Germany |  | Dec 9 |
 | L'Oréal | [Sales Internship - Luxe Division - Start November 2026](https://salesjobs.now/jobs/sales-internship-luxe-division-start-november-2026-7e07ac19f8ae?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Prague, Czechia |  | Dec 4 |
-| Procter & Gamble | [Sales Summer Internship 2027](https://salesjobs.now/jobs/sales-summer-internship-2027-168533ab88a3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen General, Denmark | DKK 31,000/mo | Dec 2 |
 | Reckitt | [Sales Systems & Reporting Intern](https://salesjobs.now/jobs/sales-systems-reporting-intern-e9d1f77fb6e2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Warszawa, Poland |  | Nov 27 |
 | PepsiCo | [First Gen: Sales AFH Intern](https://salesjobs.now/jobs/first-gen-sales-afh-intern-8bcfc1ad0b11?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zaventem, Belgium | €1,077/mo | Nov 27 |
 | Dyson | [E-Commerce Key Account Intern (January Start date)](https://salesjobs.now/jobs/e-commerce-key-account-intern-january-start-date-ac19bd020705?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
-| Coty | [Intern Sales Team Prestige Benelux](https://salesjobs.now/jobs/intern-sales-team-prestige-benelux-ed15a5a4da49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
 | ZURU | [Sales Specialist - Internship](https://salesjobs.now/jobs/sales-specialist-internship-6ca8f8a90305?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Warsaw, Poland |  | Nov 12 |
 | PepsiCo | [First Gen: Sales Intern Discount Belgium](https://salesjobs.now/jobs/first-gen-sales-intern-discount-belgium-5606aa4ab60f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zaventem, Belgium | €1,077/mo | Nov 6 |
-| Procter & Gamble | [Strategic Sales Internship](https://salesjobs.now/jobs/strategic-sales-internship-8c79e3d62952?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands | €1,200/mo | Nov 3 |
 | Chanel | [Internship – Sales & Operations Support – December 2026 – Amsterdam – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-december-2026-amsterdam-m-f-d-a2eb806ae246?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 2 |
 | Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Mars | [Internship Global Sales](https://salesjobs.now/jobs/internship-global-sales-ab67444049b6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 29 |

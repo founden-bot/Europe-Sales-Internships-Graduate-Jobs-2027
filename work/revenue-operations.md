@@ -1,11 +1,11 @@
 ---
 title: "Revenue operations internships and graduate jobs in Europe (2027)"
-description: "38 open revenue operations internships and graduate jobs in Europe, at Honeywell, Bosch, Ayvens and others. Updated every day."
+description: "39 open revenue operations internships and graduate jobs in Europe, at Bosch, Honeywell, Ayvens and others. Updated every day."
 ---
 
 # Revenue operations internships and graduate jobs in Europe (2027)
 
-**38 open at 31 companies, newest first. Updated Dec 30, 2026.**
+**39 open at 31 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bosch | [Support & Sales Operations Internship](https://salesjobs.now/jobs/support-sales-operations-internship-82296d07b5d9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Beograd, Serbia |  | Dec 29 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
 | Bosch | [Sales & Project Support Internship](https://salesjobs.now/jobs/sales-project-support-internship-fc7d058a5817?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Torino, Italy |  | Dec 22 |

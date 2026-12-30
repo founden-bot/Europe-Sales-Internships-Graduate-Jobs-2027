@@ -1,11 +1,11 @@
 ---
 title: "Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)"
-description: "99 open sales development (SDR and BDR) internships and graduate jobs in Europe, at SAP, Hewlett Packard Enterprise, DNA Payments and others. Updated every day."
+description: "100 open sales development (SDR and BDR) internships and graduate jobs in Europe, at SAP, Hewlett Packard Enterprise, DNA Payments and others. Updated every day."
 ---
 
 # Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)
 
-**99 open at 54 companies, newest first. Updated Dec 30, 2026.**
+**100 open at 54 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,6 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Unit4 | [BDR UK & International Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
 | Hilton | [Hilton Worldwide Sales Internship - Madrid](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-madrid-9cb468b032c1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain | €500/mo | Dec 23 |
 | DNA Payments | [Trainee Sales Representative - Southampton](https://salesjobs.now/jobs/trainee-sales-representative-southampton-1838f0289670?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Southampton, United Kingdom |  | Dec 23 |
@@ -76,8 +78,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Aon | [Internship - Sales Consultant Human Capital](https://salesjobs.now/jobs/internship-sales-consultant-human-capital-d20bb1b4840d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Nov 5 |
 | Lio (formerly askLio) | [Growth Associate Intern (all genders)](https://salesjobs.now/jobs/growth-associate-intern-all-genders-74cb9717f87e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Nov 4 |
 | Hewlett Packard Enterprise | [Sales Development Representative - Intern (Placement)](https://salesjobs.now/jobs/sales-development-representative-intern-placement-223ed5ad16d4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Manchester, United Kingdom |  | Oct 31 |
-| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 31 |
 | Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Barcelona, Spain |  | Oct 31 |
+| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 31 |
 | Talentware | [Business Development Representative Intern](https://salesjobs.now/jobs/business-development-representative-intern-cc8c4b7d13e9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Oct 30 |
 | Gartner | [Sales Internship, London, Summer 2027 (2028 Graduates)](https://salesjobs.now/jobs/sales-internship-london-summer-2027-2028-graduates-7b631f5aee55?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Oct 30 |
 | Gartner | [Sales Internship, Barcelona, Summer 2027 (2028 Graduates)](https://salesjobs.now/jobs/sales-internship-barcelona-summer-2027-2028-graduates-7d3124f5539f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Oct 30 |
@@ -89,7 +91,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Accor | [Sales&Marketing Internship](https://salesjobs.now/jobs/sales-marketing-internship-60b6e8354f21?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hyde Hotel Ibiza, Spain |  | Oct 7 |
 | Moss | [Graduate Sales Associate (f/m/d)](https://salesjobs.now/jobs/graduate-sales-associate-f-m-d-bd3457ea855a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Berlin, Germany | €60,000/yr OTE | Oct 2 |
 | Euronext | [Business Development Analyst Intern](https://salesjobs.now/jobs/business-development-analyst-intern-e540e364b90a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Dublin, Ireland |  | Sep 23 |
-| RCK Partners | [Graduate Business Development Representative](https://salesjobs.now/jobs/graduate-business-development-representative-25f9e3a89938?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Sep 17 |
 | DNP Photo Imaging Europe | [Internship - Sales Junior m/f](https://salesjobs.now/jobs/internship-sales-junior-m-f-f59e0c81fa2c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Sep 17 |
 | Vocca | [Business Development Representative (BDR) — End-of-Studies Internship](https://salesjobs.now/jobs/business-development-representative-bdr-end-of-studies-internship-d7253c3e0dc4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Sep 15 |
 | Andercore | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-faae85ca47c0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €2.40K/mo | Sep 15 |

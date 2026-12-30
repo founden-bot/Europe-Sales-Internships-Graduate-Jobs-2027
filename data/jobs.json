@@ -4,6 +4,96 @@
  "updated": "2026-12-30",
  "jobs": [
   {
+   "company": "Unit4",
+   "title": "BDR UK & International Intern/Alternance (Unit4 - Napta)",
+   "places": [
+    "Paris, France"
+   ],
+   "countries": [
+    "France"
+   ],
+   "level": "internship",
+   "cities": [
+    "Paris"
+   ],
+   "fields": [
+    "tech sales",
+    "SaaS sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Unit4",
+   "title": "BDR French Mid-Market Intern/Alternance (Unit4 - Napta)",
+   "places": [
+    "Paris, France"
+   ],
+   "countries": [
+    "France"
+   ],
+   "level": "internship",
+   "cities": [
+    "Paris"
+   ],
+   "fields": [
+    "tech sales",
+    "SaaS sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "SolarWinds",
+   "title": "Solutions Engineering Intern",
+   "places": [
+    "Cork, Ireland"
+   ],
+   "countries": [
+    "Ireland"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "cloud sales"
+   ],
+   "kind": "sales-engineering",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/solutions-engineering-intern-67088408c879?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Infobip",
+   "title": "Solution Engineering Intern",
+   "places": [
+    "Zagreb, Croatia"
+   ],
+   "countries": [
+    "Croatia"
+   ],
+   "level": "internship",
+   "cities": [
+    "Zagreb"
+   ],
+   "fields": [
+    "tech sales",
+    "cloud sales"
+   ],
+   "kind": "sales-engineering",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/solution-engineering-intern-76ed4542835b?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
    "company": "Microsoft",
    "title": "Customer Success Account Mgmt INTERN",
    "places": [
@@ -23,6 +113,26 @@
    "season": null,
    "posted": "2026-12-29",
    "url": "https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Bosch",
+   "title": "Support & Sales Operations Internship",
+   "places": [
+    "Beograd, Serbia"
+   ],
+   "countries": [
+    "Serbia"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "revenue-operations",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/support-sales-operations-internship-82296d07b5d9?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Workday",
@@ -275,24 +385,6 @@
    "season": null,
    "posted": "2026-12-22",
    "url": "https://salesjobs.now/jobs/graduate-sales-consultant-51cac2a43280?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Jimmy Choo",
-   "title": "Retail Sales Intern",
-   "places": [
-    "Serris, France"
-   ],
-   "countries": [
-    "France"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [],
-   "kind": "retail-sales",
-   "pay": "€24,000–€32,000/yr",
-   "season": null,
-   "posted": "2026-12-22",
-   "url": "https://salesjobs.now/jobs/retail-sales-intern-0ce0671b23af?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Howdens",
@@ -921,27 +1013,6 @@
    "company": "Texas Instruments",
    "title": "Technical Sales Engineering Intern",
    "places": [
-    "Helsinki, Finland"
-   ],
-   "countries": [
-    "Finland"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "cloud sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-17",
-   "url": "https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Technical Sales Engineering Intern",
-   "places": [
     "Sweden"
    ],
    "countries": [
@@ -958,6 +1029,27 @@
    "season": null,
    "posted": "2026-12-17",
    "url": "https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Texas Instruments",
+   "title": "Technical Sales Engineering Intern",
+   "places": [
+    "Helsinki, Finland"
+   ],
+   "countries": [
+    "Finland"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "cloud sales"
+   ],
+   "kind": "sales-engineering",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-17",
+   "url": "https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Techtronic Industries (TTI)",
@@ -1218,24 +1310,6 @@
    "company": "The Social Hub",
    "title": "Summer Sales Intern",
    "places": [
-    "Rotterdam, Netherlands"
-   ],
-   "countries": [
-    "Netherlands"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [],
-   "kind": "retail-sales",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-15",
-   "url": "https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "The Social Hub",
-   "title": "Summer Sales Intern",
-   "places": [
     "The Hague, Netherlands"
    ],
    "countries": [
@@ -1249,6 +1323,24 @@
    "season": null,
    "posted": "2026-12-15",
    "url": "https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "The Social Hub",
+   "title": "Summer Sales Intern",
+   "places": [
+    "Rotterdam, Netherlands"
+   ],
+   "countries": [
+    "Netherlands"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [],
+   "kind": "retail-sales",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "The Social Hub",
@@ -2525,28 +2617,6 @@
    "url": "https://salesjobs.now/jobs/intern-sales-top-accounts-north-portugal-9f1154d63ad5?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
-   "company": "Procter & Gamble",
-   "title": "Sales Summer Internship 2027",
-   "places": [
-    "Copenhagen General, Denmark"
-   ],
-   "countries": [
-    "Denmark"
-   ],
-   "level": "internship",
-   "cities": [
-    "Copenhagen"
-   ],
-   "fields": [
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "DKK 31,000/mo",
-   "season": "Summer 2027",
-   "posted": "2026-12-02",
-   "url": "https://salesjobs.now/jobs/sales-summer-internship-2027-168533ab88a3?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
    "company": "KnowBe4",
    "title": "Sales Development Representative Intern(Fluent in German) (Located in the Netherlands)",
    "places": [
@@ -3431,28 +3501,6 @@
    "season": null,
    "posted": "2026-11-20",
    "url": "https://salesjobs.now/jobs/e-commerce-key-account-intern-january-start-date-ac19bd020705?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Coty",
-   "title": "Intern Sales Team Prestige Benelux",
-   "places": [
-    "Amsterdam, Netherlands"
-   ],
-   "countries": [
-    "Netherlands"
-   ],
-   "level": "internship",
-   "cities": [
-    "Amsterdam"
-   ],
-   "fields": [
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/intern-sales-team-prestige-benelux-ed15a5a4da49?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Airbnb",
@@ -4414,26 +4462,6 @@
    "url": "https://salesjobs.now/jobs/group-sales-trainee-w-m-d-01e1481f1d09?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
-   "company": "Procter & Gamble",
-   "title": "Strategic Sales Internship",
-   "places": [
-    "Rotterdam, Netherlands"
-   ],
-   "countries": [
-    "Netherlands"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "€1,200/mo",
-   "season": null,
-   "posted": "2026-11-03",
-   "url": "https://salesjobs.now/jobs/strategic-sales-internship-8c79e3d62952?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
    "company": "Octopus Legacy",
    "title": "Graduate Sales Associate",
    "places": [
@@ -4725,26 +4753,6 @@
    "company": "Gartner",
    "title": "Sales Development Program ( Feb 2027 Cohort)",
    "places": [
-    "London, United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "level": "graduate",
-   "cities": [
-    "London"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-31",
-   "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Gartner",
-   "title": "Sales Development Program ( Feb 2027 Cohort)",
-   "places": [
     "Barcelona, Spain"
    ],
    "countries": [
@@ -4760,6 +4768,26 @@
    "season": null,
    "posted": "2026-10-31",
    "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Gartner",
+   "title": "Sales Development Program ( Feb 2027 Cohort)",
+   "places": [
+    "London, United Kingdom"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "level": "graduate",
+   "cities": [
+    "London"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-31",
+   "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "GE HealthCare",
@@ -6114,26 +6142,6 @@
    "season": null,
    "posted": "2026-09-18",
    "url": "https://salesjobs.now/jobs/splunk-solutions-engineer-intern-c655417a6130?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "RCK Partners",
-   "title": "Graduate Business Development Representative",
-   "places": [
-    "London, United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "level": "graduate",
-   "cities": [
-    "London"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-17",
-   "url": "https://salesjobs.now/jobs/graduate-business-development-representative-25f9e3a89938?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Mondelēz International",

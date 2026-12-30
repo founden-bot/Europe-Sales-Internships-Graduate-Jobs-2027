@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships and graduate jobs in Europe (2027)"
-description: "148 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
+description: "152 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
 ---
 
 # Tech sales internships and graduate jobs in Europe (2027)
 
-**148 open at 63 companies, newest first. Updated Dec 30, 2026.**
+**152 open at 65 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,10 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Unit4 | [BDR UK & International Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| SolarWinds | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-67088408c879?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Cork, Ireland |  | Dec 30 |
+| Infobip | [Solution Engineering Intern](https://salesjobs.now/jobs/solution-engineering-intern-76ed4542835b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zagreb, Croatia |  | Dec 30 |
 | Microsoft | [Customer Success Account Mgmt INTERN](https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Germany | €2,409/mo | Dec 29 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
@@ -42,8 +46,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Oracle | [Customer Success Services Sales Intern](https://salesjobs.now/jobs/customer-success-services-sales-intern-1a94be26198e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Representative](https://salesjobs.now/jobs/graduate-partner-sales-representative-41911e52123e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Repesentative](https://salesjobs.now/jobs/graduate-partner-sales-repesentative-d57176a415e0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
-| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
+| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | SAP | [SAP iXp Sales Intern - Sales and Communications Assistant](https://salesjobs.now/jobs/sap-ixp-sales-intern-sales-and-communications-assistant-39a49133608a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen, Denmark |  | Dec 17 |
 | HP Inc | [EMEA GSS Digital Enablement Graduate](https://salesjobs.now/jobs/emea-gss-digital-enablement-graduate-444b19ab85d3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €33,150–€36,150/yr | Dec 17 |
 | beqom | [Business Development Analyst (Intern)](https://salesjobs.now/jobs/business-development-analyst-intern-453697668f09?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 16 |

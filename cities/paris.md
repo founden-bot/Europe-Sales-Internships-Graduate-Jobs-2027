@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Paris (2027)"
-description: "21 open sales internships and graduate sales jobs in and around Paris, at Aircall, Airbnb, Adobe and others. Updated every day."
+description: "23 open sales internships and graduate sales jobs in and around Paris, at Aircall, Airbnb, Unit4 and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Paris (2027)
 
-**21 open at 17 companies, newest first. Updated Dec 30, 2026.**
+**23 open at 18 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,6 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Unit4 | [BDR UK & International Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | Cisco | [Technical Sales Intern - Summer Internship - France](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-france-be2c85bea7a5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 22 |

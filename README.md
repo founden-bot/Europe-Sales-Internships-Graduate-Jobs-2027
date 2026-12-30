@@ -2,9 +2,9 @@
 
 Open sales and business development internships, graduate programmes and trainee jobs at companies hiring in the UK, Germany, France, Spain, Italy, the Netherlands and the rest of Europe, for students and recent graduates in any subject.
 
-**351 open jobs at 155 companies in 21 countries. Updated Dec 30, 2026.**
+**351 open jobs at 155 companies in 23 countries. Updated Dec 30, 2026.**
 
-[SalesJobs.Now](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (54 of them do).
+[SalesJobs.Now](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (51 of them do).
 
 Read the job page for the language the work is done in and for what you need to work in that country: a posting written in English can still ask for German or French, and some internships are only for students whose university signs an agreement.
 
@@ -16,35 +16,35 @@ Read the job page for the language the work is done in and for what you need to 
 
 ## By season
 
-[Summer 2027](starts/summer-2027.md) (7)
+[Summer 2027](starts/summer-2027.md) (6)
 
 Only the jobs whose title names a season are counted here.
 
 ## Internships or graduate jobs
 
-[Sales internships](level/sales-internships.md) (243), [Graduate sales jobs and trainee programs](level/graduate-sales-jobs-and-trainee-programs.md) (108)
+[Sales internships](level/sales-internships.md) (244), [Graduate sales jobs and trainee programs](level/graduate-sales-jobs-and-trainee-programs.md) (107)
 
 ## By kind of work
 
-[Sales development (SDR and BDR)](work/sales-development-sdr-and-bdr.md) (99), [Sales engineering](work/sales-engineering.md) (42), [Revenue operations](work/revenue-operations.md) (38), [Account management](work/account-management.md) (30), [Retail sales](work/retail-sales.md) (29), [Partner sales](work/partner-sales.md) (12), [Customer success](work/customer-success.md) (7)
+[Sales development (SDR and BDR)](work/sales-development-sdr-and-bdr.md) (100), [Account executive](work/account-executive.md) (89), [Sales engineering](work/sales-engineering.md) (44), [Revenue operations](work/revenue-operations.md) (39), [Account management](work/account-management.md) (30), [Retail sales](work/retail-sales.md) (28), [Partner sales](work/partner-sales.md) (12), [Customer success](work/customer-success.md) (7)
 
 ## By field
 
-[Tech sales](fields/tech-sales.md) (148), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (57), [Cloud sales](fields/cloud-sales.md) (52), [SaaS sales](fields/saas-sales.md) (33), [CPG sales](fields/cpg-sales.md) (25), [Fintech sales](fields/fintech-sales.md) (21), [Cybersecurity sales](fields/cybersecurity-sales.md) (18), [Insurance sales](fields/insurance-sales.md) (17), [Media sales](fields/media-sales.md) (17), [Food and beverage sales](fields/food-and-beverage-sales.md) (14), [Medical sales](fields/medical-sales.md) (12), [Medical device sales](fields/medical-device-sales.md) (8), [AI sales](fields/ai-sales.md) (7), [Logistics sales](fields/logistics-sales.md) (7)
+[Tech sales](fields/tech-sales.md) (152), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (58), [Cloud sales](fields/cloud-sales.md) (54), [SaaS sales](fields/saas-sales.md) (35), [CPG sales](fields/cpg-sales.md) (22), [Fintech sales](fields/fintech-sales.md) (21), [Cybersecurity sales](fields/cybersecurity-sales.md) (18), [Insurance sales](fields/insurance-sales.md) (17), [Media sales](fields/media-sales.md) (17), [Food and beverage sales](fields/food-and-beverage-sales.md) (14), [Medical sales](fields/medical-sales.md) (12), [Medical device sales](fields/medical-device-sales.md) (8), [AI sales](fields/ai-sales.md) (7), [Logistics sales](fields/logistics-sales.md) (7)
 
 The field is what the company sells.
 
 ## By country
 
-[United Kingdom](countries/united-kingdom.md) (77), [Germany](countries/germany.md) (59), [Spain](countries/spain.md) (48), [Italy](countries/italy.md) (38), [Netherlands](countries/netherlands.md) (38), [France](countries/france.md) (29), [Belgium](countries/belgium.md) (10), [Ireland](countries/ireland.md) (8), [Poland](countries/poland.md) (6), [Sweden](countries/sweden.md) (6), [Czechia](countries/czechia.md) (5), [Denmark](countries/denmark.md) (5), [Hungary](countries/hungary.md) (4), [Romania](countries/romania.md) (4), [Luxembourg](countries/luxembourg.md) (3), [Portugal](countries/portugal.md) (3), [Slovakia](countries/slovakia.md) (3), [Austria](countries/austria.md) (2), [Finland](countries/finland.md) (2), [Bulgaria](countries/bulgaria.md) (1), [Malta](countries/malta.md) (1)
+[United Kingdom](countries/united-kingdom.md) (76), [Germany](countries/germany.md) (59), [Spain](countries/spain.md) (48), [Italy](countries/italy.md) (38), [Netherlands](countries/netherlands.md) (36), [France](countries/france.md) (30), [Belgium](countries/belgium.md) (10), [Ireland](countries/ireland.md) (9), [Poland](countries/poland.md) (6), [Sweden](countries/sweden.md) (6), [Czechia](countries/czechia.md) (5), [Denmark](countries/denmark.md) (4), [Hungary](countries/hungary.md) (4), [Romania](countries/romania.md) (4), [Luxembourg](countries/luxembourg.md) (3), [Portugal](countries/portugal.md) (3), [Slovakia](countries/slovakia.md) (3), [Austria](countries/austria.md) (2), [Finland](countries/finland.md) (2), [Bulgaria](countries/bulgaria.md) (1), [Croatia](countries/croatia.md) (1), [Malta](countries/malta.md) (1), [Serbia](countries/serbia.md) (1)
 
 ## By city
 
-[Barcelona](cities/barcelona.md) (27), [London](cities/london.md) (24), [Paris](cities/paris.md) (21), [Milan](cities/milan.md) (19), [Madrid](cities/madrid.md) (17), [Amsterdam](cities/amsterdam.md) (15), [Munich](cities/munich.md) (12), [Berlin](cities/berlin.md) (11), [Manchester](cities/manchester.md) (7), [Warsaw](cities/warsaw.md) (6), [Brussels](cities/brussels.md) (5), [Dublin](cities/dublin.md) (5), [Prague](cities/prague.md) (5), [Rome](cities/rome.md) (5)
+[Barcelona](cities/barcelona.md) (27), [London](cities/london.md) (23), [Paris](cities/paris.md) (23), [Milan](cities/milan.md) (19), [Madrid](cities/madrid.md) (17), [Amsterdam](cities/amsterdam.md) (14), [Munich](cities/munich.md) (12), [Berlin](cities/berlin.md) (11), [Manchester](cities/manchester.md) (7), [Warsaw](cities/warsaw.md) (6), [Brussels](cities/brussels.md) (5), [Dublin](cities/dublin.md) (5), [Prague](cities/prague.md) (5), [Rome](cities/rome.md) (5)
 
 ## By company
 
-[Hewlett Packard Enterprise](employers/hewlett-packard-enterprise.md) (15), [The Social Hub](employers/the-social-hub.md) (14), [Amazon](employers/amazon.md) (12), [Cisco](employers/cisco.md) (12), [SAP](employers/sap.md) (12), [Marsh McLennan](employers/marsh-mclennan.md) (11), [Bosch](employers/bosch.md) (10), [HP Inc](employers/hp-inc.md) (9), [Delivery Hero](employers/delivery-hero.md) (7), [Texas Instruments](employers/texas-instruments.md) (7), [Aircall](employers/aircall.md) (6), [DNA Payments](employers/dna-payments.md) (6), [KnowBe4](employers/knowbe4.md) (6), [Honeywell](employers/honeywell.md) (5), [NBCUniversal](employers/nbcuniversal.md) (5)
+[Hewlett Packard Enterprise](employers/hewlett-packard-enterprise.md) (15), [The Social Hub](employers/the-social-hub.md) (14), [Amazon](employers/amazon.md) (12), [Cisco](employers/cisco.md) (12), [SAP](employers/sap.md) (12), [Bosch](employers/bosch.md) (11), [Marsh McLennan](employers/marsh-mclennan.md) (11), [HP Inc](employers/hp-inc.md) (9), [Delivery Hero](employers/delivery-hero.md) (7), [Texas Instruments](employers/texas-instruments.md) (7), [Aircall](employers/aircall.md) (6), [DNA Payments](employers/dna-payments.md) (6), [KnowBe4](employers/knowbe4.md) (6), [Honeywell](employers/honeywell.md) (5), [NBCUniversal](employers/nbcuniversal.md) (5)
 
 ## Guides
 
@@ -55,11 +55,16 @@ The field is what the company sells.
 
 ## The newest jobs
 
-289 jobs, at most 5 of each company. The other 62 are on the pages by country, city, field and company above.
+288 jobs, at most 5 of each company. The other 63 are on the pages by country, city, field and company above.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Unit4 | [BDR UK & International Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
+| SolarWinds | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-67088408c879?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Cork, Ireland |  | Dec 30 |
+| Infobip | [Solution Engineering Intern](https://salesjobs.now/jobs/solution-engineering-intern-76ed4542835b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zagreb, Croatia |  | Dec 30 |
 | Microsoft | [Customer Success Account Mgmt INTERN](https://salesjobs.now/jobs/customer-success-account-mgmt-intern-b0e28b8c8fd2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Germany | €2,409/mo | Dec 29 |
+| Bosch | [Support & Sales Operations Internship](https://salesjobs.now/jobs/support-sales-operations-internship-82296d07b5d9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Beograd, Serbia |  | Dec 29 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
 | Hilton | [Hilton Worldwide Sales Internship - Madrid](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-madrid-9cb468b032c1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain | €500/mo | Dec 23 |
@@ -71,7 +76,6 @@ The field is what the company sells.
 | Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
 | Kubus | [Graduate Sales Consultant](https://salesjobs.now/jobs/graduate-sales-consultant-51cac2a43280?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Leatherhead, United Kingdom |  | Dec 22 |
-| Jimmy Choo | [Retail Sales Intern](https://salesjobs.now/jobs/retail-sales-intern-0ce0671b23af?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Serris, France | €24,000–€32,000/yr | Dec 22 |
 | Howdens | [Trainee Kitchen Sales Designer](https://salesjobs.now/jobs/trainee-kitchen-sales-designer-383c1363c3a2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Isle of Skye, United Kingdom |  | Dec 22 |
 | Delivery Hero | [Intern Sales Executive Romania](https://salesjobs.now/jobs/intern-sales-executive-romania-0c19f43536ac?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bucharest, Romania |  | Dec 22 |
 | Delivery Hero | [Intern Account Manager Regions Spain](https://salesjobs.now/jobs/intern-account-manager-regions-spain-395b7df97e6d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 22 |
@@ -96,8 +100,8 @@ The field is what the company sells.
 | Dover | [Trainee Sales Engineer](https://salesjobs.now/jobs/trainee-sales-engineer-3545fd2f341c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Brabrand, Denmark |  | Dec 21 |
 | ABOUT YOU | [Intern Account Management (all genders)](https://salesjobs.now/jobs/intern-account-management-all-genders-6062f0471cbe?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hamburg, Germany |  | Dec 21 |
 | Howdens | [Trainee Kitchen Sales Designer](https://salesjobs.now/jobs/trainee-kitchen-sales-designer-255674189551?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | North Muirton, United Kingdom |  | Dec 18 |
-| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
+| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | Techtronic Industries (TTI) | [Sales Trainee (w/m/d) Milwaukee - Nord / Süd / Ost / West](https://salesjobs.now/jobs/sales-trainee-w-m-d-milwaukee-nord-sud-ost-west-4c26f965576e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Hilden, Germany |  | Dec 17 |
 | SAP | [SAP iXp Sales Intern - Sales and Communications Assistant](https://salesjobs.now/jobs/sap-ixp-sales-intern-sales-and-communications-assistant-39a49133608a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen, Denmark |  | Dec 17 |
 | HP Inc | [EMEA GSS Digital Enablement Graduate](https://salesjobs.now/jobs/emea-gss-digital-enablement-graduate-444b19ab85d3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €33,150–€36,150/yr | Dec 17 |
@@ -110,8 +114,8 @@ The field is what the company sells.
 | Bosch | [Extracurricular Internship: Sales Operations Support (f/m/div.)](https://salesjobs.now/jobs/extracurricular-internship-sales-operations-support-f-m-div-c1966d6f81ec?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Lisboa, Portugal |  | Dec 16 |
 | ABB | [Graduate Service Sales Engineer](https://salesjobs.now/jobs/graduate-service-sales-engineer-e4160f74828a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cork, Ireland |  | Dec 16 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-770db70d51a2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 15 |
-| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | The Hague, Netherlands |  | Dec 15 |
+| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-ddd072c388a9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Delft, Netherlands |  | Dec 15 |
 | Spicerhaart | [Trainee Sales Negotiator](https://salesjobs.now/jobs/trainee-sales-negotiator-372bcf401d63?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cambridgeshire-Peterborough, United Kingdom |  | Dec 15 |
 | Marsh McLennan | [Sales Graduate Programme @MARSH](https://salesjobs.now/jobs/sales-graduate-programme-marsh-85fd983751a1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Milan, Italy | €29,000/yr | Dec 15 |
@@ -142,7 +146,6 @@ The field is what the company sells.
 | Marsh McLennan | [Junior Sales - Graduate Programme](https://salesjobs.now/jobs/junior-sales-graduate-programme-3fb4ea0cdee2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Mantova, Italy | €29,000/yr | Dec 10 |
 | Marsh McLennan | [Junior Sales - Graduate Programme](https://salesjobs.now/jobs/junior-sales-graduate-programme-82b9969fdab3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Milan, Italy | €29,000/yr | Dec 10 |
 | Bosch | [Sales Support Internship](https://salesjobs.now/jobs/sales-support-internship-443ca4e41795?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Torino, Italy |  | Dec 10 |
-| Bosch | [Graduate Specialist Program (Trainee) – Technischer Vertrieb mit Schwerpunkt Fabrikautomation](https://salesjobs.now/jobs/graduate-specialist-program-trainee-technischer-vertrieb-mit-schwerpunkt-31316b36c947?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Lohr am Main, Germany |  | Dec 10 |
 | Amplifon | [Sales Performance Internship](https://salesjobs.now/jobs/sales-performance-internship-2f96bdd6a815?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 10 |
 | LRG | [Trainee Sales Consultant](https://salesjobs.now/jobs/trainee-sales-consultant-1aaba622bcdf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Windsor, United Kingdom | £27,000–£29,000/yr OTE | Dec 9 |
 | Coty | [Intern Sales, Douglas Team (m/w/d)](https://salesjobs.now/jobs/intern-sales-douglas-team-m-w-d-02ea1756d5cf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Darmstadt, Germany |  | Dec 9 |
@@ -164,7 +167,6 @@ The field is what the company sells.
 | IHG Hotels & Resorts | [Sales & Marketing Trainee - Kimpton Aysla Mallorca](https://salesjobs.now/jobs/sales-marketing-trainee-kimpton-aysla-mallorca-13bdbffc130d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Spain |  | Dec 3 |
 | Honeywell | [Sales Operations Intern (m/f/d)](https://salesjobs.now/jobs/sales-operations-intern-m-f-d-4a779ea5d29f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bracknell, United Kingdom and 1 more place |  | Dec 3 |
 | Delivery Hero | [Intern Sales Top Accounts North Portugal](https://salesjobs.now/jobs/intern-sales-top-accounts-north-portugal-9f1154d63ad5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Porto, Portugal |  | Dec 3 |
-| Procter & Gamble | [Sales Summer Internship 2027](https://salesjobs.now/jobs/sales-summer-internship-2027-168533ab88a3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen General, Denmark | DKK 31,000/mo | Dec 2 |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in German) (Located in the Netherlands)](https://salesjobs.now/jobs/sales-development-representative-intern-fluent-in-german-located-in-the-3d44281aec81?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Dec 2 |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in French) (Located in the Netherlands)](https://salesjobs.now/jobs/sales-development-representative-intern-fluent-in-french-located-in-the-5d9cb978561d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Dec 2 |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in Dutch) (Located in the Netherlands)](https://salesjobs.now/jobs/sales-development-representative-intern-fluent-in-dutch-located-in-the-733d9fc5ce28?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Dec 2 |
@@ -195,7 +197,6 @@ The field is what the company sells.
 | Patsnap | [Sales Development Representative (Graduates)](https://salesjobs.now/jobs/sales-development-representative-graduates-506a217b636f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Farringdon, United Kingdom | £28,330/yr | Nov 20 |
 | Hewlett Packard Enterprise | [Cybersecurity Sales & Business - Part time Intern](https://salesjobs.now/jobs/cybersecurity-sales-business-part-time-intern-8c18744363d0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Las Rozas, Spain |  | Nov 20 |
 | Dyson | [E-Commerce Key Account Intern (January Start date)](https://salesjobs.now/jobs/e-commerce-key-account-intern-january-start-date-ac19bd020705?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
-| Coty | [Intern Sales Team Prestige Benelux](https://salesjobs.now/jobs/intern-sales-team-prestige-benelux-ed15a5a4da49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
 | Airbnb | [Partnerships Enablement Intern](https://salesjobs.now/jobs/partnerships-enablement-intern-29f84cb1a820?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 20 |
 | Air Charter Service | [Cargo Charter Sales Consultant - (London Training Programme → Sydney Relocation)](https://salesjobs.now/jobs/cargo-charter-sales-consultant-london-training-programme-sydney-relocation-b41303cef6c7?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Surbiton, United Kingdom | £35,000/yr | Nov 20 |
 | Ralliant | [Graduate Program – Technical Sales Engineer](https://salesjobs.now/jobs/graduate-program-technical-sales-engineer-a0aa298b2e17?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Koeln, Germany |  | Nov 19 |
@@ -237,7 +238,6 @@ The field is what the company sells.
 | Luminovo | [GTM Engineering Intern / Revenue Operations (d/f/m)](https://salesjobs.now/jobs/gtm-engineering-intern-revenue-operations-d-f-m-439d1050be25?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany | €2,650–€3,150/mo | Nov 4 |
 | Lio (formerly askLio) | [Growth Associate Intern (all genders)](https://salesjobs.now/jobs/growth-associate-intern-all-genders-74cb9717f87e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Nov 4 |
 | Rhenus Logistics | [Group Sales Trainee (w/m/d)](https://salesjobs.now/jobs/group-sales-trainee-w-m-d-01e1481f1d09?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Holzwickede, Germany |  | Nov 3 |
-| Procter & Gamble | [Strategic Sales Internship](https://salesjobs.now/jobs/strategic-sales-internship-8c79e3d62952?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands | €1,200/mo | Nov 3 |
 | Octopus Legacy | [Graduate Sales Associate](https://salesjobs.now/jobs/graduate-sales-associate-ec0f23280bfe?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Nov 3 |
 | Denk Pharma | [Trainee (m/w/d) International Sales Management - französischsprachige Region](https://salesjobs.now/jobs/trainee-m-w-d-international-sales-management-franzosischsprachige-region-cccd8d8e92da?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | München, Germany |  | Nov 2 |
 | CrowdStrike | [Sales Technical Intern - Summer 2027 (Remote, GBR)](https://salesjobs.now/jobs/sales-technical-intern-summer-2027-remote-gbr-a6ed074f2e82?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | United Kingdom |  | Nov 2 |
@@ -246,8 +246,8 @@ The field is what the company sells.
 | Andercore | [Customer Success Internship](https://salesjobs.now/jobs/customer-success-internship-431d50c9bf4a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €2.40K/mo | Nov 1 |
 | Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Johnson & Johnson | [Key Account Specialist Immunology / Early Career](https://salesjobs.now/jobs/key-account-specialist-immunology-early-career-61eeeefcc066?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Prague, Czechia | CZK 496,000–CZK 770,500/yr | Oct 31 |
-| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 31 |
 | Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Barcelona, Spain |  | Oct 31 |
+| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 31 |
 | GE HealthCare | [WHXR Modality Sales Support Intern](https://salesjobs.now/jobs/whxr-modality-sales-support-intern-c6d5e19e80c2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Oct 31 |
 | Abbott | [Sales Force Effectiveness Intern at Abbott Hoofddorp](https://salesjobs.now/jobs/sales-force-effectiveness-intern-at-abbott-hoofddorp-85db2f3d7be3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hoofddorp, Netherlands |  | Oct 31 |
 | Talentware | [Business Development Representative Intern](https://salesjobs.now/jobs/business-development-representative-intern-cc8c4b7d13e9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Oct 30 |
@@ -294,7 +294,6 @@ The field is what the company sells.
 | Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-2e75791b7010?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Luxembourg |  | Sep 23 |
 | Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-5d9d294ff08f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy | €1,800/mo | Sep 23 |
 | Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-07fadb164daf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Clichy, France |  | Sep 23 |
-| RCK Partners | [Graduate Business Development Representative](https://salesjobs.now/jobs/graduate-business-development-representative-25f9e3a89938?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Sep 17 |
 | Mondelēz International | [Taste The Future Commercial Trainee (M/F/X) – Sales - Mechelen (near Brussels), Belgium - 2027](https://salesjobs.now/jobs/taste-the-future-commercial-trainee-m-f-x-sales-mechelen-near-brussels-belgium-714f4ef20682?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Mechelen, Belgium |  | Sep 17 |
 | DNP Photo Imaging Europe | [Internship - Sales Junior m/f](https://salesjobs.now/jobs/internship-sales-junior-m-f-f59e0c81fa2c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Sep 17 |
 | R+V Versicherung | [Trainee Versicherungen Bankenvertrieb (m/w/d)](https://salesjobs.now/jobs/trainee-versicherungen-bankenvertrieb-m-w-d-f59acd6298e1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Leipzig, Germany |  | Sep 16 |

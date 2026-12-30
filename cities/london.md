@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in London (2027)"
-description: "24 open sales internships and graduate sales jobs in and around London, at NBCUniversal, Gartner, ReliaQuest and others. Updated every day."
+description: "23 open sales internships and graduate sales jobs in and around London, at NBCUniversal, Gartner, ReliaQuest and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in London (2027)
 
-**24 open at 18 companies, newest first. Updated Dec 30, 2026.**
+**23 open at 17 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -33,7 +33,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Conduct | [Graduate Deployment Strategist](https://salesjobs.now/jobs/graduate-deployment-strategist-b316bde52e20?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 4 |
 | Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-9415d82fe5b8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 23 |
 | Cisco | [Splunk Solutions Engineer Intern](https://salesjobs.now/jobs/splunk-solutions-engineer-intern-c655417a6130?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 18 |
-| RCK Partners | [Graduate Business Development Representative](https://salesjobs.now/jobs/graduate-business-development-representative-25f9e3a89938?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Sep 17 |
 | ReliaQuest | [Graduate Sales - Business Development Representative](https://salesjobs.now/jobs/graduate-sales-business-development-representative-5360abf0a66c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Aug 19 |
 | Aircall | [Partnership Intern - UKI & Nordics](https://salesjobs.now/jobs/partnership-intern-uki-nordics-c4cbb647251f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Aug 7 |
 | Canonical | [Graduate Sales Development Representative (UK)](https://salesjobs.now/jobs/graduate-sales-development-representative-uk-69a2c1ba9e97?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Feb 27, 2026 |

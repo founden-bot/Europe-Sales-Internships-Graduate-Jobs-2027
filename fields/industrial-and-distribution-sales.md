@@ -1,11 +1,11 @@
 ---
 title: "Industrial and distribution sales internships and graduate jobs in Europe (2027)"
-description: "57 open industrial and distribution sales internships and graduate jobs in Europe, at Bosch, Honeywell, Techtronic Industries (TTI) and others. Updated every day."
+description: "58 open industrial and distribution sales internships and graduate jobs in Europe, at Bosch, Honeywell, Techtronic Industries (TTI) and others. Updated every day."
 ---
 
 # Industrial and distribution sales internships and graduate jobs in Europe (2027)
 
-**57 open at 26 companies, newest first. Updated Dec 30, 2026.**
+**58 open at 26 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bosch | [Support & Sales Operations Internship](https://salesjobs.now/jobs/support-sales-operations-internship-82296d07b5d9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Beograd, Serbia |  | Dec 29 |
 | Howdens | [Trainee Kitchen Sales Designer](https://salesjobs.now/jobs/trainee-kitchen-sales-designer-383c1363c3a2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Isle of Skye, United Kingdom |  | Dec 22 |
 | Bosch | [Sales & Project Support Internship](https://salesjobs.now/jobs/sales-project-support-internship-fc7d058a5817?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Torino, Italy |  | Dec 22 |
 | Alfa Laval | [Graduate Sales Engineer](https://salesjobs.now/jobs/graduate-sales-engineer-044b84a323f9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Camberley, United Kingdom |  | Dec 22 |

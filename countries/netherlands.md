@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in the Netherlands (2027)"
-description: "38 open sales internships and graduate sales jobs in the Netherlands, at KnowBe4, The Social Hub, Jungheinrich and others. Updated every day."
+description: "36 open sales internships and graduate sales jobs in the Netherlands, at KnowBe4, The Social Hub, Jungheinrich and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in the Netherlands (2027)
 
-**38 open at 23 companies, newest first. Updated Dec 30, 2026.**
+**36 open at 21 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in the Netherlands](https://salesjobs.now/countries/netherlands?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -15,8 +15,8 @@ Every job here was still on its company's own careers page at our last reading, 
 |---|---|---|---|---|
 | Cisco | [Technical Sales Intern - Summer Internship - Netherlands](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-netherlands-142863a793bc?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Dec 22 |
 | Cisco | [Sales Intern - Summer Internship - Netherlands](https://salesjobs.now/jobs/sales-intern-summer-internship-netherlands-dbb958148502?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Dec 22 |
-| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | The Hague, Netherlands |  | Dec 15 |
+| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-ddd072c388a9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Delft, Netherlands |  | Dec 15 |
 | Marriott International | [Sales & Marketing Trainee](https://salesjobs.now/jobs/sales-marketing-trainee-76dde86c5ab3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Amsterdam, Netherlands |  | Dec 11 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-0c4823fee872?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Eindhoven, Netherlands |  | Dec 10 |
@@ -29,13 +29,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-926747177a81?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam West, Netherlands |  | Nov 30 |
 | PUMA | [Internship Sales](https://salesjobs.now/jobs/internship-sales-5629d86de39e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Nov 24 |
 | Dyson | [E-Commerce Key Account Intern (January Start date)](https://salesjobs.now/jobs/e-commerce-key-account-intern-january-start-date-ac19bd020705?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
-| Coty | [Intern Sales Team Prestige Benelux](https://salesjobs.now/jobs/intern-sales-team-prestige-benelux-ed15a5a4da49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
 | Jungheinrich | [Trainee Accountmanagement Zuid-West](https://salesjobs.now/jobs/trainee-accountmanagement-zuid-west-1a6508993d39?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Alphen aan den Rijn, Netherlands |  | Nov 18 |
 | Jungheinrich | [Trainee Accountmanagement Zuid-Oost](https://salesjobs.now/jobs/trainee-accountmanagement-zuid-oost-ec6d18a44feb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Alphen aan den Rijn, Netherlands |  | Nov 18 |
 | Jungheinrich | [Trainee Accountmanagement Noord-Oost](https://salesjobs.now/jobs/trainee-accountmanagement-noord-oost-0a9607eab2db?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Alphen aan den Rijn, Netherlands |  | Nov 18 |
 | Emerson | [Trainee Inside Sales Engineer](https://salesjobs.now/jobs/trainee-inside-sales-engineer-2095daea73b1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Rijswijk, Netherlands and 1 more place |  | Nov 17 |
 | Monday Merch | [Internship Sales Team (Merch Consultant) - At fast Growing Startup in the centre of Rotterdam](https://salesjobs.now/jobs/internship-sales-team-merch-consultant-at-fast-growing-startup-in-the-centre-of-c40ff5a89dca?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Nov 12 |
-| Procter & Gamble | [Strategic Sales Internship](https://salesjobs.now/jobs/strategic-sales-internship-8c79e3d62952?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands | €1,200/mo | Nov 3 |
 | Chanel | [Internship – Sales & Operations Support – December 2026 – Amsterdam – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-december-2026-amsterdam-m-f-d-a2eb806ae246?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 2 |
 | Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Abbott | [Sales Force Effectiveness Intern at Abbott Hoofddorp](https://salesjobs.now/jobs/sales-force-effectiveness-intern-at-abbott-hoofddorp-85db2f3d7be3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hoofddorp, Netherlands |  | Oct 31 |

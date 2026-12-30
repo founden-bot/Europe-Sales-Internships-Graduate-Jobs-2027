@@ -1,11 +1,11 @@
 ---
 title: "Sales engineering internships and graduate jobs in Europe (2027)"
-description: "42 open sales engineering internships and graduate jobs in Europe, at Cisco, Texas Instruments, Hewlett Packard Enterprise and others. Updated every day."
+description: "44 open sales engineering internships and graduate jobs in Europe, at Cisco, Texas Instruments, Hewlett Packard Enterprise and others. Updated every day."
 ---
 
 # Sales engineering internships and graduate jobs in Europe (2027)
 
-**42 open at 23 companies, newest first. Updated Dec 30, 2026.**
+**44 open at 25 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,6 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| SolarWinds | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-67088408c879?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Cork, Ireland |  | Dec 30 |
+| Infobip | [Solution Engineering Intern](https://salesjobs.now/jobs/solution-engineering-intern-76ed4542835b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zagreb, Croatia |  | Dec 30 |
 | Cisco | [Technical Sales Intern - Summer Internship - UK](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-uk-0fb50ec3c6ad?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Feltham, United Kingdom |  | Dec 22 |
 | Cisco | [Technical Sales Intern - Summer Internship - Sweden](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-sweden-b0f8902bf093?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Stockholm, Sweden |  | Dec 22 |
 | Cisco | [Technical Sales Intern - Summer Internship - Netherlands](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-netherlands-142863a793bc?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Dec 22 |
@@ -24,8 +26,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, MaaS](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-maas-eb61f623a847?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, Edge & Networking](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-edge-5d6302119201?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
 | Dover | [Trainee Sales Engineer](https://salesjobs.now/jobs/trainee-sales-engineer-3545fd2f341c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Brabrand, Denmark |  | Dec 21 |
-| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
+| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
 | ABB | [Graduate Service Sales Engineer](https://salesjobs.now/jobs/graduate-service-sales-engineer-e4160f74828a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cork, Ireland |  | Dec 16 |
 | Hewlett Packard Enterprise | [Pre-Sales Intern](https://salesjobs.now/jobs/pre-sales-intern-c4d6aec77c34?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Manchester, United Kingdom |  | Dec 15 |
 | Geotab | [Solutions Engineering Intern - Madrid](https://salesjobs.now/jobs/solutions-engineering-intern-madrid-e5e4a917d6f3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 15 |

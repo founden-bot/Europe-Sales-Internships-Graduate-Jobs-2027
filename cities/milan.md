@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Just Eat Takeaway.com | [Sales Support Intern](https://salesjobs.now/jobs/sales-support-intern-756c9eaa752b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Dec 31 |
 | Cisco | [Technical Sales Intern - Summer Internship - Italy](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-italy-0c8a29791f36?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Dec 22 |
 | Marsh McLennan | [Sales Graduate Programme @MARSH](https://salesjobs.now/jobs/sales-graduate-programme-marsh-85fd983751a1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Milan, Italy | €29,000/yr | Dec 15 |
 | Enpal | [Sales Team Lead Assistant Intern I Lavoro full-time in sede a Milano (f/m/x)](https://salesjobs.now/jobs/sales-team-lead-assistant-intern-i-lavoro-full-time-in-sede-a-milano-f-m-x-162888b86c1a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Dec 15 |
@@ -21,7 +22,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Ericsson | [Technical Sales Support Intern](https://salesjobs.now/jobs/technical-sales-support-intern-823f7676bea5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Nov 13 |
 | Enpal | [Partnership Development Intern](https://salesjobs.now/jobs/partnership-development-intern-173aa4a627ab?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy | ALL 770K • Offers Bonus • 1k all bonus gross/yr, increase salary avaibable in base of seniority | Nov 11 |
 | Airbnb | [Sales Development Intern, Services, Italy](https://salesjobs.now/jobs/sales-development-intern-services-italy-d9a362c62a16?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy | €20,000/yr | Nov 11 |
-| Aon | [Internship - Sales Consultant Human Capital](https://salesjobs.now/jobs/internship-sales-consultant-human-capital-d20bb1b4840d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Nov 5 |
 | GE HealthCare | [WHXR Modality Sales Support Intern](https://salesjobs.now/jobs/whxr-modality-sales-support-intern-c6d5e19e80c2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Oct 31 |
 | Talentware | [Business Development Representative Intern](https://salesjobs.now/jobs/business-development-representative-intern-cc8c4b7d13e9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Oct 30 |
 | Red Bull | [On Premise Sales Analyst Intern](https://salesjobs.now/jobs/on-premise-sales-analyst-intern-7e60d4b196b0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Oct 27 |

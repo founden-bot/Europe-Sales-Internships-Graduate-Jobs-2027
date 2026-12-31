@@ -1,11 +1,11 @@
 ---
 title: "Graduate sales jobs and trainee programs in Europe (2027)"
-description: "107 open graduate sales jobs and trainee programs in Europe, at Marsh McLennan, HP Inc, DNA Payments and others. Updated every day."
+description: "105 open graduate sales jobs and trainee programs in Europe, at Marsh McLennan, HP Inc, DNA Payments and others. Updated every day."
 ---
 
 # Graduate sales jobs and trainee programs in Europe (2027)
 
-**107 open at 58 companies, newest first. Updated Dec 31, 2026.**
+**105 open at 56 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -28,10 +28,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Howdens | [Trainee Kitchen Sales Designer](https://salesjobs.now/jobs/trainee-kitchen-sales-designer-255674189551?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | North Muirton, United Kingdom |  | Dec 18 |
 | Techtronic Industries (TTI) | [Sales Trainee (w/m/d) Milwaukee - Nord / Süd / Ost / West](https://salesjobs.now/jobs/sales-trainee-w-m-d-milwaukee-nord-sud-ost-west-4c26f965576e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Hilden, Germany |  | Dec 17 |
 | HP Inc | [EMEA GSS Digital Enablement Graduate](https://salesjobs.now/jobs/emea-gss-digital-enablement-graduate-444b19ab85d3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €33,150–€36,150/yr | Dec 17 |
-| haart | [Trainee Sales Negotiator](https://salesjobs.now/jobs/trainee-sales-negotiator-12ef09f15047?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cambridgeshire-Peterborough, United Kingdom |  | Dec 16 |
 | R+V Versicherung | [Trainee Versicherungen Bankenvertrieb (m/w/d)](https://salesjobs.now/jobs/trainee-versicherungen-bankenvertrieb-m-w-d-10d2751dc210?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Landshut, Germany |  | Dec 16 |
 | ABB | [Graduate Service Sales Engineer](https://salesjobs.now/jobs/graduate-service-sales-engineer-e4160f74828a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cork, Ireland |  | Dec 16 |
-| Spicerhaart | [Trainee Sales Negotiator](https://salesjobs.now/jobs/trainee-sales-negotiator-372bcf401d63?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cambridgeshire-Peterborough, United Kingdom |  | Dec 15 |
 | Marsh McLennan | [Sales Graduate Programme @MARSH](https://salesjobs.now/jobs/sales-graduate-programme-marsh-85fd983751a1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Milan, Italy | €29,000/yr | Dec 15 |
 | Tessenderlo Group | [Trainee Internal Sales Person Yate](https://salesjobs.now/jobs/trainee-internal-sales-person-yate-4df06406a704?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Yate, United Kingdom |  | Dec 11 |
 | Marsh McLennan | [Junior Sales Professional - Graduate Programme](https://salesjobs.now/jobs/junior-sales-professional-graduate-programme-6d2129e15072?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Torino, Italy | €29,000/yr | Dec 11 |
@@ -76,8 +74,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Denk Pharma | [Trainee (m/w/d) International Sales Management - französischsprachige Region](https://salesjobs.now/jobs/trainee-m-w-d-international-sales-management-franzosischsprachige-region-cccd8d8e92da?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | München, Germany |  | Nov 2 |
 | Johnson & Johnson | [Key Account Specialist Immunology / Early Career](https://salesjobs.now/jobs/key-account-specialist-immunology-early-career-61eeeefcc066?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Prague, Czechia | CZK 496,000–CZK 770,500/yr | Oct 31 |
 | HP Inc | [Graduate Commercial Inside Account Executive with French](https://salesjobs.now/jobs/graduate-commercial-inside-account-executive-with-french-860333699f75?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €35,400–€48,150/yr OTE | Oct 31 |
-| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Barcelona, Spain |  | Oct 31 |
 | Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 31 |
+| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Barcelona, Spain |  | Oct 31 |
 | Salesforce | [Commercial Graduate Rotation Program - Solution Engineer Path - German Speaking Markets](https://salesjobs.now/jobs/commercial-graduate-rotation-program-solution-engineer-path-german-speaking-40e4b7831cdb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Dublin, Ireland |  | Oct 30 |
 | Marsh McLennan | [Graduate Program – Sales Talent Program (m/w/d)](https://salesjobs.now/jobs/graduate-program-sales-talent-program-m-w-d-3880f0587fce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Stuttgart, Germany | €52,000/yr | Oct 30 |
 | Hewlett Packard Enterprise | [Pre-Sales Graduate](https://salesjobs.now/jobs/pre-sales-graduate-a81a64333441?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Winnersh, United Kingdom |  | Oct 29 |

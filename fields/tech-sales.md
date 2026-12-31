@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships and graduate jobs in Europe (2027)"
-description: "152 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
+description: "148 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
 ---
 
 # Tech sales internships and graduate jobs in Europe (2027)
 
-**152 open at 65 companies, newest first. Updated Dec 31, 2026.**
+**148 open at 64 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -46,8 +46,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Oracle | [Customer Success Services Sales Intern](https://salesjobs.now/jobs/customer-success-services-sales-intern-1a94be26198e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Representative](https://salesjobs.now/jobs/graduate-partner-sales-representative-41911e52123e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Repesentative](https://salesjobs.now/jobs/graduate-partner-sales-repesentative-d57176a415e0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
-| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
+| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
 | SAP | [SAP iXp Sales Intern - Sales and Communications Assistant](https://salesjobs.now/jobs/sap-ixp-sales-intern-sales-and-communications-assistant-39a49133608a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen, Denmark |  | Dec 17 |
 | HP Inc | [EMEA GSS Digital Enablement Graduate](https://salesjobs.now/jobs/emea-gss-digital-enablement-graduate-444b19ab85d3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €33,150–€36,150/yr | Dec 17 |
 | beqom | [Business Development Analyst (Intern)](https://salesjobs.now/jobs/business-development-analyst-intern-453697668f09?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 16 |
@@ -62,12 +62,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | HP Inc | [Graduate Commercial Inside Account Executive with German](https://salesjobs.now/jobs/graduate-commercial-inside-account-executive-with-german-c024db63c721?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €35,400–€48,150/yr OTE | Dec 11 |
 | HP Inc | [Graduate Commercial Inside Account Executive with English](https://salesjobs.now/jobs/graduate-commercial-inside-account-executive-with-english-aeccc6718a61?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €35,400–€48,150/yr OTE | Dec 11 |
 | CrowdStrike | [Sales Excellence Elite Intern (Barcelona, ESP)](https://salesjobs.now/jobs/sales-excellence-elite-intern-barcelona-esp-c21434f3ee6f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 11 |
-| SAS | [CareerStart@SAS 2027 - System Engineer Presales intern Customer Intelligence](https://salesjobs.now/jobs/careerstart-sas-2027-system-engineer-presales-intern-customer-intelligence-c2a352026cf4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 10 |
-| SAS | [CareerStart@SAS 2027 - Partner Channel Operations intern](https://salesjobs.now/jobs/careerstart-sas-2027-partner-channel-operations-intern-f3fad16cd864?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Frankfurt, Germany |  | Dec 10 |
 | Texas Instruments | [FAST Development Program Technical Sales Engineering / Technical Account Management for Car OEMs (m/f/d) - Stuttgart](https://salesjobs.now/jobs/fast-development-program-technical-sales-engineering-technical-account-f7edbd06c49c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Stuttgart, Germany |  | Dec 8 |
 | Edenred | [INTERNATIONAL BUSINESS DEVELOPMENT INTERN](https://salesjobs.now/jobs/international-business-development-intern-924970513fe1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Issy les Moulineaux, France |  | Dec 7 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-6726eeabbc6d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany | €44,000/yr | Dec 4 |
-| SAS | [Customer Success Intern/ CareerStart Internship Program 2027](https://salesjobs.now/jobs/customer-success-intern-careerstart-internship-program-2027-9f14ec34793f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 3 |
 | Peec AI | [Sales Internship](https://salesjobs.now/jobs/sales-internship-603ee22d6f7f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €3K/mo | Dec 3 |
 | NVIDIA | [Sales Operations Intern - 2027](https://salesjobs.now/jobs/sales-operations-intern-2027-0c451beeea27?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Warsaw, Poland | PLN 132,750–PLN 230,100/yr | Dec 3 |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in Polish or Romanian) (Located in the Netherlands)](https://salesjobs.now/jobs/sales-development-representative-intern-fluent-in-polish-or-romanian-located-in-b652b5d7a4e3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands |  | Dec 3 |
@@ -89,7 +86,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Aircall | [Sales Intern - DACH Market (6 months)](https://salesjobs.now/jobs/sales-intern-dach-market-6-months-4e681f7f717e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 1 |
 | SAP | [SAP iXp Intern - Sales Development Associate (SDA), German - speaking, Barcelona](https://salesjobs.now/jobs/sap-ixp-intern-sales-development-associate-sda-german-speaking-barcelona-ba49c69774ff?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Nov 30 |
 | Lenovo | [Pre-Registration Now Open: Europe & META Academy for Graduates in Lenovo Sales](https://salesjobs.now/jobs/pre-registration-now-open-europe-meta-academy-for-graduates-in-lenovo-sales-d0a97087f2db?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Farnborough, United Kingdom |  | Nov 30 |
-| SAS | [System Engineer-Risk and Fraud Presales intern CareerStart@SAS 2027](https://salesjobs.now/jobs/system-engineer-risk-and-fraud-presales-intern-careerstart-sas-2027-16fd6b986798?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 27 |
 | Hewlett Packard Enterprise | [Digital Sales Graduate](https://salesjobs.now/jobs/digital-sales-graduate-a92d96bcaf00?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Manchester, United Kingdom |  | Nov 26 |
 | Unit4 | [Sales Ops & Revenue Strategy Internship](https://salesjobs.now/jobs/sales-ops-revenue-strategy-internship-55ce1d3c12f0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Lisbon, Portugal |  | Nov 23 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-5e59fedfae2d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |

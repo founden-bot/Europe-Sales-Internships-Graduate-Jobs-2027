@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Madrid (2027)"
-description: "17 open sales internships and graduate sales jobs in and around Madrid, at Delivery Hero, Holidu, Air Charter Service and others. Updated every day."
+description: "16 open sales internships and graduate sales jobs in and around Madrid, at Delivery Hero, Holidu, Air Charter Service and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Madrid (2027)
 
-**17 open at 13 companies, newest first. Updated Dec 31, 2026.**
+**16 open at 12 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -19,7 +19,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Geotab | [Solutions Engineering Intern - Madrid](https://salesjobs.now/jobs/solutions-engineering-intern-madrid-e5e4a917d6f3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 15 |
 | Holidu | [Intern Sales Development Representative Spain (all genders)](https://salesjobs.now/jobs/intern-sales-development-representative-spain-all-genders-7c6622119c72?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 11 |
 | Holidu | [Intern SDR Spain (part-time) - (all genders)](https://salesjobs.now/jobs/intern-sdr-spain-part-time-all-genders-eb631ed7f2cf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 11 |
-| SAS | [CareerStart@SAS 2027 - System Engineer Presales intern Customer Intelligence](https://salesjobs.now/jobs/careerstart-sas-2027-system-engineer-presales-intern-customer-intelligence-c2a352026cf4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 10 |
 | Hewlett Packard Enterprise | [Cybersecurity Sales & Business - Part time Intern](https://salesjobs.now/jobs/cybersecurity-sales-business-part-time-intern-8c18744363d0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Las Rozas, Spain |  | Nov 20 |
 | Selectra | [Internship - Inbound Sales Agent - Dutch Speaking](https://salesjobs.now/jobs/internship-inbound-sales-agent-dutch-speaking-23b6c1931bd9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Nov 17 |
 | Delivery Hero | [Account Manager Intern Groceries Spain](https://salesjobs.now/jobs/account-manager-intern-groceries-spain-d57348bcc562?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Nov 11 |

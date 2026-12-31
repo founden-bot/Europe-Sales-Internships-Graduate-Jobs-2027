@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Germany (2027)"
-description: "59 open sales internships and graduate sales jobs in Germany, at Marsh McLennan, Bosch, Techtronic Industries (TTI) and others. Updated every day."
+description: "58 open sales internships and graduate sales jobs in Germany, at Marsh McLennan, Bosch, Techtronic Industries (TTI) and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Germany (2027)
 
-**59 open at 40 companies, newest first. Updated Dec 31, 2026.**
+**58 open at 39 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Germany](https://salesjobs.now/countries/germany?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -19,7 +19,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | ABOUT YOU | [Intern Account Management (all genders)](https://salesjobs.now/jobs/intern-account-management-all-genders-6062f0471cbe?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hamburg, Germany |  | Dec 21 |
 | Techtronic Industries (TTI) | [Sales Trainee (w/m/d) Milwaukee - Nord / Süd / Ost / West](https://salesjobs.now/jobs/sales-trainee-w-m-d-milwaukee-nord-sud-ost-west-4c26f965576e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Hilden, Germany |  | Dec 17 |
 | R+V Versicherung | [Trainee Versicherungen Bankenvertrieb (m/w/d)](https://salesjobs.now/jobs/trainee-versicherungen-bankenvertrieb-m-w-d-10d2751dc210?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Landshut, Germany |  | Dec 16 |
-| SAS | [CareerStart@SAS 2027 - Partner Channel Operations intern](https://salesjobs.now/jobs/careerstart-sas-2027-partner-channel-operations-intern-f3fad16cd864?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Frankfurt, Germany |  | Dec 10 |
 | Bosch | [Graduate Specialist Program (Trainee) – Technischer Vertrieb mit Schwerpunkt Fabrikautomation](https://salesjobs.now/jobs/graduate-specialist-program-trainee-technischer-vertrieb-mit-schwerpunkt-31316b36c947?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Lohr am Main, Germany |  | Dec 10 |
 | Bosch | [Graduate Specialist Program (Trainee) – Technischer Vertrieb mit Schwerpunkt Connected Hydraulics](https://salesjobs.now/jobs/graduate-specialist-program-trainee-technischer-vertrieb-mit-schwerpunkt-fb146c76a361?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Lohr am Main, Germany |  | Dec 10 |
 | Bosch | [Graduate Specialist Program (Trainee) - Technischer Vertrieb mit Schwerpunkt Mobilhydraulik](https://salesjobs.now/jobs/graduate-specialist-program-trainee-technischer-vertrieb-mit-schwerpunkt-cc121d184449?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Elchingen, Germany |  | Dec 10 |

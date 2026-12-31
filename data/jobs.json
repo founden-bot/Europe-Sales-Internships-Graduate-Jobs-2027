@@ -4,6 +4,26 @@
  "updated": "2026-12-31",
  "jobs": [
   {
+   "company": "Just Eat Takeaway.com",
+   "title": "Sales Support Intern",
+   "places": [
+    "Milan, Italy"
+   ],
+   "countries": [
+    "Italy"
+   ],
+   "level": "internship",
+   "cities": [
+    "Milan"
+   ],
+   "fields": [],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/sales-support-intern-756c9eaa752b?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
    "company": "Unit4",
    "title": "BDR UK & International Intern/Alternance (Unit4 - Napta)",
    "places": [
@@ -1013,27 +1033,6 @@
    "company": "Texas Instruments",
    "title": "Technical Sales Engineering Intern",
    "places": [
-    "Sweden"
-   ],
-   "countries": [
-    "Sweden"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "cloud sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-17",
-   "url": "https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Technical Sales Engineering Intern",
-   "places": [
     "Helsinki, Finland"
    ],
    "countries": [
@@ -1050,6 +1049,27 @@
    "season": null,
    "posted": "2026-12-17",
    "url": "https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Texas Instruments",
+   "title": "Technical Sales Engineering Intern",
+   "places": [
+    "Sweden"
+   ],
+   "countries": [
+    "Sweden"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "cloud sales"
+   ],
+   "kind": "sales-engineering",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-17",
+   "url": "https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Techtronic Industries (TTI)",
@@ -1136,24 +1156,6 @@
    "season": null,
    "posted": "2026-12-17",
    "url": "https://salesjobs.now/jobs/sales-project-management-internship-8b77534f5f3a?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "haart",
-   "title": "Trainee Sales Negotiator",
-   "places": [
-    "Cambridgeshire-Peterborough, United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "level": "graduate",
-   "cities": [],
-   "fields": [],
-   "kind": "retail-sales",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-16",
-   "url": "https://salesjobs.now/jobs/trainee-sales-negotiator-12ef09f15047?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "beqom",
@@ -1310,24 +1312,6 @@
    "company": "The Social Hub",
    "title": "Summer Sales Intern",
    "places": [
-    "The Hague, Netherlands"
-   ],
-   "countries": [
-    "Netherlands"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [],
-   "kind": "retail-sales",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-15",
-   "url": "https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "The Social Hub",
-   "title": "Summer Sales Intern",
-   "places": [
     "Rotterdam, Netherlands"
    ],
    "countries": [
@@ -1346,6 +1330,24 @@
    "company": "The Social Hub",
    "title": "Summer Sales Intern",
    "places": [
+    "The Hague, Netherlands"
+   ],
+   "countries": [
+    "Netherlands"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [],
+   "kind": "retail-sales",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "The Social Hub",
+   "title": "Summer Sales Intern",
+   "places": [
     "Delft, Netherlands"
    ],
    "countries": [
@@ -1359,24 +1361,6 @@
    "season": null,
    "posted": "2026-12-15",
    "url": "https://salesjobs.now/jobs/summer-sales-intern-ddd072c388a9?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Spicerhaart",
-   "title": "Trainee Sales Negotiator",
-   "places": [
-    "Cambridgeshire-Peterborough, United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "level": "graduate",
-   "cities": [],
-   "fields": [],
-   "kind": "retail-sales",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-15",
-   "url": "https://salesjobs.now/jobs/trainee-sales-negotiator-372bcf401d63?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Marsh McLennan",
@@ -1855,52 +1839,6 @@
    "season": null,
    "posted": "2026-12-10",
    "url": "https://salesjobs.now/jobs/summer-sales-intern-0c4823fee872?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "SAS",
-   "title": "CareerStart@SAS 2027 - System Engineer Presales intern Customer Intelligence",
-   "places": [
-    "Madrid, Spain"
-   ],
-   "countries": [
-    "Spain"
-   ],
-   "level": "internship",
-   "cities": [
-    "Madrid"
-   ],
-   "fields": [
-    "tech sales",
-    "AI sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-10",
-   "url": "https://salesjobs.now/jobs/careerstart-sas-2027-system-engineer-presales-intern-customer-intelligence-c2a352026cf4?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "SAS",
-   "title": "CareerStart@SAS 2027 - Partner Channel Operations intern",
-   "places": [
-    "Frankfurt, Germany"
-   ],
-   "countries": [
-    "Germany"
-   ],
-   "level": "internship",
-   "cities": [
-    "Frankfurt"
-   ],
-   "fields": [
-    "tech sales",
-    "AI sales"
-   ],
-   "kind": "revenue-operations",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-10",
-   "url": "https://salesjobs.now/jobs/careerstart-sas-2027-partner-channel-operations-intern-f3fad16cd864?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Marsh McLennan",
@@ -2447,27 +2385,6 @@
    "season": null,
    "posted": "2026-12-03",
    "url": "https://salesjobs.now/jobs/sales-trainee-m-w-d-foot-ankle-region-ost-10cb56679091?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "SAS",
-   "title": "Customer Success Intern| CareerStart Internship Program 2027",
-   "places": [
-    "Helsinki, Finland"
-   ],
-   "countries": [
-    "Finland"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "AI sales"
-   ],
-   "kind": "customer-success",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-03",
-   "url": "https://salesjobs.now/jobs/customer-success-intern-careerstart-internship-program-2027-9f14ec34793f?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Peec AI",
@@ -3079,29 +2996,6 @@
    "url": "https://salesjobs.now/jobs/pre-registration-now-open-europe-meta-academy-for-graduates-in-lenovo-sales-d0a97087f2db?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
-   "company": "SAS",
-   "title": "System Engineer-Risk and Fraud Presales intern CareerStart@SAS 2027",
-   "places": [
-    "Paris, France"
-   ],
-   "countries": [
-    "France"
-   ],
-   "level": "internship",
-   "cities": [
-    "Paris"
-   ],
-   "fields": [
-    "tech sales",
-    "AI sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-27",
-   "url": "https://salesjobs.now/jobs/system-engineer-risk-and-fraud-presales-intern-careerstart-sas-2027-16fd6b986798?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
    "company": "Reckitt",
    "title": "Sales Systems & Reporting Intern",
    "places": [
@@ -3122,27 +3016,6 @@
    "season": null,
    "posted": "2026-11-27",
    "url": "https://salesjobs.now/jobs/sales-systems-reporting-intern-e9d1f77fb6e2?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "PepsiCo",
-   "title": "First Gen: Sales AFH Intern",
-   "places": [
-    "Zaventem, Belgium"
-   ],
-   "countries": [
-    "Belgium"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "€1,077/mo",
-   "season": null,
-   "posted": "2026-11-27",
-   "url": "https://salesjobs.now/jobs/first-gen-sales-afh-intern-8bcfc1ad0b11?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Houst",
@@ -4329,27 +4202,6 @@
    "url": "https://salesjobs.now/jobs/presales-intern-2027-88c1ead99720?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
-   "company": "PepsiCo",
-   "title": "First Gen: Sales Intern Discount Belgium",
-   "places": [
-    "Zaventem, Belgium"
-   ],
-   "countries": [
-    "Belgium"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "revenue-operations",
-   "pay": "€1,077/mo",
-   "season": null,
-   "posted": "2026-11-06",
-   "url": "https://salesjobs.now/jobs/first-gen-sales-intern-discount-belgium-5606aa4ab60f?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
    "company": "Hubexo",
    "title": "RevOps Intern",
    "places": [
@@ -4371,28 +4223,6 @@
    "season": null,
    "posted": "2026-11-06",
    "url": "https://salesjobs.now/jobs/revops-intern-16eb70521c63?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Aon",
-   "title": "Internship - Sales Consultant Human Capital",
-   "places": [
-    "Milano, Italy"
-   ],
-   "countries": [
-    "Italy"
-   ],
-   "level": "internship",
-   "cities": [
-    "Milan"
-   ],
-   "fields": [
-    "insurance sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-05",
-   "url": "https://salesjobs.now/jobs/internship-sales-consultant-human-capital-d20bb1b4840d?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Luminovo",
@@ -4753,26 +4583,6 @@
    "company": "Gartner",
    "title": "Sales Development Program ( Feb 2027 Cohort)",
    "places": [
-    "Barcelona, Spain"
-   ],
-   "countries": [
-    "Spain"
-   ],
-   "level": "graduate",
-   "cities": [
-    "Barcelona"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-31",
-   "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Gartner",
-   "title": "Sales Development Program ( Feb 2027 Cohort)",
-   "places": [
     "London, United Kingdom"
    ],
    "countries": [
@@ -4788,6 +4598,26 @@
    "season": null,
    "posted": "2026-10-31",
    "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Gartner",
+   "title": "Sales Development Program ( Feb 2027 Cohort)",
+   "places": [
+    "Barcelona, Spain"
+   ],
+   "countries": [
+    "Spain"
+   ],
+   "level": "graduate",
+   "cities": [
+    "Barcelona"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-31",
+   "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "GE HealthCare",
@@ -5005,27 +4835,6 @@
    "season": null,
    "posted": "2026-10-29",
    "url": "https://salesjobs.now/jobs/pre-sales-graduate-a81a64333441?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "PepsiCo",
-   "title": "First Gen: Sales TT Intern",
-   "places": [
-    "Utrecht, Netherlands"
-   ],
-   "countries": [
-    "Netherlands"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-management",
-   "pay": "€550/mo",
-   "season": null,
-   "posted": "2026-10-28",
-   "url": "https://salesjobs.now/jobs/first-gen-sales-tt-intern-5e77b475e772?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Kuehne+Nagel",
@@ -5953,13 +5762,15 @@
    "company": "Amazon",
    "title": "Account Representative Intern, Early Career - 2027",
    "places": [
-    "Luxembourg"
+    "London, United Kingdom"
    ],
    "countries": [
-    "Luxembourg"
+    "United Kingdom"
    ],
    "level": "internship",
-   "cities": [],
+   "cities": [
+    "London"
+   ],
    "fields": [
     "media sales"
    ],
@@ -5967,7 +5778,7 @@
    "pay": null,
    "season": null,
    "posted": "2026-09-23",
-   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-2e75791b7010?utm_source=github&utm_medium=europe-sales-internship-list"
+   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-9415d82fe5b8?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Amazon",
@@ -5995,6 +5806,26 @@
    "company": "Amazon",
    "title": "Account Representative Intern, Early Career - 2027",
    "places": [
+    "Luxembourg"
+   ],
+   "countries": [
+    "Luxembourg"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [
+    "media sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-23",
+   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-2e75791b7010?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Amazon",
+   "title": "Account Representative Intern, Early Career - 2027",
+   "places": [
     "Clichy, France"
    ],
    "countries": [
@@ -6010,28 +5841,6 @@
    "season": null,
    "posted": "2026-09-23",
    "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-07fadb164daf?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Amazon",
-   "title": "Account Representative Intern, Early Career - 2027",
-   "places": [
-    "London, United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "level": "internship",
-   "cities": [
-    "London"
-   ],
-   "fields": [
-    "media sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-23",
-   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-9415d82fe5b8?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Amazon",

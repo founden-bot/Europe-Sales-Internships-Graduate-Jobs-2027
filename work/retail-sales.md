@@ -1,11 +1,11 @@
 ---
 title: "Retail sales internships and graduate jobs in Europe (2027)"
-description: "28 open retail sales internships and graduate jobs in Europe, at The Social Hub, R+V Versicherung, LRG and others. Updated every day."
+description: "26 open retail sales internships and graduate jobs in Europe, at The Social Hub, R+V Versicherung, LRG and others. Updated every day."
 ---
 
 # Retail sales internships and graduate jobs in Europe (2027)
 
-**28 open at 12 companies, newest first. Updated Dec 31, 2026.**
+**26 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -14,13 +14,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Howdens | [Trainee Kitchen Sales Designer](https://salesjobs.now/jobs/trainee-kitchen-sales-designer-255674189551?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | North Muirton, United Kingdom |  | Dec 18 |
-| haart | [Trainee Sales Negotiator](https://salesjobs.now/jobs/trainee-sales-negotiator-12ef09f15047?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cambridgeshire-Peterborough, United Kingdom |  | Dec 16 |
 | R+V Versicherung | [Trainee Versicherungen Bankenvertrieb (m/w/d)](https://salesjobs.now/jobs/trainee-versicherungen-bankenvertrieb-m-w-d-10d2751dc210?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Landshut, Germany |  | Dec 16 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-770db70d51a2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 15 |
-| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | The Hague, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Dec 15 |
+| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | The Hague, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-ddd072c388a9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Delft, Netherlands |  | Dec 15 |
-| Spicerhaart | [Trainee Sales Negotiator](https://salesjobs.now/jobs/trainee-sales-negotiator-372bcf401d63?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cambridgeshire-Peterborough, United Kingdom |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-0c4823fee872?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Eindhoven, Netherlands |  | Dec 10 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-6ac5c68eb993?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 9 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-bed7fadf308a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | San Sebastian, Spain |  | Dec 9 |

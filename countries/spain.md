@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Spain (2027)"
-description: "48 open sales internships and graduate sales jobs in Spain, at SAP, Delivery Hero, HP Inc and others. Updated every day."
+description: "47 open sales internships and graduate sales jobs in Spain, at SAP, Delivery Hero, HP Inc and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Spain (2027)
 
-**48 open at 28 companies, newest first. Updated Dec 31, 2026.**
+**47 open at 27 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Spain](https://salesjobs.now/countries/spain?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -28,7 +28,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | HP Inc | [Graduate Commercial Inside Account Executive with German](https://salesjobs.now/jobs/graduate-commercial-inside-account-executive-with-german-c024db63c721?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €35,400–€48,150/yr OTE | Dec 11 |
 | HP Inc | [Graduate Commercial Inside Account Executive with English](https://salesjobs.now/jobs/graduate-commercial-inside-account-executive-with-english-aeccc6718a61?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Sant Cugat del Valles, Spain | €35,400–€48,150/yr OTE | Dec 11 |
 | CrowdStrike | [Sales Excellence Elite Intern (Barcelona, ESP)](https://salesjobs.now/jobs/sales-excellence-elite-intern-barcelona-esp-c21434f3ee6f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 11 |
-| SAS | [CareerStart@SAS 2027 - System Engineer Presales intern Customer Intelligence](https://salesjobs.now/jobs/careerstart-sas-2027-system-engineer-presales-intern-customer-intelligence-c2a352026cf4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 10 |
 | Amplifon | [Sales Performance Internship](https://salesjobs.now/jobs/sales-performance-internship-2f96bdd6a815?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 10 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-6ac5c68eb993?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 9 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-bed7fadf308a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | San Sebastian, Spain |  | Dec 9 |

@@ -1,11 +1,11 @@
 ---
 title: "Revenue operations internships and graduate jobs in Europe (2027)"
-description: "39 open revenue operations internships and graduate jobs in Europe, at Bosch, Honeywell, Ayvens and others. Updated every day."
+description: "37 open revenue operations internships and graduate jobs in Europe, at Bosch, Honeywell, Ayvens and others. Updated every day."
 ---
 
 # Revenue operations internships and graduate jobs in Europe (2027)
 
-**39 open at 31 companies, newest first. Updated Dec 31, 2026.**
+**37 open at 29 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -24,7 +24,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Doctolib | [Sales Enablement Intern (x/f/m) - Milan](https://salesjobs.now/jobs/sales-enablement-intern-x-f-m-milan-635d521e6787?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Dec 15 |
 | ABB | [Internship: Sales Support – ABB Drives (MODP)](https://salesjobs.now/jobs/internship-sales-support-abb-drives-modp-a4a8083b55e3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sevilla, Spain |  | Dec 15 |
 | CrowdStrike | [Sales Excellence Elite Intern (Barcelona, ESP)](https://salesjobs.now/jobs/sales-excellence-elite-intern-barcelona-esp-c21434f3ee6f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 11 |
-| SAS | [CareerStart@SAS 2027 - Partner Channel Operations intern](https://salesjobs.now/jobs/careerstart-sas-2027-partner-channel-operations-intern-f3fad16cd864?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Frankfurt, Germany |  | Dec 10 |
 | Bosch | [Sales Support Internship](https://salesjobs.now/jobs/sales-support-internship-443ca4e41795?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Torino, Italy |  | Dec 10 |
 | Amplifon | [Sales Performance Internship](https://salesjobs.now/jobs/sales-performance-internship-2f96bdd6a815?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 10 |
 | NTT DATA | [Cybersecurity GTM & AI Automation Intern](https://salesjobs.now/jobs/cybersecurity-gtm-ai-automation-intern-e4c7dc296b5f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Luxembourg |  | Dec 8 |
@@ -36,7 +35,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Unit4 | [Sales Ops & Revenue Strategy Internship](https://salesjobs.now/jobs/sales-ops-revenue-strategy-internship-55ce1d3c12f0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Lisbon, Portugal |  | Nov 23 |
 | ZURU | [Sales Specialist - Internship](https://salesjobs.now/jobs/sales-specialist-internship-6ca8f8a90305?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Warsaw, Poland |  | Nov 12 |
 | Honeywell | [Intern - Sales Operations (m/f/d)](https://salesjobs.now/jobs/intern-sales-operations-m-f-d-5fa8fabd9a4b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Praha, Czechia |  | Nov 10 |
-| PepsiCo | [First Gen: Sales Intern Discount Belgium](https://salesjobs.now/jobs/first-gen-sales-intern-discount-belgium-5606aa4ab60f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Zaventem, Belgium | €1,077/mo | Nov 6 |
 | Hubexo | [RevOps Intern](https://salesjobs.now/jobs/revops-intern-16eb70521c63?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Stockholm, Sweden |  | Nov 6 |
 | Luminovo | [GTM Engineering Intern / Revenue Operations (d/f/m)](https://salesjobs.now/jobs/gtm-engineering-intern-revenue-operations-d-f-m-439d1050be25?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany | €2,650–€3,150/mo | Nov 4 |
 | Chanel | [Internship – Sales & Operations Support – December 2026 – Amsterdam – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-december-2026-amsterdam-m-f-d-a2eb806ae246?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 2 |

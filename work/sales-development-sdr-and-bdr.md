@@ -1,11 +1,11 @@
 ---
 title: "Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)"
-description: "100 open sales development (SDR and BDR) internships and graduate jobs in Europe, at SAP, Hewlett Packard Enterprise, DNA Payments and others. Updated every day."
+description: "99 open sales development (SDR and BDR) internships and graduate jobs in Europe, at SAP, Hewlett Packard Enterprise, DNA Payments and others. Updated every day."
 ---
 
 # Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)
 
-**100 open at 54 companies, newest first. Updated Dec 31, 2026.**
+**99 open at 53 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -75,11 +75,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Airbnb | [Sales Development Intern, Services, France](https://salesjobs.now/jobs/sales-development-intern-services-france-b7701a623038?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 11 |
 | TD SYNNEX | [Sales Trainee (m/w/d)](https://salesjobs.now/jobs/sales-trainee-m-w-d-66604bc7238f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Munich, Germany |  | Nov 10 |
 | ReliaQuest | [Business Development (Sales) Placement Scheme / Internship 2027](https://salesjobs.now/jobs/business-development-sales-placement-scheme-internship-2027-7ae3592c761c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 10 |
-| Aon | [Internship - Sales Consultant Human Capital](https://salesjobs.now/jobs/internship-sales-consultant-human-capital-d20bb1b4840d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Nov 5 |
 | Lio (formerly askLio) | [Growth Associate Intern (all genders)](https://salesjobs.now/jobs/growth-associate-intern-all-genders-74cb9717f87e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Nov 4 |
 | Hewlett Packard Enterprise | [Sales Development Representative - Intern (Placement)](https://salesjobs.now/jobs/sales-development-representative-intern-placement-223ed5ad16d4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Manchester, United Kingdom |  | Oct 31 |
-| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Barcelona, Spain |  | Oct 31 |
 | Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Oct 31 |
+| Gartner | [Sales Development Program ( Feb 2027 Cohort)](https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Barcelona, Spain |  | Oct 31 |
 | Talentware | [Business Development Representative Intern](https://salesjobs.now/jobs/business-development-representative-intern-cc8c4b7d13e9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Oct 30 |
 | Gartner | [Sales Internship, London, Summer 2027 (2028 Graduates)](https://salesjobs.now/jobs/sales-internship-london-summer-2027-2028-graduates-7b631f5aee55?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Oct 30 |
 | Gartner | [Sales Internship, Barcelona, Summer 2027 (2028 Graduates)](https://salesjobs.now/jobs/sales-internship-barcelona-summer-2027-2028-graduates-7d3124f5539f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Oct 30 |

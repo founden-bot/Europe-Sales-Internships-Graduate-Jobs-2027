@@ -1,11 +1,11 @@
 ---
 title: "Sales engineering internships and graduate jobs in Europe (2027)"
-description: "44 open sales engineering internships and graduate jobs in Europe, at Cisco, Texas Instruments, Hewlett Packard Enterprise and others. Updated every day."
+description: "42 open sales engineering internships and graduate jobs in Europe, at Cisco, Texas Instruments, Hewlett Packard Enterprise and others. Updated every day."
 ---
 
 # Sales engineering internships and graduate jobs in Europe (2027)
 
-**44 open at 25 companies, newest first. Updated Dec 31, 2026.**
+**42 open at 24 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -26,17 +26,15 @@ Every job here was still on its company's own careers page at our last reading, 
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, MaaS](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-maas-eb61f623a847?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, Edge & Networking](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-edge-5d6302119201?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
 | Dover | [Trainee Sales Engineer](https://salesjobs.now/jobs/trainee-sales-engineer-3545fd2f341c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Brabrand, Denmark |  | Dec 21 |
-| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
+| Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-057b903b9ca5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Sweden |  | Dec 17 |
 | ABB | [Graduate Service Sales Engineer](https://salesjobs.now/jobs/graduate-service-sales-engineer-e4160f74828a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Cork, Ireland |  | Dec 16 |
 | Hewlett Packard Enterprise | [Pre-Sales Intern](https://salesjobs.now/jobs/pre-sales-intern-c4d6aec77c34?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Manchester, United Kingdom |  | Dec 15 |
 | Geotab | [Solutions Engineering Intern - Madrid](https://salesjobs.now/jobs/solutions-engineering-intern-madrid-e5e4a917d6f3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 15 |
-| SAS | [CareerStart@SAS 2027 - System Engineer Presales intern Customer Intelligence](https://salesjobs.now/jobs/careerstart-sas-2027-system-engineer-presales-intern-customer-intelligence-c2a352026cf4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 10 |
 | Bosch | [Graduate Specialist Program (Trainee) - Technischer Vertrieb mit Schwerpunkt Mobilhydraulik](https://salesjobs.now/jobs/graduate-specialist-program-trainee-technischer-vertrieb-mit-schwerpunkt-cc121d184449?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Elchingen, Germany |  | Dec 10 |
 | Texas Instruments | [FAST Development Program Technical Sales Engineering / Technical Account Management for Car OEMs (m/f/d) - Stuttgart](https://salesjobs.now/jobs/fast-development-program-technical-sales-engineering-technical-account-f7edbd06c49c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Stuttgart, Germany |  | Dec 8 |
 | Johnson & Johnson | [Associate Clinical Consultant (d/m/w) im Außendienst Trainee Sales Consultancy – Johnson & Johnson Electrophysiology](https://salesjobs.now/jobs/associate-clinical-consultant-d-m-w-im-au-endienst-trainee-sales-consultancy-7b3ff3d6b89c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Norderstedt, Germany |  | Dec 8 |
 | Cisco | [Solutions Engineering Intern - Czechia](https://salesjobs.now/jobs/solutions-engineering-intern-czechia-c73359860678?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Prague, Czechia |  | Dec 1 |
-| SAS | [System Engineer-Risk and Fraud Presales intern CareerStart@SAS 2027](https://salesjobs.now/jobs/system-engineer-risk-and-fraud-presales-intern-careerstart-sas-2027-16fd6b986798?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 27 |
 | Ralliant | [Graduate Program – Technical Sales Engineer](https://salesjobs.now/jobs/graduate-program-technical-sales-engineer-a0aa298b2e17?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Koeln, Germany |  | Nov 19 |
 | NTT DATA | [Junior Presales Specialist (Internship)](https://salesjobs.now/jobs/junior-presales-specialist-internship-e0b5d8cfe25b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Segrate, Italy |  | Nov 17 |
 | Rubrik | [Sales Engineering Intern (London), Summer 2027](https://salesjobs.now/jobs/sales-engineering-intern-london-summer-2027-5681117eb3f7?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 16 |

@@ -1,11 +1,11 @@
 ---
 title: "Insurance sales internships and graduate jobs in Europe (2027)"
-description: "17 open insurance sales internships and graduate jobs in Europe, at Marsh McLennan, R+V Versicherung, Alan and others. Updated every day."
+description: "16 open insurance sales internships and graduate jobs in Europe, at Marsh McLennan, R+V Versicherung, Alan and others. Updated every day."
 ---
 
 # Insurance sales internships and graduate jobs in Europe (2027)
 
-**17 open at 5 companies, newest first. Updated Dec 31, 2026.**
+**16 open at 4 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -23,7 +23,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Marsh McLennan | [Graduate Program – Sales Talent Program (m/w/d)](https://salesjobs.now/jobs/graduate-program-sales-talent-program-m-w-d-eced587ccabd?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Baden Baden, Germany | €52,000/yr | Nov 20 |
 | Marsh McLennan | [Graduate Program – Sales Talent Program (m/w/d)](https://salesjobs.now/jobs/graduate-program-sales-talent-program-m-w-d-baf74ac5ab0c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Düsseldorf, Germany | €52,000/yr | Nov 9 |
 | Marsh McLennan | [Graduate Program – Sales Talent Program (m/w/d)](https://salesjobs.now/jobs/graduate-program-sales-talent-program-m-w-d-90784d607f70?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Ulm, Germany | €52,000/yr | Nov 9 |
-| Aon | [Internship - Sales Consultant Human Capital](https://salesjobs.now/jobs/internship-sales-consultant-human-capital-d20bb1b4840d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milano, Italy |  | Nov 5 |
 | Octopus Legacy | [Graduate Sales Associate](https://salesjobs.now/jobs/graduate-sales-associate-ec0f23280bfe?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Nov 3 |
 | Marsh McLennan | [Graduate Program – Sales Talent Program (m/w/d)](https://salesjobs.now/jobs/graduate-program-sales-talent-program-m-w-d-b8d0dc868b61?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Hamburg, Germany | €52,000/yr | Nov 2 |
 | Marsh McLennan | [Graduate Program – Sales Talent Program (m/w/d)](https://salesjobs.now/jobs/graduate-program-sales-talent-program-m-w-d-58aec6a83fde?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Leipzig, Germany | €52,000/yr | Nov 2 |

@@ -1,11 +1,11 @@
 ---
 title: "Account management internships and graduate jobs in Europe (2027)"
-description: "30 open account management internships and graduate jobs in Europe, at Delivery Hero, Amazon, Jungheinrich and others. Updated every day."
+description: "29 open account management internships and graduate jobs in Europe, at Delivery Hero, Amazon, Jungheinrich and others. Updated every day."
 ---
 
 # Account management internships and graduate jobs in Europe (2027)
 
-**30 open at 18 companies, newest first. Updated Dec 31, 2026.**
+**29 open at 17 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -28,7 +28,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | PIMCO | [2027 MBA Summer Intern - Account Manager, London (Arabic, Dutch, Nordic, Hebrew Language Speaking)](https://salesjobs.now/jobs/2027-mba-summer-intern-account-manager-london-arabic-dutch-nordic-hebrew-e07cad020d0c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 7 |
 | Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Johnson & Johnson | [Key Account Specialist Immunology / Early Career](https://salesjobs.now/jobs/key-account-specialist-immunology-early-career-61eeeefcc066?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Prague, Czechia | CZK 496,000–CZK 770,500/yr | Oct 31 |
-| PepsiCo | [First Gen: Sales TT Intern](https://salesjobs.now/jobs/first-gen-sales-tt-intern-5e77b475e772?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands | €550/mo | Oct 28 |
 | NielsenIQ | [NIQ Early Career Program: Stage - Assistant Responsable Comptes Clés – Livre F/H](https://salesjobs.now/jobs/niq-early-career-program-stage-assistant-responsable-comptes-cles-livre-f-h-032656e910e6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Bezons, France |  | Oct 26 |
 | Click&Boat | [Account Manager Trainee (End of Study Internship)](https://salesjobs.now/jobs/account-manager-trainee-end-of-study-internship-2485bcff832f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Oct 20 |
 | Delivery Hero | [Intern Account Manager Top Accounts Spain](https://salesjobs.now/jobs/intern-account-manager-top-accounts-spain-80f480174528?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Oct 6 |

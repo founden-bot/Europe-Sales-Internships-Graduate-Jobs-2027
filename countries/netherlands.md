@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in the Netherlands (2027)"
-description: "36 open sales internships and graduate sales jobs in the Netherlands, at KnowBe4, The Social Hub, Jungheinrich and others. Updated every day."
+description: "35 open sales internships and graduate sales jobs in the Netherlands, at KnowBe4, The Social Hub, Jungheinrich and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in the Netherlands (2027)
 
-**36 open at 21 companies, newest first. Updated Dec 31, 2026.**
+**35 open at 20 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in the Netherlands](https://salesjobs.now/countries/netherlands?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -15,8 +15,8 @@ Every job here was still on its company's own careers page at our last reading, 
 |---|---|---|---|---|
 | Cisco | [Technical Sales Intern - Summer Internship - Netherlands](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-netherlands-142863a793bc?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Dec 22 |
 | Cisco | [Sales Intern - Summer Internship - Netherlands](https://salesjobs.now/jobs/sales-intern-summer-internship-netherlands-dbb958148502?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Dec 22 |
-| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | The Hague, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-384417caddce?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Dec 15 |
+| The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-700837e62617?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | The Hague, Netherlands |  | Dec 15 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-ddd072c388a9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Delft, Netherlands |  | Dec 15 |
 | Marriott International | [Sales & Marketing Trainee](https://salesjobs.now/jobs/sales-marketing-trainee-76dde86c5ab3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Amsterdam, Netherlands |  | Dec 11 |
 | The Social Hub | [Summer Sales Intern](https://salesjobs.now/jobs/summer-sales-intern-0c4823fee872?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Eindhoven, Netherlands |  | Dec 10 |
@@ -38,7 +38,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Abbott | [Sales Force Effectiveness Intern at Abbott Hoofddorp](https://salesjobs.now/jobs/sales-force-effectiveness-intern-at-abbott-hoofddorp-85db2f3d7be3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hoofddorp, Netherlands |  | Oct 31 |
 | Mars | [Internship Global Sales](https://salesjobs.now/jobs/internship-global-sales-ab67444049b6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 29 |
-| PepsiCo | [First Gen: Sales TT Intern](https://salesjobs.now/jobs/first-gen-sales-tt-intern-5e77b475e772?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Utrecht, Netherlands | €550/mo | Oct 28 |
 | Mars | [Internship Sales - Pet Nutrition Europe](https://salesjobs.now/jobs/internship-sales-pet-nutrition-europe-89ccc199410b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 27 |
 | Monday Merch | [Internship Sales Team (German speaking) - At fast Growing Startup in the centre of Rotterdam](https://salesjobs.now/jobs/internship-sales-team-german-speaking-at-fast-growing-startup-in-the-centre-of-e234ba1b3eae?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 13 |
 | Mondelēz International | [Taste The Future Early Career (Sales & Marketing)- Breda - Netherlands - Winter 2026](https://salesjobs.now/jobs/taste-the-future-early-career-sales-marketing-breda-netherlands-winter-2026-e22e38df8099?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Breda, Netherlands |  | Oct 9 |

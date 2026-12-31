@@ -5,7 +5,7 @@ description: "152 open tech sales internships and graduate jobs in Europe, at He
 
 # Tech sales internships and graduate jobs in Europe (2027)
 
-**152 open at 65 companies, newest first. Updated Dec 30, 2026.**
+**152 open at 65 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -26,7 +26,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | DNA Payments | [Trainee Sales Representative - Nottingham](https://salesjobs.now/jobs/trainee-sales-representative-nottingham-714be2d497b9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Nottingham, United Kingdom |  | Dec 23 |
 | DNA Payments | [Trainee Sales Representative - Milton Keynes](https://salesjobs.now/jobs/trainee-sales-representative-milton-keynes-80c4308abba1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Milton Keynes, United Kingdom |  | Dec 23 |
 | DNA Payments | [Trainee Sales Representative](https://salesjobs.now/jobs/trainee-sales-representative-14be5b2a0438?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Brighton, United Kingdom |  | Dec 23 |
-| Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
+| Aircall | [Partnerships Intern - DACH](https://salesjobs.now/jobs/partnerships-intern-dach-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
 | CrowdStrike | [Technical Account Management Intern (Barcelona, ESP)](https://salesjobs.now/jobs/technical-account-management-intern-barcelona-esp-03bb5dd3455c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Dec 22 |
 | Cisco | [Technical Sales Intern - Summer Internship - UK](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-uk-0fb50ec3c6ad?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Feltham, United Kingdom |  | Dec 22 |
@@ -96,7 +96,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Barracuda Networks | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-e951b0aa0b66?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Barracuda Networks | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-c964259c74a4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Barracuda Networks | [Customer Success Intern](https://salesjobs.now/jobs/customer-success-intern-5ffc43c39a82?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
-| Vizzia | [Business Development Representative (BDR) Intern (Jan-Jun 2027)](https://salesjobs.now/jobs/business-development-representative-bdr-intern-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
+| Vizzia | [Intern Business Development Representative (BDR) France (Jan-Jun 2027)](https://salesjobs.now/jobs/intern-business-development-representative-bdr-france-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
 | Hewlett Packard Enterprise | [Cybersecurity Sales & Business - Part time Intern](https://salesjobs.now/jobs/cybersecurity-sales-business-part-time-intern-8c18744363d0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Las Rozas, Spain |  | Nov 20 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-2f2bbb05371b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €34,000/yr | Nov 19 |
 | Rubrik | [Sales Engineering Intern (London), Summer 2027](https://salesjobs.now/jobs/sales-engineering-intern-london-summer-2027-5681117eb3f7?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 16 |

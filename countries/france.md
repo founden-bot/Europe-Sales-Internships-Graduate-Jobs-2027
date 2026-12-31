@@ -5,7 +5,7 @@ description: "30 open sales internships and graduate sales jobs in France, at Ai
 
 # Sales internships and graduate jobs in France (2027)
 
-**30 open at 24 companies, newest first. Updated Dec 30, 2026.**
+**30 open at 24 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in France](https://salesjobs.now/countries/france?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -16,7 +16,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Unit4 | [BDR UK & International Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
 | Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
-| Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
+| Aircall | [Partnerships Intern - DACH](https://salesjobs.now/jobs/partnerships-intern-dach-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
 | Cisco | [Technical Sales Intern - Summer Internship - France](https://salesjobs.now/jobs/technical-sales-intern-summer-internship-france-be2c85bea7a5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 22 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, Edge & Networking](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-edge-5d6302119201?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
@@ -27,7 +27,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Edenred | [INTERNATIONAL BUSINESS DEVELOPMENT INTERN](https://salesjobs.now/jobs/international-business-development-intern-924970513fe1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Issy les Moulineaux, France |  | Dec 7 |
 | Aircall | [Sales Intern - DACH Market (6 months)](https://salesjobs.now/jobs/sales-intern-dach-market-6-months-4e681f7f717e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 1 |
 | SAS | [System Engineer-Risk and Fraud Presales intern CareerStart@SAS 2027](https://salesjobs.now/jobs/system-engineer-risk-and-fraud-presales-intern-careerstart-sas-2027-16fd6b986798?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 27 |
-| Vizzia | [Business Development Representative (BDR) Intern (Jan-Jun 2027)](https://salesjobs.now/jobs/business-development-representative-bdr-intern-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
+| Vizzia | [Intern Business Development Representative (BDR) France (Jan-Jun 2027)](https://salesjobs.now/jobs/intern-business-development-representative-bdr-france-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
 | Airbnb | [Partnerships Enablement Intern](https://salesjobs.now/jobs/partnerships-enablement-intern-29f84cb1a820?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 20 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-2f2bbb05371b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €34,000/yr | Nov 19 |
 | Withings | [Business Development Intern - Cardio Program (H/F)](https://salesjobs.now/jobs/business-development-intern-cardio-program-h-f-eea18965f7c3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Issy-les-Moulineaux, France |  | Nov 13 |

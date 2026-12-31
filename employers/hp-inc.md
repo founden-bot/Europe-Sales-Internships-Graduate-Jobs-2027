@@ -5,7 +5,7 @@ description: "9 open sales internships and graduate sales jobs at HP Inc. Update
 
 # HP Inc: sales internships and graduate sales jobs (2027)
 
-**9 open, newest first. Updated Dec 30, 2026.**
+**9 open, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [HP Inc on SalesJobs.Now](https://salesjobs.now/platforms/hp-inc?utm_source=github&utm_medium=europe-sales-internship-list) says how it hires and pays.
 

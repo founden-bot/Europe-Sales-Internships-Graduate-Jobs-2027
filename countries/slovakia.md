@@ -5,7 +5,7 @@ description: "3 open sales internships and graduate sales jobs in Slovakia, at A
 
 # Sales internships and graduate jobs in Slovakia (2027)
 
-**3 open at 1 company, newest first. Updated Dec 30, 2026.**
+**3 open at 1 company, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Slovakia](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 

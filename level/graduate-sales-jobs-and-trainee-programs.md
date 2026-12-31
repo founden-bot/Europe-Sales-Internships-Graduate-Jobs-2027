@@ -5,7 +5,7 @@ description: "107 open graduate sales jobs and trainee programs in Europe, at Ma
 
 # Graduate sales jobs and trainee programs in Europe (2027)
 
-**107 open at 58 companies, newest first. Updated Dec 30, 2026.**
+**107 open at 58 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

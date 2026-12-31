@@ -5,7 +5,7 @@ description: "12 open partner sales internships and graduate jobs in Europe, at 
 
 # Partner sales internships and graduate jobs in Europe (2027)
 
-**12 open at 7 companies, newest first. Updated Dec 30, 2026.**
+**12 open at 7 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,7 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
+| Aircall | [Partnerships Intern - DACH](https://salesjobs.now/jobs/partnerships-intern-dach-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | HP Inc | [Graduate Partner Sales Representative](https://salesjobs.now/jobs/graduate-partner-sales-representative-41911e52123e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Repesentative](https://salesjobs.now/jobs/graduate-partner-sales-repesentative-d57176a415e0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | beqom | [Business Development Analyst (Intern)](https://salesjobs.now/jobs/business-development-analyst-intern-453697668f09?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 16 |

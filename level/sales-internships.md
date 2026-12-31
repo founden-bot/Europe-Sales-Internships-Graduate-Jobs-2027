@@ -5,7 +5,7 @@ description: "244 open sales internships in Europe, at The Social Hub, Amazon, C
 
 # Sales internships in Europe (2027)
 
-**244 open at 110 companies, newest first. Updated Dec 30, 2026.**
+**244 open at 110 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -22,7 +22,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
 | Hilton | [Hilton Worldwide Sales Internship - Madrid](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-madrid-9cb468b032c1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain | €500/mo | Dec 23 |
-| Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
+| Aircall | [Partnerships Intern - DACH](https://salesjobs.now/jobs/partnerships-intern-dach-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
 | Delivery Hero | [Intern Sales Executive Romania](https://salesjobs.now/jobs/intern-sales-executive-romania-0c19f43536ac?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bucharest, Romania |  | Dec 22 |
 | Delivery Hero | [Intern Account Manager Regions Spain](https://salesjobs.now/jobs/intern-account-manager-regions-spain-395b7df97e6d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Dec 22 |
@@ -129,7 +129,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Barracuda Networks | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-c964259c74a4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Barracuda Networks | [Customer Success Intern](https://salesjobs.now/jobs/customer-success-intern-5ffc43c39a82?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Wolt | [Intern Merchant Account Management ENT](https://salesjobs.now/jobs/intern-merchant-account-management-ent-7bdb1ab2b8b9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Nov 20 |
-| Vizzia | [Business Development Representative (BDR) Intern (Jan-Jun 2027)](https://salesjobs.now/jobs/business-development-representative-bdr-intern-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
+| Vizzia | [Intern Business Development Representative (BDR) France (Jan-Jun 2027)](https://salesjobs.now/jobs/intern-business-development-representative-bdr-france-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
 | Hewlett Packard Enterprise | [Cybersecurity Sales & Business - Part time Intern](https://salesjobs.now/jobs/cybersecurity-sales-business-part-time-intern-8c18744363d0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Las Rozas, Spain |  | Nov 20 |
 | Dyson | [E-Commerce Key Account Intern (January Start date)](https://salesjobs.now/jobs/e-commerce-key-account-intern-january-start-date-ac19bd020705?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
 | Airbnb | [Partnerships Enablement Intern](https://salesjobs.now/jobs/partnerships-enablement-intern-29f84cb1a820?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 20 |

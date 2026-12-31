@@ -5,7 +5,7 @@ description: "27 open sales internships and graduate sales jobs in and around Ba
 
 # Sales internships and graduate jobs in Barcelona (2027)
 
-**27 open at 14 companies, newest first. Updated Dec 30, 2026.**
+**27 open at 14 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

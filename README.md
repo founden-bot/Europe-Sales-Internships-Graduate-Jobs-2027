@@ -2,7 +2,7 @@
 
 Open sales and business development internships, graduate programmes and trainee jobs at companies hiring in the UK, Germany, France, Spain, Italy, the Netherlands and the rest of Europe, for students and recent graduates in any subject.
 
-**351 open jobs at 155 companies in 23 countries. Updated Dec 30, 2026.**
+**351 open jobs at 155 companies in 23 countries. Updated Dec 31, 2026.**
 
 [SalesJobs.Now](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (51 of them do).
 
@@ -73,7 +73,7 @@ The field is what the company sells.
 | DNA Payments | [Trainee Sales Representative - Oxford](https://salesjobs.now/jobs/trainee-sales-representative-oxford-9db4cd5965d1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Oxford, United Kingdom |  | Dec 23 |
 | DNA Payments | [Trainee Sales Representative - Nottingham](https://salesjobs.now/jobs/trainee-sales-representative-nottingham-714be2d497b9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Nottingham, United Kingdom |  | Dec 23 |
 | DNA Payments | [Trainee Sales Representative - Milton Keynes](https://salesjobs.now/jobs/trainee-sales-representative-milton-keynes-80c4308abba1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Milton Keynes, United Kingdom |  | Dec 23 |
-| Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
+| Aircall | [Partnerships Intern - DACH](https://salesjobs.now/jobs/partnerships-intern-dach-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
 | Kubus | [Graduate Sales Consultant](https://salesjobs.now/jobs/graduate-sales-consultant-51cac2a43280?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Leatherhead, United Kingdom |  | Dec 22 |
 | Howdens | [Trainee Kitchen Sales Designer](https://salesjobs.now/jobs/trainee-kitchen-sales-designer-383c1363c3a2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Isle of Skye, United Kingdom |  | Dec 22 |
@@ -193,7 +193,7 @@ The field is what the company sells.
 | Barracuda Networks | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-c964259c74a4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Barracuda Networks | [Customer Success Intern](https://salesjobs.now/jobs/customer-success-intern-5ffc43c39a82?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Wolt | [Intern Merchant Account Management ENT](https://salesjobs.now/jobs/intern-merchant-account-management-ent-7bdb1ab2b8b9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Nov 20 |
-| Vizzia | [Business Development Representative (BDR) Intern (Jan-Jun 2027)](https://salesjobs.now/jobs/business-development-representative-bdr-intern-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
+| Vizzia | [Intern Business Development Representative (BDR) France (Jan-Jun 2027)](https://salesjobs.now/jobs/intern-business-development-representative-bdr-france-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
 | Patsnap | [Sales Development Representative (Graduates)](https://salesjobs.now/jobs/sales-development-representative-graduates-506a217b636f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Farringdon, United Kingdom | £28,330/yr | Nov 20 |
 | Hewlett Packard Enterprise | [Cybersecurity Sales & Business - Part time Intern](https://salesjobs.now/jobs/cybersecurity-sales-business-part-time-intern-8c18744363d0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Las Rozas, Spain |  | Nov 20 |
 | Dyson | [E-Commerce Key Account Intern (January Start date)](https://salesjobs.now/jobs/e-commerce-key-account-intern-january-start-date-ac19bd020705?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |

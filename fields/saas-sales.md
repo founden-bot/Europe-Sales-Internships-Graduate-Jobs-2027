@@ -5,7 +5,7 @@ description: "35 open SaaS sales internships and graduate jobs in Europe, at SAP
 
 # SaaS sales internships and graduate jobs in Europe (2027)
 
-**35 open at 14 companies, newest first. Updated Dec 30, 2026.**
+**35 open at 14 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -17,7 +17,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
 | Workday | [Sales & Revenue Operations Intern](https://salesjobs.now/jobs/sales-revenue-operations-intern-fe9713e89d96?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 24 |
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
-| Aircall | [Partnerships Intern](https://salesjobs.now/jobs/partnerships-intern-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
+| Aircall | [Partnerships Intern - DACH](https://salesjobs.now/jobs/partnerships-intern-dach-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
 | Oracle | [Customer Success Services Sales Intern](https://salesjobs.now/jobs/customer-success-services-sales-intern-1a94be26198e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | SAP | [SAP iXp Sales Intern - Sales and Communications Assistant](https://salesjobs.now/jobs/sap-ixp-sales-intern-sales-and-communications-assistant-39a49133608a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen, Denmark |  | Dec 17 |

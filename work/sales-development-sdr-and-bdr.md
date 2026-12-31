@@ -5,7 +5,7 @@ description: "100 open sales development (SDR and BDR) internships and graduate 
 
 # Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)
 
-**100 open at 54 companies, newest first. Updated Dec 30, 2026.**
+**100 open at 54 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -58,7 +58,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Aircall | [Sales Intern - DACH Market (6 months)](https://salesjobs.now/jobs/sales-intern-dach-market-6-months-4e681f7f717e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 1 |
 | SAP | [SAP iXp Intern - Sales Development Associate (SDA), German - speaking, Barcelona](https://salesjobs.now/jobs/sap-ixp-intern-sales-development-associate-sda-german-speaking-barcelona-ba49c69774ff?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Nov 30 |
 | Barracuda Networks | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-e951b0aa0b66?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
-| Vizzia | [Business Development Representative (BDR) Intern (Jan-Jun 2027)](https://salesjobs.now/jobs/business-development-representative-bdr-intern-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
+| Vizzia | [Intern Business Development Representative (BDR) France (Jan-Jun 2027)](https://salesjobs.now/jobs/intern-business-development-representative-bdr-france-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
 | Patsnap | [Sales Development Representative (Graduates)](https://salesjobs.now/jobs/sales-development-representative-graduates-506a217b636f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Farringdon, United Kingdom | £28,330/yr | Nov 20 |
 | Hewlett Packard Enterprise | [Cybersecurity Sales & Business - Part time Intern](https://salesjobs.now/jobs/cybersecurity-sales-business-part-time-intern-8c18744363d0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Las Rozas, Spain |  | Nov 20 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-2f2bbb05371b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €34,000/yr | Nov 19 |

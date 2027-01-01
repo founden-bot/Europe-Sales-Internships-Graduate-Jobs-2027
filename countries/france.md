@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in France (2027)"
-description: "29 open sales internships and graduate sales jobs in France, at Aircall, Airbnb, Amazon and others. Updated every day."
+description: "28 open sales internships and graduate sales jobs in France, at Aircall, Airbnb, Amazon and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in France (2027)
 
-**29 open at 23 companies, newest first. Updated Dec 31, 2026.**
+**28 open at 22 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in France](https://salesjobs.now/countries/france?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -30,7 +30,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Airbnb | [Partnerships Enablement Intern](https://salesjobs.now/jobs/partnerships-enablement-intern-29f84cb1a820?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 20 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-2f2bbb05371b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €34,000/yr | Nov 19 |
 | Withings | [Business Development Intern - Cardio Program (H/F)](https://salesjobs.now/jobs/business-development-intern-cardio-program-h-f-eea18965f7c3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Issy-les-Moulineaux, France |  | Nov 13 |
-| Veesion | [Sales Development Representative Italian Market F/M / Internship](https://salesjobs.now/jobs/sales-development-representative-italian-market-f-m-internship-9925c2a82183?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 13 |
 | Airbnb | [Sales Development Intern, Services, France](https://salesjobs.now/jobs/sales-development-intern-services-france-b7701a623038?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 11 |
 | MUFG | [6 month Internship - Fixed Income Credit Sales: Jan - June 2027](https://salesjobs.now/jobs/6-month-internship-fixed-income-credit-sales-jan-june-2027-a3a4618ff37b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 7 |
 | NielsenIQ | [NIQ Early Career Program: Stage - Assistant Responsable Comptes Clés – Livre F/H](https://salesjobs.now/jobs/niq-early-career-program-stage-assistant-responsable-comptes-cles-livre-f-h-032656e910e6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Bezons, France |  | Oct 26 |

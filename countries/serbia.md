@@ -5,7 +5,7 @@ description: "1 open sales internships and graduate sales jobs in Serbia, at Bos
 
 # Sales internships and graduate jobs in Serbia (2027)
 
-**1 open at 1 company, newest first. Updated Dec 31, 2026.**
+**1 open at 1 company, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Serbia](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 

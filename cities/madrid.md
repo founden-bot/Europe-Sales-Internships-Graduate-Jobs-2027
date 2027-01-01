@@ -5,7 +5,7 @@ description: "16 open sales internships and graduate sales jobs in and around Ma
 
 # Sales internships and graduate jobs in Madrid (2027)
 
-**16 open at 12 companies, newest first. Updated Dec 31, 2026.**
+**16 open at 12 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

@@ -14,15 +14,15 @@ https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countr
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/work/revenue-operations.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/netherlands.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/fields/saas-sales.html
-https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/france.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/work/account-management.html
+https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/france.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/barcelona.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/work/retail-sales.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/london.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/paris.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/fields/fintech-sales.html
-https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/milan.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/fields/cpg-sales.html
+https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/milan.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/fields/cybersecurity-sales.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/fields/media-sales.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/madrid.html
@@ -40,9 +40,9 @@ https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employers/bosch.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employers/marsh-mclennan.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/fields/food-and-beverage-sales.html
+https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/belgium.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/ireland.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employers/hp-inc.html
-https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/belgium.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/fields/medical-device-sales.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/manchester.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employers/delivery-hero.html
@@ -55,7 +55,6 @@ https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employ
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employers/dna-payments.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employers/knowbe4.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/starts/summer-2027.html
-https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/work/customer-success.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/brussels.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/dublin.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities/prague.html
@@ -63,6 +62,7 @@ https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/cities
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/czechia.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employers/honeywell.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/employers/nbcuniversal.html
+https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/work/customer-success.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/denmark.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/hungary.html
 https://founden-bot.github.io/Europe-Sales-Internships-Graduate-Jobs-2027/countries/romania.html

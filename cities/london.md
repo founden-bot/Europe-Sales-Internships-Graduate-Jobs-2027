@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in London (2027)"
-description: "23 open sales internships and graduate sales jobs in and around London, at NBCUniversal, Gartner, ReliaQuest and others. Updated every day."
+description: "22 open sales internships and graduate sales jobs in and around London, at NBCUniversal, Gartner, ReliaQuest and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in London (2027)
 
-**23 open at 17 companies, newest first. Updated Dec 31, 2026.**
+**22 open at 16 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -14,7 +14,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, MaaS](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-maas-eb61f623a847?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
-| Oracle | [Customer Success Services Sales Intern](https://salesjobs.now/jobs/customer-success-services-sales-intern-1a94be26198e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | KnowBe4 | [Sales Development Representative Intern (Located in London)](https://salesjobs.now/jobs/sales-development-representative-intern-located-in-london-e598a233b8fb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 3 |
 | Houst | [Graduate Sales Executive](https://salesjobs.now/jobs/graduate-sales-executive-6c16613d88d1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | London, United Kingdom |  | Nov 27 |
 | Patsnap | [Sales Development Representative (Graduates)](https://salesjobs.now/jobs/sales-development-representative-graduates-506a217b636f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Farringdon, United Kingdom | £28,330/yr | Nov 20 |

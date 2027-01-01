@@ -1,11 +1,11 @@
 ---
 title: "CPG sales internships and graduate jobs in Europe (2027)"
-description: "19 open CPG sales internships and graduate jobs in Europe, at Kraft Heinz, L'Or\u00e9al, Mars and others. Updated every day."
+description: "20 open CPG sales internships and graduate jobs in Europe, at Kraft Heinz, L'Or\u00e9al, Chanel and others. Updated every day."
 ---
 
 # CPG sales internships and graduate jobs in Europe (2027)
 
-**19 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**20 open at 11 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Chanel | [Internship – Sales & Operations Support – Fashion – Knokke – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-fashion-knokke-m-f-d-d105a917223f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Knokke-Heist, Belgium |  | Dec 31 |
 | Red Bull | [Internship International Off Premise Field Sales](https://salesjobs.now/jobs/internship-international-off-premise-field-sales-db6918473447?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Elsbethen, Austria | €2,221/mo | Dec 14 |
 | L'Oréal | [Internship Sales, Omnichannel (Paid) - February 2027](https://salesjobs.now/jobs/internship-sales-omnichannel-paid-february-2027-e46b008b3814?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Brussels, Belgium | €1,000/mo | Dec 14 |
 | L'Oréal | [Business Development Graduate - Consumer Products Division](https://salesjobs.now/jobs/business-development-graduate-consumer-products-division-e34b7a065c4d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Copenhagen, Denmark |  | Dec 11 |

@@ -1,11 +1,11 @@
 ---
 title: "Cybersecurity sales internships and graduate jobs in Europe (2027)"
-description: "18 open cybersecurity sales internships and graduate jobs in Europe, at KnowBe4, Barracuda Networks, CrowdStrike and others. Updated every day."
+description: "17 open cybersecurity sales internships and graduate jobs in Europe, at KnowBe4, Barracuda Networks, CrowdStrike and others. Updated every day."
 ---
 
 # Cybersecurity sales internships and graduate jobs in Europe (2027)
 
-**18 open at 7 companies, newest first. Updated Dec 31, 2026.**
+**17 open at 6 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -26,7 +26,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Barracuda Networks | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-c964259c74a4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Barracuda Networks | [Customer Success Intern](https://salesjobs.now/jobs/customer-success-intern-5ffc43c39a82?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Nov 23 |
 | Rubrik | [Sales Engineering Intern (London), Summer 2027](https://salesjobs.now/jobs/sales-engineering-intern-london-summer-2027-5681117eb3f7?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 16 |
-| Veesion | [Sales Development Representative Italian Market F/M / Internship](https://salesjobs.now/jobs/sales-development-representative-italian-market-f-m-internship-9925c2a82183?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 13 |
 | ReliaQuest | [Business Development (Sales) Placement Scheme / Internship 2027](https://salesjobs.now/jobs/business-development-sales-placement-scheme-internship-2027-7ae3592c761c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 10 |
 | CrowdStrike | [Sales Technical Intern - Summer 2027 (Remote, GBR)](https://salesjobs.now/jobs/sales-technical-intern-summer-2027-remote-gbr-a6ed074f2e82?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | United Kingdom |  | Nov 2 |
 | Cohesity | [Inside Sales Intern](https://salesjobs.now/jobs/inside-sales-intern-1fb3c947a014?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Dublin, Ireland |  | Oct 30 |

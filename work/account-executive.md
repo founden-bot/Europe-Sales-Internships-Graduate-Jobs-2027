@@ -1,11 +1,11 @@
 ---
 title: "Account executive internships and graduate jobs in Europe (2027)"
-description: "89 open account executive internships and graduate jobs in Europe, at Marsh McLennan, Amazon, HP Inc and others. Updated every day."
+description: "90 open account executive internships and graduate jobs in Europe, at Marsh McLennan, Amazon, HP Inc and others. Updated every day."
 ---
 
 # Account executive internships and graduate jobs in Europe (2027)
 
-**89 open at 47 companies, newest first. Updated Dec 31, 2026.**
+**90 open at 48 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -14,6 +14,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Just Eat Takeaway.com | [Sales Support Intern](https://salesjobs.now/jobs/sales-support-intern-756c9eaa752b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Dec 31 |
+| Chanel | [Internship – Sales & Operations Support – Fashion – Knokke – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-fashion-knokke-m-f-d-d105a917223f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Knokke-Heist, Belgium |  | Dec 31 |
 | Kubus | [Graduate Sales Consultant](https://salesjobs.now/jobs/graduate-sales-consultant-51cac2a43280?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Leatherhead, United Kingdom |  | Dec 22 |
 | Howdens | [Trainee Kitchen Sales Designer](https://salesjobs.now/jobs/trainee-kitchen-sales-designer-383c1363c3a2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Isle of Skye, United Kingdom |  | Dec 22 |
 | Delivery Hero | [Intern Sales Executive Romania](https://salesjobs.now/jobs/intern-sales-executive-romania-0c19f43536ac?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Bucharest, Romania |  | Dec 22 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)"
-description: "99 open sales development (SDR and BDR) internships and graduate jobs in Europe, at SAP, Hewlett Packard Enterprise, DNA Payments and others. Updated every day."
+description: "98 open sales development (SDR and BDR) internships and graduate jobs in Europe, at SAP, Hewlett Packard Enterprise, DNA Payments and others. Updated every day."
 ---
 
 # Sales development (SDR and BDR) internships and graduate jobs in Europe (2027)
 
-**99 open at 53 companies, newest first. Updated Dec 31, 2026.**
+**98 open at 52 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -67,7 +67,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hewlett Packard Enterprise | [Compute Digital Sales - Part time Intern](https://salesjobs.now/jobs/compute-digital-sales-part-time-intern-c5b2bc84f7d8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Nov 16 |
 | Devoteam | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-ca8aa7d4439c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Stockholm, Sweden |  | Nov 16 |
 | Withings | [Business Development Intern - Cardio Program (H/F)](https://salesjobs.now/jobs/business-development-intern-cardio-program-h-f-eea18965f7c3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Issy-les-Moulineaux, France |  | Nov 13 |
-| Veesion | [Sales Development Representative Italian Market F/M / Internship](https://salesjobs.now/jobs/sales-development-representative-italian-market-f-m-internship-9925c2a82183?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 13 |
 | Monday Merch | [Internship Sales Team (Merch Consultant) - At fast Growing Startup in the centre of Rotterdam](https://salesjobs.now/jobs/internship-sales-team-merch-consultant-at-fast-growing-startup-in-the-centre-of-c40ff5a89dca?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Nov 12 |
 | Hewlett Packard Enterprise | [Sales Intern](https://salesjobs.now/jobs/sales-intern-f86cefdfd474?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 11 |
 | Enpal | [Partnership Development Intern](https://salesjobs.now/jobs/partnership-development-intern-173aa4a627ab?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy | ALL 770K • Offers Bonus • 1k all bonus gross/yr, increase salary avaibable in base of seniority | Nov 11 |

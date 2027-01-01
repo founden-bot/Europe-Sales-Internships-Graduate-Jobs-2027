@@ -1,11 +1,11 @@
 ---
 title: "SaaS sales internships and graduate jobs in Europe (2027)"
-description: "35 open SaaS sales internships and graduate jobs in Europe, at SAP, Aircall, Unit4 and others. Updated every day."
+description: "34 open SaaS sales internships and graduate jobs in Europe, at SAP, Aircall, Unit4 and others. Updated every day."
 ---
 
 # SaaS sales internships and graduate jobs in Europe (2027)
 
-**35 open at 14 companies, newest first. Updated Dec 31, 2026.**
+**34 open at 14 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -19,7 +19,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Oracle | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-a7d95f3d8569?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Reading, United Kingdom |  | Dec 23 |
 | Aircall | [Partnerships Intern - DACH](https://salesjobs.now/jobs/partnerships-intern-dach-62468cf65b49?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 23 |
 | SAP | [Internship – Sales Strategy & Business Operations / CBO Office F/M](https://salesjobs.now/jobs/internship-sales-strategy-business-operations-cbo-office-f-m-31a97eec37d2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Levallois-Perret, France |  | Dec 22 |
-| Oracle | [Customer Success Services Sales Intern](https://salesjobs.now/jobs/customer-success-services-sales-intern-1a94be26198e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | SAP | [SAP iXp Sales Intern - Sales and Communications Assistant](https://salesjobs.now/jobs/sap-ixp-sales-intern-sales-and-communications-assistant-39a49133608a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Copenhagen, Denmark |  | Dec 17 |
 | beqom | [Business Development Analyst (Intern)](https://salesjobs.now/jobs/business-development-analyst-intern-453697668f09?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 16 |
 | Speexx | [Business Development Representative Intern - Rome (m/f/d)](https://salesjobs.now/jobs/business-development-representative-intern-rome-m-f-d-eba2f093c13f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rome, Italy |  | Dec 16 |

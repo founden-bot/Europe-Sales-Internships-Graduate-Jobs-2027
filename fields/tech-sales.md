@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships and graduate jobs in Europe (2027)"
-description: "148 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
+description: "146 open tech sales internships and graduate jobs in Europe, at Hewlett Packard Enterprise, Cisco, SAP and others. Updated every day."
 ---
 
 # Tech sales internships and graduate jobs in Europe (2027)
 
-**148 open at 64 companies, newest first. Updated Dec 31, 2026.**
+**146 open at 63 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -43,7 +43,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | VusionGroup | [Solution Engineer (Intern)](https://salesjobs.now/jobs/solution-engineer-intern-4bdca609d78f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Alcobendas, Spain |  | Dec 21 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, MaaS](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-maas-eb61f623a847?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, Edge & Networking](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-edge-5d6302119201?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
-| Oracle | [Customer Success Services Sales Intern](https://salesjobs.now/jobs/customer-success-services-sales-intern-1a94be26198e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Representative](https://salesjobs.now/jobs/graduate-partner-sales-representative-41911e52123e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Repesentative](https://salesjobs.now/jobs/graduate-partner-sales-repesentative-d57176a415e0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | Texas Instruments | [Technical Sales Engineering Intern](https://salesjobs.now/jobs/technical-sales-engineering-intern-4375dc93908b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Helsinki, Finland |  | Dec 17 |
@@ -97,7 +96,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-2f2bbb05371b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €34,000/yr | Nov 19 |
 | Rubrik | [Sales Engineering Intern (London), Summer 2027](https://salesjobs.now/jobs/sales-engineering-intern-london-summer-2027-5681117eb3f7?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 16 |
 | Hewlett Packard Enterprise | [Compute Digital Sales - Part time Intern](https://salesjobs.now/jobs/compute-digital-sales-part-time-intern-c5b2bc84f7d8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Nov 16 |
-| Veesion | [Sales Development Representative Italian Market F/M / Internship](https://salesjobs.now/jobs/sales-development-representative-italian-market-f-m-internship-9925c2a82183?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 13 |
 | SAP | [SAP iXP - Sales Intern (limited contract)](https://salesjobs.now/jobs/sap-ixp-sales-intern-limited-contract-ee4d2297389a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Nov 13 |
 | Ericsson | [Technical Sales Support Intern](https://salesjobs.now/jobs/technical-sales-support-intern-823f7676bea5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Nov 13 |
 | Hewlett Packard Enterprise | [Sales Intern](https://salesjobs.now/jobs/sales-intern-f86cefdfd474?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Nov 11 |

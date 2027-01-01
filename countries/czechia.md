@@ -5,7 +5,7 @@ description: "5 open sales internships and graduate sales jobs in Czechia, at Ci
 
 # Sales internships and graduate jobs in Czechia (2027)
 
-**5 open at 5 companies, newest first. Updated Dec 31, 2026.**
+**5 open at 5 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Czechia](https://salesjobs.now/countries/czechia?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 

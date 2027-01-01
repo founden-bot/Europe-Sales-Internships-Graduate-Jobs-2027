@@ -5,7 +5,7 @@ description: "35 open sales internships and graduate sales jobs in the Netherlan
 
 # Sales internships and graduate jobs in the Netherlands (2027)
 
-**35 open at 20 companies, newest first. Updated Dec 31, 2026.**
+**35 open at 20 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in the Netherlands](https://salesjobs.now/countries/netherlands?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 

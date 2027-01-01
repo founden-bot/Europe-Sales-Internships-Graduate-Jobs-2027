@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in Paris (2027)"
-description: "22 open sales internships and graduate sales jobs in and around Paris, at Aircall, Airbnb, Unit4 and others. Updated every day."
+description: "21 open sales internships and graduate sales jobs in and around Paris, at Aircall, Airbnb, Unit4 and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in Paris (2027)
 
-**22 open at 17 companies, newest first. Updated Dec 31, 2026.**
+**21 open at 16 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -27,7 +27,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Vizzia | [Intern Business Development Representative (BDR) France (Jan-Jun 2027)](https://salesjobs.now/jobs/intern-business-development-representative-bdr-france-jan-jun-2027-64c65e52dcfb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 20 |
 | Airbnb | [Partnerships Enablement Intern](https://salesjobs.now/jobs/partnerships-enablement-intern-29f84cb1a820?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 20 |
 | Adobe | [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://salesjobs.now/jobs/2027-intern-business-development-representative-adobe-sales-academy-2f2bbb05371b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €34,000/yr | Nov 19 |
-| Veesion | [Sales Development Representative Italian Market F/M / Internship](https://salesjobs.now/jobs/sales-development-representative-italian-market-f-m-internship-9925c2a82183?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 13 |
 | Airbnb | [Sales Development Intern, Services, France](https://salesjobs.now/jobs/sales-development-intern-services-france-b7701a623038?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France | €25,000/yr | Nov 11 |
 | MUFG | [6 month Internship - Fixed Income Credit Sales: Jan - June 2027](https://salesjobs.now/jobs/6-month-internship-fixed-income-credit-sales-jan-june-2027-a3a4618ff37b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 7 |
 | Amazon | [AWS Commercial Sales Internship](https://salesjobs.now/jobs/aws-commercial-sales-internship-029527dae22d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Oct 23 |

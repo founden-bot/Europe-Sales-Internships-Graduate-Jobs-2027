@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Europe (2027)"
-description: "237 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
+description: "236 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
 ---
 
 # Sales internships in Europe (2027)
 
-**237 open at 108 companies, newest first. Updated Dec 31, 2026.**
+**236 open at 107 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -14,6 +14,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Just Eat Takeaway.com | [Sales Support Intern](https://salesjobs.now/jobs/sales-support-intern-756c9eaa752b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Dec 31 |
+| Chanel | [Internship – Sales & Operations Support – Fashion – Knokke – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-fashion-knokke-m-f-d-d105a917223f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Knokke-Heist, Belgium |  | Dec 31 |
 | Unit4 | [BDR UK & International Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-uk-international-intern-alternance-unit4-napta-bb64071d682e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
 | Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://salesjobs.now/jobs/bdr-french-mid-market-intern-alternance-unit4-napta-d751337ed116?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 30 |
 | SolarWinds | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-67088408c879?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Cork, Ireland |  | Dec 30 |
@@ -43,7 +44,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | VusionGroup | [Solution Engineer (Intern)](https://salesjobs.now/jobs/solution-engineer-intern-4bdca609d78f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Alcobendas, Spain |  | Dec 21 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, MaaS](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-maas-eb61f623a847?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, Edge & Networking](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-edge-5d6302119201?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
-| Oracle | [Customer Success Services Sales Intern](https://salesjobs.now/jobs/customer-success-services-sales-intern-1a94be26198e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | INNIO | [Tele Sales Intern - Spanish Speaking](https://salesjobs.now/jobs/tele-sales-intern-spanish-speaking-9d1c902a02e9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Dec 21 |
 | INNIO | [Tele Sales Intern - German Speaking](https://salesjobs.now/jobs/tele-sales-intern-german-speaking-d9b1f05e91b4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Dec 21 |
 | Hilton | [Hilton Worldwide Sales Internship - Paris](https://salesjobs.now/jobs/hilton-worldwide-sales-internship-paris-43764f891306?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Dec 21 |
@@ -141,7 +141,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hewlett Packard Enterprise | [Compute Digital Sales - Part time Intern](https://salesjobs.now/jobs/compute-digital-sales-part-time-intern-c5b2bc84f7d8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Barcelona, Spain |  | Nov 16 |
 | Devoteam | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-ca8aa7d4439c?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Stockholm, Sweden |  | Nov 16 |
 | Withings | [Business Development Intern - Cardio Program (H/F)](https://salesjobs.now/jobs/business-development-intern-cardio-program-h-f-eea18965f7c3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Issy-les-Moulineaux, France |  | Nov 13 |
-| Veesion | [Sales Development Representative Italian Market F/M / Internship](https://salesjobs.now/jobs/sales-development-representative-italian-market-f-m-internship-9925c2a82183?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Paris, France |  | Nov 13 |
 | SAP | [SAP iXP - Sales Intern (limited contract)](https://salesjobs.now/jobs/sap-ixp-sales-intern-limited-contract-ee4d2297389a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Budapest, Hungary |  | Nov 13 |
 | Ericsson | [Technical Sales Support Intern](https://salesjobs.now/jobs/technical-sales-support-intern-823f7676bea5?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Nov 13 |
 | ZURU | [Sales Specialist - Internship](https://salesjobs.now/jobs/sales-specialist-internship-6ca8f8a90305?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Warsaw, Poland |  | Nov 12 |

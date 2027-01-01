@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in the UK (2027)"
-description: "74 open sales internships and graduate sales jobs in the UK, at Hewlett Packard Enterprise, DNA Payments, HP Inc and others. Updated every day."
+description: "73 open sales internships and graduate sales jobs in the UK, at Hewlett Packard Enterprise, DNA Payments, HP Inc and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in the UK (2027)
 
-**74 open at 38 companies, newest first. Updated Dec 31, 2026.**
+**73 open at 38 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in the UK](https://salesjobs.now/countries/united-kingdom?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -26,7 +26,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Cisco | [Sales Intern - Summer Internship - UK](https://salesjobs.now/jobs/sales-intern-summer-internship-uk-0eea1afa777a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Feltham, United Kingdom |  | Dec 22 |
 | Alfa Laval | [Graduate Sales Engineer](https://salesjobs.now/jobs/graduate-sales-engineer-044b84a323f9?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Camberley, United Kingdom |  | Dec 22 |
 | Tencent | [(Tencent Cloud 2028 Bright Star Program) Product Solution Architect Intern, MaaS](https://salesjobs.now/jobs/tencent-cloud-2028-bright-star-program-product-solution-architect-intern-maas-eb61f623a847?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
-| Oracle | [Customer Success Services Sales Intern](https://salesjobs.now/jobs/customer-success-services-sales-intern-1a94be26198e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Representative](https://salesjobs.now/jobs/graduate-partner-sales-representative-41911e52123e?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | HP Inc | [Graduate Partner Sales Repesentative](https://salesjobs.now/jobs/graduate-partner-sales-repesentative-d57176a415e0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Reading, United Kingdom |  | Dec 21 |
 | Howdens | [Trainee Kitchen Sales Designer](https://salesjobs.now/jobs/trainee-kitchen-sales-designer-255674189551?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | North Muirton, United Kingdom |  | Dec 18 |

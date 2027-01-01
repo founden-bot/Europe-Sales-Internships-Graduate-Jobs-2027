@@ -4464,27 +4464,6 @@
    "url": "https://salesjobs.now/jobs/customer-success-internship-431d50c9bf4a?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
-   "company": "Unilever",
-   "title": "Internship '27: - Customer Development - Category & Account Management",
-   "places": [
-    "Rotterdam, Netherlands"
-   ],
-   "countries": [
-    "Netherlands"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-management",
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-31",
-   "url": "https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
    "company": "Johnson & Johnson",
    "title": "Key Account Specialist Immunology / Early Career",
    "places": [
@@ -4557,26 +4536,6 @@
    "company": "Gartner",
    "title": "Sales Development Program ( Feb 2027 Cohort)",
    "places": [
-    "London, United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "level": "graduate",
-   "cities": [
-    "London"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-31",
-   "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Gartner",
-   "title": "Sales Development Program ( Feb 2027 Cohort)",
-   "places": [
     "Barcelona, Spain"
    ],
    "countries": [
@@ -4592,6 +4551,26 @@
    "season": null,
    "posted": "2026-10-31",
    "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-56d80e5e7f15?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Gartner",
+   "title": "Sales Development Program ( Feb 2027 Cohort)",
+   "places": [
+    "London, United Kingdom"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "level": "graduate",
+   "cities": [
+    "London"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-31",
+   "url": "https://salesjobs.now/jobs/sales-development-program-feb-2027-cohort-929a8677e09b?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "GE HealthCare",
@@ -5736,15 +5715,13 @@
    "company": "Amazon",
    "title": "Account Representative Intern, Early Career - 2027",
    "places": [
-    "London, United Kingdom"
+    "Clichy, France"
    ],
    "countries": [
-    "United Kingdom"
+    "France"
    ],
    "level": "internship",
-   "cities": [
-    "London"
-   ],
+   "cities": [],
    "fields": [
     "media sales"
    ],
@@ -5752,7 +5729,27 @@
    "pay": null,
    "season": null,
    "posted": "2026-09-23",
-   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-9415d82fe5b8?utm_source=github&utm_medium=europe-sales-internship-list"
+   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-07fadb164daf?utm_source=github&utm_medium=europe-sales-internship-list"
+  },
+  {
+   "company": "Amazon",
+   "title": "Account Representative Intern, Early Career - 2027",
+   "places": [
+    "Luxembourg"
+   ],
+   "countries": [
+    "Luxembourg"
+   ],
+   "level": "internship",
+   "cities": [],
+   "fields": [
+    "media sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-23",
+   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-2e75791b7010?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Amazon",
@@ -5780,13 +5777,15 @@
    "company": "Amazon",
    "title": "Account Representative Intern, Early Career - 2027",
    "places": [
-    "Luxembourg"
+    "London, United Kingdom"
    ],
    "countries": [
-    "Luxembourg"
+    "United Kingdom"
    ],
    "level": "internship",
-   "cities": [],
+   "cities": [
+    "London"
+   ],
    "fields": [
     "media sales"
    ],
@@ -5794,27 +5793,7 @@
    "pay": null,
    "season": null,
    "posted": "2026-09-23",
-   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-2e75791b7010?utm_source=github&utm_medium=europe-sales-internship-list"
-  },
-  {
-   "company": "Amazon",
-   "title": "Account Representative Intern, Early Career - 2027",
-   "places": [
-    "Clichy, France"
-   ],
-   "countries": [
-    "France"
-   ],
-   "level": "internship",
-   "cities": [],
-   "fields": [
-    "media sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-23",
-   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-07fadb164daf?utm_source=github&utm_medium=europe-sales-internship-list"
+   "url": "https://salesjobs.now/jobs/account-representative-intern-early-career-2027-9415d82fe5b8?utm_source=github&utm_medium=europe-sales-internship-list"
   },
   {
    "company": "Amazon",

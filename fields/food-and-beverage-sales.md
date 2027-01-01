@@ -1,11 +1,11 @@
 ---
 title: "Food and beverage sales internships and graduate jobs in Europe (2027)"
-description: "11 open food and beverage sales internships and graduate jobs in Europe, at Kraft Heinz, Mars, Mondel\u0113z International and others. Updated every day."
+description: "10 open food and beverage sales internships and graduate jobs in Europe, at Kraft Heinz, Mars, Mondel\u0113z International and others. Updated every day."
 ---
 
 # Food and beverage sales internships and graduate jobs in Europe (2027)
 
-**11 open at 5 companies, newest first. Updated Jan 1, 2027.**
+**10 open at 4 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -14,7 +14,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Red Bull | [Internship International Off Premise Field Sales](https://salesjobs.now/jobs/internship-international-off-premise-field-sales-db6918473447?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Elsbethen, Austria | €2,221/mo | Dec 14 |
-| Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Mars | [Internship Global Sales](https://salesjobs.now/jobs/internship-global-sales-ab67444049b6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 29 |
 | Red Bull | [On Premise Sales Analyst Intern](https://salesjobs.now/jobs/on-premise-sales-analyst-intern-7e60d4b196b0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Oct 27 |
 | Mars | [Internship Sales - Pet Nutrition Europe](https://salesjobs.now/jobs/internship-sales-pet-nutrition-europe-89ccc199410b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 27 |

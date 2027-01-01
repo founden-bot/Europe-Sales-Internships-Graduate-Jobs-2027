@@ -1,11 +1,11 @@
 ---
 title: "CPG sales internships and graduate jobs in Europe (2027)"
-description: "20 open CPG sales internships and graduate jobs in Europe, at Kraft Heinz, L'Or\u00e9al, Chanel and others. Updated every day."
+description: "19 open CPG sales internships and graduate jobs in Europe, at Kraft Heinz, L'Or\u00e9al, Chanel and others. Updated every day."
 ---
 
 # CPG sales internships and graduate jobs in Europe (2027)
 
-**20 open at 11 companies, newest first. Updated Jan 1, 2027.**
+**19 open at 10 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -23,7 +23,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Dyson | [E-Commerce Key Account Intern (January Start date)](https://salesjobs.now/jobs/e-commerce-key-account-intern-january-start-date-ac19bd020705?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 20 |
 | ZURU | [Sales Specialist - Internship](https://salesjobs.now/jobs/sales-specialist-internship-6ca8f8a90305?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Warsaw, Poland |  | Nov 12 |
 | Chanel | [Internship – Sales & Operations Support – December 2026 – Amsterdam – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-december-2026-amsterdam-m-f-d-a2eb806ae246?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 2 |
-| Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Mars | [Internship Global Sales](https://salesjobs.now/jobs/internship-global-sales-ab67444049b6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 29 |
 | Red Bull | [On Premise Sales Analyst Intern](https://salesjobs.now/jobs/on-premise-sales-analyst-intern-7e60d4b196b0?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy |  | Oct 27 |
 | Mars | [Internship Sales - Pet Nutrition Europe](https://salesjobs.now/jobs/internship-sales-pet-nutrition-europe-89ccc199410b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 27 |

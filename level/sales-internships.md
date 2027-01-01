@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Europe (2027)"
-description: "236 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
+description: "235 open sales internships in Europe, at The Social Hub, Amazon, Cisco and others. Updated every day."
 ---
 
 # Sales internships in Europe (2027)
 
-**236 open at 107 companies, newest first. Updated Jan 1, 2027.**
+**235 open at 106 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -164,7 +164,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Chanel | [Internship – Sales & Operations Support – December 2026 – Amsterdam – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-december-2026-amsterdam-m-f-d-a2eb806ae246?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 2 |
 | bunch | [Customer Success Internship (f/m/d)](https://salesjobs.now/jobs/customer-success-internship-f-m-d-e02c3f62a30b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hamburg, Germany |  | Nov 1 |
 | Andercore | [Customer Success Internship](https://salesjobs.now/jobs/customer-success-internship-431d50c9bf4a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany | €2.40K/mo | Nov 1 |
-| Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Hewlett Packard Enterprise | [Sales Development Representative - Intern (Placement)](https://salesjobs.now/jobs/sales-development-representative-intern-placement-223ed5ad16d4?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Manchester, United Kingdom |  | Oct 31 |
 | GE HealthCare | [WHXR Modality Sales Support Intern](https://salesjobs.now/jobs/whxr-modality-sales-support-intern-c6d5e19e80c2?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Italy |  | Oct 31 |
 | Abbott | [Sales Force Effectiveness Intern at Abbott Hoofddorp](https://salesjobs.now/jobs/sales-force-effectiveness-intern-at-abbott-hoofddorp-85db2f3d7be3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hoofddorp, Netherlands |  | Oct 31 |
@@ -201,10 +200,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | NBCUniversal | [Commercial Intern (Ad & Affiliate Sales)](https://salesjobs.now/jobs/commercial-intern-ad-affiliate-sales-c37301081746?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Oct 5 |
 | Ayvens | [Digital Partnership Sales Support Intern](https://salesjobs.now/jobs/digital-partnership-sales-support-intern-332706e0b1bb?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rome, Italy |  | Sep 29 |
 | Euronext | [Business Development Analyst Intern](https://salesjobs.now/jobs/business-development-analyst-intern-e540e364b90a?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Dublin, Ireland |  | Sep 23 |
-| Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-9415d82fe5b8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 23 |
-| Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-5d9d294ff08f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy | €1,800/mo | Sep 23 |
-| Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-2e75791b7010?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Luxembourg |  | Sep 23 |
 | Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-07fadb164daf?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Clichy, France |  | Sep 23 |
+| Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-2e75791b7010?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Luxembourg |  | Sep 23 |
+| Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-5d9d294ff08f?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Milan, Italy | €1,800/mo | Sep 23 |
+| Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-9415d82fe5b8?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | London, United Kingdom |  | Sep 23 |
 | Amazon | [Account Representative Intern, Early Career - 2027](https://salesjobs.now/jobs/account-representative-intern-early-career-2027-376c8ca1bf2d?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Munich, Germany |  | Sep 23 |
 | Amazon | [Account Representative Intern 6 months](https://salesjobs.now/jobs/account-representative-intern-6-months-602acde21ef3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Berlin, Germany |  | Sep 23 |
 | Amazon | [Account Representative Intern 6 months](https://salesjobs.now/jobs/account-representative-intern-6-months-de3eae9e74fa?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Madrid, Spain |  | Sep 23 |

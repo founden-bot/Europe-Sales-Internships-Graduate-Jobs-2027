@@ -1,11 +1,11 @@
 ---
 title: "Sales internships and graduate jobs in the Netherlands (2027)"
-description: "35 open sales internships and graduate sales jobs in the Netherlands, at KnowBe4, The Social Hub, Jungheinrich and others. Updated every day."
+description: "34 open sales internships and graduate sales jobs in the Netherlands, at KnowBe4, The Social Hub, Jungheinrich and others. Updated every day."
 ---
 
 # Sales internships and graduate jobs in the Netherlands (2027)
 
-**35 open at 20 companies, newest first. Updated Jan 1, 2027.**
+**34 open at 19 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in the Netherlands](https://salesjobs.now/countries/netherlands?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 
@@ -35,7 +35,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Emerson | [Trainee Inside Sales Engineer](https://salesjobs.now/jobs/trainee-inside-sales-engineer-2095daea73b1?utm_source=github&utm_medium=europe-sales-internship-list)<br>Graduate or trainee job | Rijswijk, Netherlands and 1 more place |  | Nov 17 |
 | Monday Merch | [Internship Sales Team (Merch Consultant) - At fast Growing Startup in the centre of Rotterdam](https://salesjobs.now/jobs/internship-sales-team-merch-consultant-at-fast-growing-startup-in-the-centre-of-c40ff5a89dca?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Nov 12 |
 | Chanel | [Internship – Sales & Operations Support – December 2026 – Amsterdam – M/F/D](https://salesjobs.now/jobs/internship-sales-operations-support-december-2026-amsterdam-m-f-d-a2eb806ae246?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Amsterdam, Netherlands |  | Nov 2 |
-| Unilever | [Internship '27: - Customer Development - Category & Account Management](https://salesjobs.now/jobs/internship-27-customer-development-category-account-management-8d39824902df?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Rotterdam, Netherlands |  | Oct 31 |
 | Abbott | [Sales Force Effectiveness Intern at Abbott Hoofddorp](https://salesjobs.now/jobs/sales-force-effectiveness-intern-at-abbott-hoofddorp-85db2f3d7be3?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Hoofddorp, Netherlands |  | Oct 31 |
 | Mars | [Internship Global Sales](https://salesjobs.now/jobs/internship-global-sales-ab67444049b6?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 29 |
 | Mars | [Internship Sales - Pet Nutrition Europe](https://salesjobs.now/jobs/internship-sales-pet-nutrition-europe-89ccc199410b?utm_source=github&utm_medium=europe-sales-internship-list)<br>Internship | Veghel, Netherlands |  | Oct 27 |

@@ -5,7 +5,7 @@ description: "235 open sales internships in Europe, at The Social Hub, Amazon, C
 
 # Sales internships in Europe (2027)
 
-**235 open at 106 companies, newest first. Updated Jan 1, 2027.**
+**235 open at 106 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

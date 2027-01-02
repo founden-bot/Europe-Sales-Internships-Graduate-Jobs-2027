@@ -5,7 +5,7 @@ description: "5 open sales internships and graduate sales jobs in and around Dub
 
 # Sales internships and graduate jobs in Dublin (2027)
 
-**5 open at 5 companies, newest first. Updated Jan 1, 2027.**
+**5 open at 5 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

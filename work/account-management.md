@@ -5,7 +5,7 @@ description: "28 open account management internships and graduate jobs in Europe
 
 # Account management internships and graduate jobs in Europe (2027)
 
-**28 open at 16 companies, newest first. Updated Jan 1, 2027.**
+**28 open at 16 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

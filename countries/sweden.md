@@ -5,7 +5,7 @@ description: "6 open sales internships and graduate sales jobs in Sweden, at Dev
 
 # Sales internships and graduate jobs in Sweden (2027)
 
-**6 open at 5 companies, newest first. Updated Jan 1, 2027.**
+**6 open at 5 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Every sales job in Sweden](https://salesjobs.now/countries/sweden?utm_source=github&utm_medium=europe-sales-internship-list) is on SalesJobs.Now.
 

@@ -5,7 +5,7 @@ description: "6 open sales internships and graduate sales jobs whose title names
 
 # Sales internships and graduate jobs, Summer 2027
 
-**6 open at 4 companies, newest first. Updated Jan 1, 2027.**
+**6 open at 4 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Only jobs whose title names this season are here. Many postings leave it out of the title.
 

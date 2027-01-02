@@ -5,7 +5,7 @@ description: "5 open sales internships and graduate sales jobs at Honeywell. Upd
 
 # Honeywell: sales internships and graduate sales jobs (2027)
 
-**5 open, newest first. Updated Jan 1, 2027.**
+**5 open, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Honeywell on SalesJobs.Now](https://salesjobs.now/platforms/honeywell?utm_source=github&utm_medium=europe-sales-internship-list) says how it hires and pays.
 

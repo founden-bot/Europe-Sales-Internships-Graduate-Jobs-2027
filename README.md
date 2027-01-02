@@ -2,7 +2,7 @@
 
 Open sales and business development internships, graduate programmes and trainee jobs at companies hiring in the UK, Germany, France, Spain, Italy, the Netherlands and the rest of Europe, for students and recent graduates in any subject.
 
-**340 open jobs at 149 companies in 23 countries. Updated Jan 1, 2027.**
+**340 open jobs at 149 companies in 23 countries. Updated Jan 2, 2027.**
 
 [SalesJobs.Now](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=europe-sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (48 of them do).
 
